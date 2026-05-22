@@ -1,0 +1,28 @@
+{
+  "generated_at": "2026-05-12T07:46:37.857388+00:00",
+  "selected_decision": "replace_with_candidate",
+  "selection_reason": "Candidate matches the audited row-removal expectation, preserves all business totals, and is produced by the safer refactored cleaner without destructive report deletion.",
+  "ready_for_m2_revalidation": true,
+  "final_processed_dir": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed",
+  "final_processed_exists": true,
+  "candidate_dir_exists_after_run": false,
+  "processed_v2_exists_after_run": false,
+  "negative_line_total_summary_csv": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\reports\\tables\\negative_line_total_summary.csv",
+  "negative_line_total_business_audit_md": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\reports\\tables\\negative_line_total_business_audit.md",
+  "negative_line_total_summary": {
+    "row_count": 339627,
+    "total_quantity": 373947.0,
+    "total_line_total": -43315647.63000004
+  },
+  "selection_actions": {
+    "decision": "replace_with_candidate",
+    "actions": [
+      "replaced_processed_with_candidate",
+      "removed_processed_v2_if_present"
+    ]
+  },
+  "remaining_risks": [
+    "M2 validation should be rerun on the final `data/processed` selection before downstream work resumes.",
+    "Negative `line_total` rows remain excluded from forecasting-ready transactions and are only retained via lightweight audit outputs."
+  ]
+}

@@ -1,0 +1,2776 @@
+{
+  "generated_at": "2026-05-12T09:23:03.750512+00:00",
+  "summary": {
+    "overall_status": "safe_for_m4_with_warnings",
+    "table_status_counts": {
+      "pass": 2,
+      "warn": 4,
+      "fail": 0
+    },
+    "tables_with_errors": [],
+    "tables_with_warnings": [
+      "customers",
+      "discounts",
+      "products",
+      "transactions"
+    ]
+  },
+  "pii_policy": {
+    "forbidden_targets": [
+      "marts",
+      "api_responses",
+      "dashboard",
+      "chatbot"
+    ]
+  },
+  "cleaning_report": {
+    "status": "success",
+    "raw_dir": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\raw",
+    "processed_dir": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed",
+    "reports_dir": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\reports",
+    "files": {
+      "customers.csv": {
+        "file": "customers.csv",
+        "status": "success",
+        "mode": "normal",
+        "before_rows": 1643306,
+        "after_rows": 1643306,
+        "removed_rows": 0,
+        "before_columns": [
+          "Customer ID",
+          "Name",
+          "Email",
+          "Telephone",
+          "City",
+          "Country",
+          "Gender",
+          "Date Of Birth",
+          "Job Title"
+        ],
+        "after_columns": [
+          "customer_id",
+          "name",
+          "email",
+          "telephone",
+          "city",
+          "country",
+          "gender",
+          "date_of_birth",
+          "job_title"
+        ],
+        "missing_values_before": {
+          "Customer ID": 0,
+          "Name": 0,
+          "Email": 0,
+          "Telephone": 0,
+          "City": 0,
+          "Country": 0,
+          "Gender": 0,
+          "Date Of Birth": 0,
+          "Job Title": 584185
+        },
+        "missing_values_after": {
+          "customer_id": 0,
+          "name": 0,
+          "email": 0,
+          "telephone": 0,
+          "city": 0,
+          "country": 0,
+          "gender": 0,
+          "date_of_birth": 0,
+          "job_title": 0
+        },
+        "output": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed\\customers.parquet"
+      },
+      "discounts.csv": {
+        "file": "discounts.csv",
+        "status": "success",
+        "mode": "normal",
+        "before_rows": 181,
+        "after_rows": 181,
+        "removed_rows": 0,
+        "before_columns": [
+          "Start",
+          "End",
+          "Discont",
+          "Description",
+          "Category",
+          "Sub Category"
+        ],
+        "after_columns": [
+          "start",
+          "end",
+          "discount",
+          "description",
+          "category",
+          "sub_category"
+        ],
+        "missing_values_before": {
+          "Start": 0,
+          "End": 0,
+          "Discont": 0,
+          "Description": 0,
+          "Category": 10,
+          "Sub Category": 10
+        },
+        "missing_values_after": {
+          "start": 0,
+          "end": 0,
+          "discount": 0,
+          "description": 0,
+          "category": 0,
+          "sub_category": 0
+        },
+        "output": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed\\discounts.parquet"
+      },
+      "employees.csv": {
+        "file": "employees.csv",
+        "status": "success",
+        "mode": "normal",
+        "before_rows": 404,
+        "after_rows": 404,
+        "removed_rows": 0,
+        "before_columns": [
+          "Employee ID",
+          "Store ID",
+          "Name",
+          "Position"
+        ],
+        "after_columns": [
+          "employee_id",
+          "store_id",
+          "name",
+          "position"
+        ],
+        "missing_values_before": {
+          "Employee ID": 0,
+          "Store ID": 0,
+          "Name": 0,
+          "Position": 0
+        },
+        "missing_values_after": {
+          "employee_id": 0,
+          "store_id": 0,
+          "name": 0,
+          "position": 0
+        },
+        "output": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed\\employees.parquet"
+      },
+      "products.csv": {
+        "file": "products.csv",
+        "status": "success",
+        "mode": "normal",
+        "before_rows": 17940,
+        "after_rows": 17940,
+        "removed_rows": 0,
+        "before_columns": [
+          "Product ID",
+          "Category",
+          "Sub Category",
+          "Description PT",
+          "Description DE",
+          "Description FR",
+          "Description ES",
+          "Description EN",
+          "Description ZH",
+          "Color",
+          "Sizes",
+          "Production Cost"
+        ],
+        "after_columns": [
+          "product_id",
+          "category",
+          "sub_category",
+          "description_pt",
+          "description_de",
+          "description_fr",
+          "description_es",
+          "description_en",
+          "description_zh",
+          "color",
+          "sizes",
+          "production_cost"
+        ],
+        "missing_values_before": {
+          "Product ID": 0,
+          "Category": 0,
+          "Sub Category": 0,
+          "Description PT": 0,
+          "Description DE": 0,
+          "Description FR": 0,
+          "Description ES": 0,
+          "Description EN": 0,
+          "Description ZH": 0,
+          "Color": 12445,
+          "Sizes": 2070,
+          "Production Cost": 0
+        },
+        "missing_values_after": {
+          "product_id": 0,
+          "category": 0,
+          "sub_category": 0,
+          "description_pt": 0,
+          "description_de": 0,
+          "description_fr": 0,
+          "description_es": 0,
+          "description_en": 0,
+          "description_zh": 0,
+          "color": 0,
+          "sizes": 0,
+          "production_cost": 0
+        },
+        "output": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed\\products.parquet"
+      },
+      "stores.csv": {
+        "file": "stores.csv",
+        "status": "success",
+        "mode": "normal",
+        "before_rows": 35,
+        "after_rows": 35,
+        "removed_rows": 0,
+        "before_columns": [
+          "Store ID",
+          "Country",
+          "City",
+          "Store Name",
+          "Number of Employees",
+          "ZIP Code",
+          "Latitude",
+          "Longitude"
+        ],
+        "after_columns": [
+          "store_id",
+          "country",
+          "city",
+          "store_name",
+          "number_of_employees",
+          "zip_code",
+          "latitude",
+          "longitude"
+        ],
+        "missing_values_before": {
+          "Store ID": 0,
+          "Country": 0,
+          "City": 0,
+          "Store Name": 0,
+          "Number of Employees": 0,
+          "ZIP Code": 0,
+          "Latitude": 0,
+          "Longitude": 0
+        },
+        "missing_values_after": {
+          "store_id": 0,
+          "country": 0,
+          "city": 0,
+          "store_name": 0,
+          "number_of_employees": 0,
+          "zip_code": 0,
+          "latitude": 0,
+          "longitude": 0
+        },
+        "output": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed\\stores.parquet"
+      },
+      "transactions.csv": {
+        "file": "transactions.csv",
+        "status": "success",
+        "mode": "chunked_large_file",
+        "before_rows": 6416827,
+        "after_rows": 6077200,
+        "removed_rows": 339627,
+        "before_columns": [
+          "Invoice ID",
+          "Line",
+          "Customer ID",
+          "Product ID",
+          "Size",
+          "Color",
+          "Unit Price",
+          "Quantity",
+          "Date",
+          "Discount",
+          "Line Total",
+          "Store ID",
+          "Employee ID",
+          "Currency",
+          "Currency Symbol",
+          "SKU",
+          "Transaction Type",
+          "Payment Method",
+          "Invoice Total"
+        ],
+        "after_columns": [
+          "invoice_id",
+          "line",
+          "customer_id",
+          "product_id",
+          "size",
+          "color",
+          "unit_price",
+          "quantity",
+          "date",
+          "discount",
+          "line_total",
+          "store_id",
+          "employee_id",
+          "currency",
+          "currency_symbol",
+          "sku",
+          "transaction_type",
+          "payment_method",
+          "invoice_total",
+          "year",
+          "month",
+          "day",
+          "weekday",
+          "hour"
+        ],
+        "missing_values_before": {
+          "Invoice ID": 0,
+          "Line": 0,
+          "Customer ID": 0,
+          "Product ID": 0,
+          "Size": 413102,
+          "Color": 4350783,
+          "Unit Price": 0,
+          "Quantity": 0,
+          "Date": 0,
+          "Discount": 0,
+          "Line Total": 0,
+          "Store ID": 0,
+          "Employee ID": 0,
+          "Currency": 0,
+          "Currency Symbol": 0,
+          "SKU": 0,
+          "Transaction Type": 0,
+          "Payment Method": 0,
+          "Invoice Total": 0
+        },
+        "missing_values_after": {
+          "invoice_id": 0,
+          "line": 0,
+          "customer_id": 0,
+          "product_id": 0,
+          "size": 0,
+          "color": 0,
+          "unit_price": 0,
+          "quantity": 0,
+          "date": 0,
+          "discount": 0,
+          "line_total": 0,
+          "store_id": 0,
+          "employee_id": 0,
+          "currency": 0,
+          "currency_symbol": 0,
+          "sku": 0,
+          "transaction_type": 0,
+          "payment_method": 0,
+          "invoice_total": 0,
+          "year": 0,
+          "month": 0,
+          "day": 0,
+          "weekday": 0,
+          "hour": 0
+        },
+        "output": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed\\transactions.parquet"
+      }
+    }
+  },
+  "removal_audit_report": {
+    "generated_at": "2026-05-12T06:59:33.251267+00:00",
+    "summary": {
+      "raw_transaction_row_count": 6416827,
+      "current_processed_transaction_row_count": 6077200,
+      "expected_processed_transaction_row_count": 6077200,
+      "total_removed_rows": 339627,
+      "removed_rows_by_reason": {
+        "duplicate_within_file": 798,
+        "duplicate_across_chunks": 0,
+        "missing_invoice_id": 0,
+        "missing_customer_id": 0,
+        "missing_product_id": 0,
+        "missing_store_id": 0,
+        "invalid_date": 0,
+        "quantity_zero_or_negative": 0,
+        "unit_price_negative": 0,
+        "line_total_negative": 339627
+      },
+      "rows_with_multiple_reasons": 798,
+      "duplicate_counts": {
+        "duplicate_within_file": 798,
+        "duplicate_across_chunks": 0
+      },
+      "missing_key_counts": {
+        "missing_invoice_id": 0,
+        "missing_customer_id": 0,
+        "missing_product_id": 0,
+        "missing_store_id": 0
+      },
+      "invalid_counts": {
+        "invalid_date": 0,
+        "invalid_date_rows_in_removed_sample": 0,
+        "quantity_parse_failed": 0,
+        "unit_price_parse_failed": 0,
+        "line_total_parse_failed": 0,
+        "quantity_zero_or_negative": 0,
+        "unit_price_negative": 0,
+        "line_total_negative": 339627
+      },
+      "explains_current_processed_row_count": true,
+      "recommendation": "regenerate_to_processed_v2"
+    },
+    "sample_output_path": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\reports\\tables\\transactions_removed_rows_sample.csv",
+    "sample_row_count": 1000,
+    "removed_rows_example_counts": {
+      "first_sample_reason_labels": [
+        "line_total_negative",
+        "line_total_negative",
+        "line_total_negative",
+        "line_total_negative",
+        "line_total_negative",
+        "line_total_negative",
+        "line_total_negative",
+        "line_total_negative",
+        "line_total_negative",
+        "line_total_negative"
+      ]
+    }
+  },
+  "processed_comparison_report": {
+    "generated_at": "2026-05-12T07:46:35.741270+00:00",
+    "existing_cleaning_report_path": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\reports\\cleaning_report.json",
+    "candidate_cleaning_report_path": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\reports\\tables\\cleaning_report_candidate.json",
+    "candidate_generated_by_safer_cleaner": true,
+    "candidate_validation_passed": true,
+    "candidate_matches_m3_removal_audit": true,
+    "candidate_transaction_row_count_matches_expected": true,
+    "candidate_has_no_new_issues": true,
+    "schema_compatible": true,
+    "business_totals_match": true,
+    "table_comparisons": {
+      "customers": {
+        "table": "customers",
+        "row_count_match": true,
+        "column_match": true,
+        "dtype_match": true,
+        "missing_values_match": true,
+        "duplicate_key_rows_match": true,
+        "placeholder_counts_match": true,
+        "invalid_dates_match": true,
+        "invalid_numeric_values_match": true,
+        "rule_failures_match": true,
+        "existing": {
+          "row_count": 1643306,
+          "columns": [
+            "customer_id",
+            "name",
+            "email",
+            "telephone",
+            "city",
+            "country",
+            "gender",
+            "date_of_birth",
+            "job_title"
+          ],
+          "dtypes": {
+            "customer_id": "int64",
+            "name": "string",
+            "email": "string",
+            "telephone": "string",
+            "city": "string",
+            "country": "string",
+            "gender": "string",
+            "date_of_birth": "timestamp[ns]",
+            "job_title": "string"
+          },
+          "missing_values": {
+            "customer_id": 0,
+            "name": 0,
+            "email": 0,
+            "telephone": 0,
+            "city": 0,
+            "country": 0,
+            "gender": 0,
+            "date_of_birth": 0,
+            "job_title": 0
+          },
+          "duplicate_key_rows": 0,
+          "placeholder_counts": {
+            "unknown": {
+              "job_title": 584185
+            }
+          },
+          "invalid_dates": {
+            "date_of_birth": 0
+          },
+          "invalid_numeric_values": {},
+          "rule_failures": {},
+          "raw_row_count": 1643306,
+          "raw_to_processed_difference": 0,
+          "required_columns_missing": []
+        },
+        "candidate": {
+          "row_count": 1643306,
+          "columns": [
+            "customer_id",
+            "name",
+            "email",
+            "telephone",
+            "city",
+            "country",
+            "gender",
+            "date_of_birth",
+            "job_title"
+          ],
+          "dtypes": {
+            "customer_id": "int64",
+            "name": "string",
+            "email": "string",
+            "telephone": "string",
+            "city": "string",
+            "country": "string",
+            "gender": "string",
+            "date_of_birth": "timestamp[ns]",
+            "job_title": "string"
+          },
+          "missing_values": {
+            "customer_id": 0,
+            "name": 0,
+            "email": 0,
+            "telephone": 0,
+            "city": 0,
+            "country": 0,
+            "gender": 0,
+            "date_of_birth": 0,
+            "job_title": 0
+          },
+          "duplicate_key_rows": 0,
+          "placeholder_counts": {
+            "unknown": {
+              "job_title": 584185
+            }
+          },
+          "invalid_dates": {
+            "date_of_birth": 0
+          },
+          "invalid_numeric_values": {},
+          "rule_failures": {},
+          "raw_row_count": 1643306,
+          "raw_to_processed_difference": 0,
+          "required_columns_missing": []
+        }
+      },
+      "discounts": {
+        "table": "discounts",
+        "row_count_match": true,
+        "column_match": true,
+        "dtype_match": true,
+        "missing_values_match": true,
+        "duplicate_key_rows_match": true,
+        "placeholder_counts_match": true,
+        "invalid_dates_match": true,
+        "invalid_numeric_values_match": true,
+        "rule_failures_match": true,
+        "existing": {
+          "row_count": 181,
+          "columns": [
+            "start",
+            "end",
+            "discount",
+            "description",
+            "category",
+            "sub_category"
+          ],
+          "dtypes": {
+            "start": "timestamp[ns]",
+            "end": "timestamp[ns]",
+            "discount": "double",
+            "description": "string",
+            "category": "string",
+            "sub_category": "string"
+          },
+          "missing_values": {
+            "start": 0,
+            "end": 0,
+            "discount": 0,
+            "description": 0,
+            "category": 0,
+            "sub_category": 0
+          },
+          "duplicate_key_rows": 0,
+          "placeholder_counts": {
+            "all": {
+              "category": 10,
+              "sub_category": 10
+            }
+          },
+          "invalid_dates": {
+            "start": 0,
+            "end": 0
+          },
+          "invalid_numeric_values": {
+            "discount": 0
+          },
+          "rule_failures": {
+            "discount_negative": 0
+          },
+          "raw_row_count": 181,
+          "raw_to_processed_difference": 0,
+          "required_columns_missing": []
+        },
+        "candidate": {
+          "row_count": 181,
+          "columns": [
+            "start",
+            "end",
+            "discount",
+            "description",
+            "category",
+            "sub_category"
+          ],
+          "dtypes": {
+            "start": "timestamp[ns]",
+            "end": "timestamp[ns]",
+            "discount": "double",
+            "description": "string",
+            "category": "string",
+            "sub_category": "string"
+          },
+          "missing_values": {
+            "start": 0,
+            "end": 0,
+            "discount": 0,
+            "description": 0,
+            "category": 0,
+            "sub_category": 0
+          },
+          "duplicate_key_rows": 0,
+          "placeholder_counts": {
+            "all": {
+              "category": 10,
+              "sub_category": 10
+            }
+          },
+          "invalid_dates": {
+            "start": 0,
+            "end": 0
+          },
+          "invalid_numeric_values": {
+            "discount": 0
+          },
+          "rule_failures": {
+            "discount_negative": 0
+          },
+          "raw_row_count": 181,
+          "raw_to_processed_difference": 0,
+          "required_columns_missing": []
+        }
+      },
+      "employees": {
+        "table": "employees",
+        "row_count_match": true,
+        "column_match": true,
+        "dtype_match": true,
+        "missing_values_match": true,
+        "duplicate_key_rows_match": true,
+        "placeholder_counts_match": true,
+        "invalid_dates_match": true,
+        "invalid_numeric_values_match": true,
+        "rule_failures_match": true,
+        "existing": {
+          "row_count": 404,
+          "columns": [
+            "employee_id",
+            "store_id",
+            "name",
+            "position"
+          ],
+          "dtypes": {
+            "employee_id": "int64",
+            "store_id": "int64",
+            "name": "string",
+            "position": "string"
+          },
+          "missing_values": {
+            "employee_id": 0,
+            "store_id": 0,
+            "name": 0,
+            "position": 0
+          },
+          "duplicate_key_rows": 0,
+          "placeholder_counts": {},
+          "invalid_dates": {},
+          "invalid_numeric_values": {},
+          "rule_failures": {},
+          "raw_row_count": 404,
+          "raw_to_processed_difference": 0,
+          "required_columns_missing": []
+        },
+        "candidate": {
+          "row_count": 404,
+          "columns": [
+            "employee_id",
+            "store_id",
+            "name",
+            "position"
+          ],
+          "dtypes": {
+            "employee_id": "int64",
+            "store_id": "int64",
+            "name": "string",
+            "position": "string"
+          },
+          "missing_values": {
+            "employee_id": 0,
+            "store_id": 0,
+            "name": 0,
+            "position": 0
+          },
+          "duplicate_key_rows": 0,
+          "placeholder_counts": {},
+          "invalid_dates": {},
+          "invalid_numeric_values": {},
+          "rule_failures": {},
+          "raw_row_count": 404,
+          "raw_to_processed_difference": 0,
+          "required_columns_missing": []
+        }
+      },
+      "products": {
+        "table": "products",
+        "row_count_match": true,
+        "column_match": true,
+        "dtype_match": true,
+        "missing_values_match": true,
+        "duplicate_key_rows_match": true,
+        "placeholder_counts_match": true,
+        "invalid_dates_match": true,
+        "invalid_numeric_values_match": true,
+        "rule_failures_match": true,
+        "existing": {
+          "row_count": 17940,
+          "columns": [
+            "product_id",
+            "category",
+            "sub_category",
+            "description_pt",
+            "description_de",
+            "description_fr",
+            "description_es",
+            "description_en",
+            "description_zh",
+            "color",
+            "sizes",
+            "production_cost"
+          ],
+          "dtypes": {
+            "product_id": "int64",
+            "category": "string",
+            "sub_category": "string",
+            "description_pt": "string",
+            "description_de": "string",
+            "description_fr": "string",
+            "description_es": "string",
+            "description_en": "string",
+            "description_zh": "string",
+            "color": "string",
+            "sizes": "string",
+            "production_cost": "double"
+          },
+          "missing_values": {
+            "product_id": 0,
+            "category": 0,
+            "sub_category": 0,
+            "description_pt": 0,
+            "description_de": 0,
+            "description_fr": 0,
+            "description_es": 0,
+            "description_en": 0,
+            "description_zh": 0,
+            "color": 0,
+            "sizes": 0,
+            "production_cost": 0
+          },
+          "duplicate_key_rows": 0,
+          "placeholder_counts": {
+            "unknown": {
+              "color": 12445,
+              "sizes": 2070
+            }
+          },
+          "invalid_dates": {},
+          "invalid_numeric_values": {
+            "production_cost": 0
+          },
+          "rule_failures": {
+            "production_cost_negative": 0
+          },
+          "raw_row_count": 17940,
+          "raw_to_processed_difference": 0,
+          "required_columns_missing": []
+        },
+        "candidate": {
+          "row_count": 17940,
+          "columns": [
+            "product_id",
+            "category",
+            "sub_category",
+            "description_pt",
+            "description_de",
+            "description_fr",
+            "description_es",
+            "description_en",
+            "description_zh",
+            "color",
+            "sizes",
+            "production_cost"
+          ],
+          "dtypes": {
+            "product_id": "int64",
+            "category": "string",
+            "sub_category": "string",
+            "description_pt": "string",
+            "description_de": "string",
+            "description_fr": "string",
+            "description_es": "string",
+            "description_en": "string",
+            "description_zh": "string",
+            "color": "string",
+            "sizes": "string",
+            "production_cost": "double"
+          },
+          "missing_values": {
+            "product_id": 0,
+            "category": 0,
+            "sub_category": 0,
+            "description_pt": 0,
+            "description_de": 0,
+            "description_fr": 0,
+            "description_es": 0,
+            "description_en": 0,
+            "description_zh": 0,
+            "color": 0,
+            "sizes": 0,
+            "production_cost": 0
+          },
+          "duplicate_key_rows": 0,
+          "placeholder_counts": {
+            "unknown": {
+              "color": 12445,
+              "sizes": 2070
+            }
+          },
+          "invalid_dates": {},
+          "invalid_numeric_values": {
+            "production_cost": 0
+          },
+          "rule_failures": {
+            "production_cost_negative": 0
+          },
+          "raw_row_count": 17940,
+          "raw_to_processed_difference": 0,
+          "required_columns_missing": []
+        }
+      },
+      "stores": {
+        "table": "stores",
+        "row_count_match": true,
+        "column_match": true,
+        "dtype_match": true,
+        "missing_values_match": true,
+        "duplicate_key_rows_match": true,
+        "placeholder_counts_match": true,
+        "invalid_dates_match": true,
+        "invalid_numeric_values_match": true,
+        "rule_failures_match": true,
+        "existing": {
+          "row_count": 35,
+          "columns": [
+            "store_id",
+            "country",
+            "city",
+            "store_name",
+            "number_of_employees",
+            "zip_code",
+            "latitude",
+            "longitude"
+          ],
+          "dtypes": {
+            "store_id": "int64",
+            "country": "string",
+            "city": "string",
+            "store_name": "string",
+            "number_of_employees": "int64",
+            "zip_code": "string",
+            "latitude": "double",
+            "longitude": "double"
+          },
+          "missing_values": {
+            "store_id": 0,
+            "country": 0,
+            "city": 0,
+            "store_name": 0,
+            "number_of_employees": 0,
+            "zip_code": 0,
+            "latitude": 0,
+            "longitude": 0
+          },
+          "duplicate_key_rows": 0,
+          "placeholder_counts": {},
+          "invalid_dates": {},
+          "invalid_numeric_values": {
+            "number_of_employees": 0,
+            "latitude": 0,
+            "longitude": 0
+          },
+          "rule_failures": {},
+          "raw_row_count": 35,
+          "raw_to_processed_difference": 0,
+          "required_columns_missing": []
+        },
+        "candidate": {
+          "row_count": 35,
+          "columns": [
+            "store_id",
+            "country",
+            "city",
+            "store_name",
+            "number_of_employees",
+            "zip_code",
+            "latitude",
+            "longitude"
+          ],
+          "dtypes": {
+            "store_id": "int64",
+            "country": "string",
+            "city": "string",
+            "store_name": "string",
+            "number_of_employees": "int64",
+            "zip_code": "string",
+            "latitude": "double",
+            "longitude": "double"
+          },
+          "missing_values": {
+            "store_id": 0,
+            "country": 0,
+            "city": 0,
+            "store_name": 0,
+            "number_of_employees": 0,
+            "zip_code": 0,
+            "latitude": 0,
+            "longitude": 0
+          },
+          "duplicate_key_rows": 0,
+          "placeholder_counts": {},
+          "invalid_dates": {},
+          "invalid_numeric_values": {
+            "number_of_employees": 0,
+            "latitude": 0,
+            "longitude": 0
+          },
+          "rule_failures": {},
+          "raw_row_count": 35,
+          "raw_to_processed_difference": 0,
+          "required_columns_missing": []
+        }
+      },
+      "transactions": {
+        "table": "transactions",
+        "row_count_match": true,
+        "column_match": true,
+        "dtype_match": true,
+        "missing_values_match": true,
+        "duplicate_key_rows_match": true,
+        "placeholder_counts_match": true,
+        "invalid_dates_match": true,
+        "invalid_numeric_values_match": true,
+        "rule_failures_match": true,
+        "existing": {
+          "row_count": 6077200,
+          "columns": [
+            "invoice_id",
+            "line",
+            "customer_id",
+            "product_id",
+            "size",
+            "color",
+            "unit_price",
+            "quantity",
+            "date",
+            "discount",
+            "line_total",
+            "store_id",
+            "employee_id",
+            "currency",
+            "currency_symbol",
+            "sku",
+            "transaction_type",
+            "payment_method",
+            "invoice_total",
+            "year",
+            "month",
+            "day",
+            "weekday",
+            "hour"
+          ],
+          "dtypes": {
+            "invoice_id": "string",
+            "line": "int64",
+            "customer_id": "int64",
+            "product_id": "int64",
+            "size": "string",
+            "color": "string",
+            "unit_price": "double",
+            "quantity": "int64",
+            "date": "timestamp[ns]",
+            "discount": "double",
+            "line_total": "double",
+            "store_id": "int64",
+            "employee_id": "int64",
+            "currency": "string",
+            "currency_symbol": "string",
+            "sku": "string",
+            "transaction_type": "string",
+            "payment_method": "string",
+            "invoice_total": "double",
+            "year": "int64",
+            "month": "int64",
+            "day": "int64",
+            "weekday": "int64",
+            "hour": "int64"
+          },
+          "missing_values": {
+            "invoice_id": 0,
+            "line": 0,
+            "customer_id": 0,
+            "product_id": 0,
+            "size": 0,
+            "color": 0,
+            "unit_price": 0,
+            "quantity": 0,
+            "date": 0,
+            "discount": 0,
+            "line_total": 0,
+            "store_id": 0,
+            "employee_id": 0,
+            "currency": 0,
+            "currency_symbol": 0,
+            "sku": 0,
+            "transaction_type": 0,
+            "payment_method": 0,
+            "invoice_total": 0,
+            "year": 0,
+            "month": 0,
+            "day": 0,
+            "weekday": 0,
+            "hour": 0
+          },
+          "duplicate_key_rows": 0,
+          "placeholder_counts": {
+            "unknown": {
+              "color": 4120186,
+              "size": 391102,
+              "invoice_id": 0
+            }
+          },
+          "invalid_dates": {
+            "date": 0
+          },
+          "invalid_numeric_values": {
+            "line": 0,
+            "customer_id": 0,
+            "product_id": 0,
+            "unit_price": 0,
+            "quantity": 0,
+            "discount": 0,
+            "line_total": 0,
+            "store_id": 0,
+            "employee_id": 0,
+            "invoice_total": 0,
+            "year": 0,
+            "month": 0,
+            "day": 0,
+            "weekday": 0,
+            "hour": 0
+          },
+          "rule_failures": {
+            "quantity_non_positive": 0,
+            "unit_price_negative": 0,
+            "line_total_negative": 0,
+            "discount_negative": 0
+          },
+          "raw_row_count": 6416827,
+          "raw_to_processed_difference": 339627,
+          "required_columns_missing": []
+        },
+        "candidate": {
+          "row_count": 6077200,
+          "columns": [
+            "invoice_id",
+            "line",
+            "customer_id",
+            "product_id",
+            "size",
+            "color",
+            "unit_price",
+            "quantity",
+            "date",
+            "discount",
+            "line_total",
+            "store_id",
+            "employee_id",
+            "currency",
+            "currency_symbol",
+            "sku",
+            "transaction_type",
+            "payment_method",
+            "invoice_total",
+            "year",
+            "month",
+            "day",
+            "weekday",
+            "hour"
+          ],
+          "dtypes": {
+            "invoice_id": "string",
+            "line": "int64",
+            "customer_id": "int64",
+            "product_id": "int64",
+            "size": "string",
+            "color": "string",
+            "unit_price": "double",
+            "quantity": "int64",
+            "date": "timestamp[ns]",
+            "discount": "double",
+            "line_total": "double",
+            "store_id": "int64",
+            "employee_id": "int64",
+            "currency": "string",
+            "currency_symbol": "string",
+            "sku": "string",
+            "transaction_type": "string",
+            "payment_method": "string",
+            "invoice_total": "double",
+            "year": "int64",
+            "month": "int64",
+            "day": "int64",
+            "weekday": "int64",
+            "hour": "int64"
+          },
+          "missing_values": {
+            "invoice_id": 0,
+            "line": 0,
+            "customer_id": 0,
+            "product_id": 0,
+            "size": 0,
+            "color": 0,
+            "unit_price": 0,
+            "quantity": 0,
+            "date": 0,
+            "discount": 0,
+            "line_total": 0,
+            "store_id": 0,
+            "employee_id": 0,
+            "currency": 0,
+            "currency_symbol": 0,
+            "sku": 0,
+            "transaction_type": 0,
+            "payment_method": 0,
+            "invoice_total": 0,
+            "year": 0,
+            "month": 0,
+            "day": 0,
+            "weekday": 0,
+            "hour": 0
+          },
+          "duplicate_key_rows": 0,
+          "placeholder_counts": {
+            "unknown": {
+              "color": 4120186,
+              "size": 391102,
+              "invoice_id": 0
+            }
+          },
+          "invalid_dates": {
+            "date": 0
+          },
+          "invalid_numeric_values": {
+            "line": 0,
+            "customer_id": 0,
+            "product_id": 0,
+            "unit_price": 0,
+            "quantity": 0,
+            "discount": 0,
+            "line_total": 0,
+            "store_id": 0,
+            "employee_id": 0,
+            "invoice_total": 0,
+            "year": 0,
+            "month": 0,
+            "day": 0,
+            "weekday": 0,
+            "hour": 0
+          },
+          "rule_failures": {
+            "quantity_non_positive": 0,
+            "unit_price_negative": 0,
+            "line_total_negative": 0,
+            "discount_negative": 0
+          },
+          "raw_row_count": 6416827,
+          "raw_to_processed_difference": 339627,
+          "required_columns_missing": []
+        }
+      }
+    },
+    "business_totals_comparison": {
+      "total_quantity_match": true,
+      "total_line_total_match": true,
+      "total_transaction_count_match": true,
+      "total_rows_match": true,
+      "category_subcategory_comparison": {
+        "changed_group_count": 0,
+        "max_abs_quantity_diff": 0.0,
+        "max_abs_line_total_diff": 2.123415470123291e-07,
+        "max_abs_row_diff": 0
+      },
+      "existing": {
+        "total_quantity": 6686124.0,
+        "total_line_total": 776060522.6200604,
+        "total_transaction_count": 4337270,
+        "total_rows": 6077200
+      },
+      "candidate": {
+        "total_quantity": 6686124.0,
+        "total_line_total": 776060522.6200445,
+        "total_transaction_count": 4337270,
+        "total_rows": 6077200
+      }
+    },
+    "raw_to_processed_reconciliation": {
+      "existing": {
+        "customers.csv": {
+          "file": "customers.csv",
+          "status": "success",
+          "mode": "normal",
+          "before_rows": 1643306,
+          "after_rows": 1643306,
+          "removed_rows": 0,
+          "before_columns": [
+            "Customer ID",
+            "Name",
+            "Email",
+            "Telephone",
+            "City",
+            "Country",
+            "Gender",
+            "Date Of Birth",
+            "Job Title"
+          ],
+          "after_columns": [
+            "customer_id",
+            "name",
+            "email",
+            "telephone",
+            "city",
+            "country",
+            "gender",
+            "date_of_birth",
+            "job_title"
+          ],
+          "missing_values_before": {
+            "Customer ID": 0,
+            "Name": 0,
+            "Email": 0,
+            "Telephone": 0,
+            "City": 0,
+            "Country": 0,
+            "Gender": 0,
+            "Date Of Birth": 0,
+            "Job Title": 584185
+          },
+          "missing_values_after": {
+            "customer_id": 0,
+            "name": 0,
+            "email": 0,
+            "telephone": 0,
+            "city": 0,
+            "country": 0,
+            "gender": 0,
+            "date_of_birth": 0,
+            "job_title": 0
+          },
+          "output": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed\\customers.parquet"
+        },
+        "discounts.csv": {
+          "file": "discounts.csv",
+          "status": "success",
+          "mode": "normal",
+          "before_rows": 181,
+          "after_rows": 181,
+          "removed_rows": 0,
+          "before_columns": [
+            "Start",
+            "End",
+            "Discont",
+            "Description",
+            "Category",
+            "Sub Category"
+          ],
+          "after_columns": [
+            "start",
+            "end",
+            "discount",
+            "description",
+            "category",
+            "sub_category"
+          ],
+          "missing_values_before": {
+            "Start": 0,
+            "End": 0,
+            "Discont": 0,
+            "Description": 0,
+            "Category": 10,
+            "Sub Category": 10
+          },
+          "missing_values_after": {
+            "start": 0,
+            "end": 0,
+            "discount": 0,
+            "description": 0,
+            "category": 0,
+            "sub_category": 0
+          },
+          "output": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed\\discounts.parquet"
+        },
+        "employees.csv": {
+          "file": "employees.csv",
+          "status": "success",
+          "mode": "normal",
+          "before_rows": 404,
+          "after_rows": 404,
+          "removed_rows": 0,
+          "before_columns": [
+            "Employee ID",
+            "Store ID",
+            "Name",
+            "Position"
+          ],
+          "after_columns": [
+            "employee_id",
+            "store_id",
+            "name",
+            "position"
+          ],
+          "missing_values_before": {
+            "Employee ID": 0,
+            "Store ID": 0,
+            "Name": 0,
+            "Position": 0
+          },
+          "missing_values_after": {
+            "employee_id": 0,
+            "store_id": 0,
+            "name": 0,
+            "position": 0
+          },
+          "output": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed\\employees.parquet"
+        },
+        "products.csv": {
+          "file": "products.csv",
+          "status": "success",
+          "mode": "normal",
+          "before_rows": 17940,
+          "after_rows": 17940,
+          "removed_rows": 0,
+          "before_columns": [
+            "Product ID",
+            "Category",
+            "Sub Category",
+            "Description PT",
+            "Description DE",
+            "Description FR",
+            "Description ES",
+            "Description EN",
+            "Description ZH",
+            "Color",
+            "Sizes",
+            "Production Cost"
+          ],
+          "after_columns": [
+            "product_id",
+            "category",
+            "sub_category",
+            "description_pt",
+            "description_de",
+            "description_fr",
+            "description_es",
+            "description_en",
+            "description_zh",
+            "color",
+            "sizes",
+            "production_cost"
+          ],
+          "missing_values_before": {
+            "Product ID": 0,
+            "Category": 0,
+            "Sub Category": 0,
+            "Description PT": 0,
+            "Description DE": 0,
+            "Description FR": 0,
+            "Description ES": 0,
+            "Description EN": 0,
+            "Description ZH": 0,
+            "Color": 12445,
+            "Sizes": 2070,
+            "Production Cost": 0
+          },
+          "missing_values_after": {
+            "product_id": 0,
+            "category": 0,
+            "sub_category": 0,
+            "description_pt": 0,
+            "description_de": 0,
+            "description_fr": 0,
+            "description_es": 0,
+            "description_en": 0,
+            "description_zh": 0,
+            "color": 0,
+            "sizes": 0,
+            "production_cost": 0
+          },
+          "output": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed\\products.parquet"
+        },
+        "stores.csv": {
+          "file": "stores.csv",
+          "status": "success",
+          "mode": "normal",
+          "before_rows": 35,
+          "after_rows": 35,
+          "removed_rows": 0,
+          "before_columns": [
+            "Store ID",
+            "Country",
+            "City",
+            "Store Name",
+            "Number of Employees",
+            "ZIP Code",
+            "Latitude",
+            "Longitude"
+          ],
+          "after_columns": [
+            "store_id",
+            "country",
+            "city",
+            "store_name",
+            "number_of_employees",
+            "zip_code",
+            "latitude",
+            "longitude"
+          ],
+          "missing_values_before": {
+            "Store ID": 0,
+            "Country": 0,
+            "City": 0,
+            "Store Name": 0,
+            "Number of Employees": 0,
+            "ZIP Code": 0,
+            "Latitude": 0,
+            "Longitude": 0
+          },
+          "missing_values_after": {
+            "store_id": 0,
+            "country": 0,
+            "city": 0,
+            "store_name": 0,
+            "number_of_employees": 0,
+            "zip_code": 0,
+            "latitude": 0,
+            "longitude": 0
+          },
+          "output": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed\\stores.parquet"
+        },
+        "transactions.csv": {
+          "file": "transactions.csv",
+          "status": "success",
+          "mode": "chunked_large_file",
+          "before_rows": 6416827,
+          "after_rows": 6077200,
+          "removed_rows": 339627,
+          "before_columns": [
+            "Invoice ID",
+            "Line",
+            "Customer ID",
+            "Product ID",
+            "Size",
+            "Color",
+            "Unit Price",
+            "Quantity",
+            "Date",
+            "Discount",
+            "Line Total",
+            "Store ID",
+            "Employee ID",
+            "Currency",
+            "Currency Symbol",
+            "SKU",
+            "Transaction Type",
+            "Payment Method",
+            "Invoice Total"
+          ],
+          "after_columns": [
+            "invoice_id",
+            "line",
+            "customer_id",
+            "product_id",
+            "size",
+            "color",
+            "unit_price",
+            "quantity",
+            "date",
+            "discount",
+            "line_total",
+            "store_id",
+            "employee_id",
+            "currency",
+            "currency_symbol",
+            "sku",
+            "transaction_type",
+            "payment_method",
+            "invoice_total",
+            "year",
+            "month",
+            "day",
+            "weekday",
+            "hour"
+          ],
+          "missing_values_before": {
+            "Invoice ID": 0,
+            "Line": 0,
+            "Customer ID": 0,
+            "Product ID": 0,
+            "Size": 413102,
+            "Color": 4350783,
+            "Unit Price": 0,
+            "Quantity": 0,
+            "Date": 0,
+            "Discount": 0,
+            "Line Total": 0,
+            "Store ID": 0,
+            "Employee ID": 0,
+            "Currency": 0,
+            "Currency Symbol": 0,
+            "SKU": 0,
+            "Transaction Type": 0,
+            "Payment Method": 0,
+            "Invoice Total": 0
+          },
+          "missing_values_after": {
+            "invoice_id": 0,
+            "line": 0,
+            "customer_id": 0,
+            "product_id": 0,
+            "size": 0,
+            "color": 0,
+            "unit_price": 0,
+            "quantity": 0,
+            "date": 0,
+            "discount": 0,
+            "line_total": 0,
+            "store_id": 0,
+            "employee_id": 0,
+            "currency": 0,
+            "currency_symbol": 0,
+            "sku": 0,
+            "transaction_type": 0,
+            "payment_method": 0,
+            "invoice_total": 0,
+            "year": 0,
+            "month": 0,
+            "day": 0,
+            "weekday": 0,
+            "hour": 0
+          },
+          "output": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed\\transactions.parquet"
+        }
+      },
+      "candidate": {
+        "customers.csv": {
+          "file": "customers.csv",
+          "status": "success",
+          "mode": "normal",
+          "before_rows": 1643306,
+          "after_rows": 1643306,
+          "removed_rows": 0,
+          "before_columns": [
+            "Customer ID",
+            "Name",
+            "Email",
+            "Telephone",
+            "City",
+            "Country",
+            "Gender",
+            "Date Of Birth",
+            "Job Title"
+          ],
+          "after_columns": [
+            "customer_id",
+            "name",
+            "email",
+            "telephone",
+            "city",
+            "country",
+            "gender",
+            "date_of_birth",
+            "job_title"
+          ],
+          "missing_values_before": {
+            "Customer ID": 0,
+            "Name": 0,
+            "Email": 0,
+            "Telephone": 0,
+            "City": 0,
+            "Country": 0,
+            "Gender": 0,
+            "Date Of Birth": 0,
+            "Job Title": 584185
+          },
+          "missing_values_after": {
+            "customer_id": 0,
+            "name": 0,
+            "email": 0,
+            "telephone": 0,
+            "city": 0,
+            "country": 0,
+            "gender": 0,
+            "date_of_birth": 0,
+            "job_title": 0
+          },
+          "output": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\_tmp_processed_candidate\\customers.parquet"
+        },
+        "discounts.csv": {
+          "file": "discounts.csv",
+          "status": "success",
+          "mode": "normal",
+          "before_rows": 181,
+          "after_rows": 181,
+          "removed_rows": 0,
+          "before_columns": [
+            "Start",
+            "End",
+            "Discont",
+            "Description",
+            "Category",
+            "Sub Category"
+          ],
+          "after_columns": [
+            "start",
+            "end",
+            "discount",
+            "description",
+            "category",
+            "sub_category"
+          ],
+          "missing_values_before": {
+            "Start": 0,
+            "End": 0,
+            "Discont": 0,
+            "Description": 0,
+            "Category": 10,
+            "Sub Category": 10
+          },
+          "missing_values_after": {
+            "start": 0,
+            "end": 0,
+            "discount": 0,
+            "description": 0,
+            "category": 0,
+            "sub_category": 0
+          },
+          "output": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\_tmp_processed_candidate\\discounts.parquet"
+        },
+        "employees.csv": {
+          "file": "employees.csv",
+          "status": "success",
+          "mode": "normal",
+          "before_rows": 404,
+          "after_rows": 404,
+          "removed_rows": 0,
+          "before_columns": [
+            "Employee ID",
+            "Store ID",
+            "Name",
+            "Position"
+          ],
+          "after_columns": [
+            "employee_id",
+            "store_id",
+            "name",
+            "position"
+          ],
+          "missing_values_before": {
+            "Employee ID": 0,
+            "Store ID": 0,
+            "Name": 0,
+            "Position": 0
+          },
+          "missing_values_after": {
+            "employee_id": 0,
+            "store_id": 0,
+            "name": 0,
+            "position": 0
+          },
+          "output": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\_tmp_processed_candidate\\employees.parquet"
+        },
+        "products.csv": {
+          "file": "products.csv",
+          "status": "success",
+          "mode": "normal",
+          "before_rows": 17940,
+          "after_rows": 17940,
+          "removed_rows": 0,
+          "before_columns": [
+            "Product ID",
+            "Category",
+            "Sub Category",
+            "Description PT",
+            "Description DE",
+            "Description FR",
+            "Description ES",
+            "Description EN",
+            "Description ZH",
+            "Color",
+            "Sizes",
+            "Production Cost"
+          ],
+          "after_columns": [
+            "product_id",
+            "category",
+            "sub_category",
+            "description_pt",
+            "description_de",
+            "description_fr",
+            "description_es",
+            "description_en",
+            "description_zh",
+            "color",
+            "sizes",
+            "production_cost"
+          ],
+          "missing_values_before": {
+            "Product ID": 0,
+            "Category": 0,
+            "Sub Category": 0,
+            "Description PT": 0,
+            "Description DE": 0,
+            "Description FR": 0,
+            "Description ES": 0,
+            "Description EN": 0,
+            "Description ZH": 0,
+            "Color": 12445,
+            "Sizes": 2070,
+            "Production Cost": 0
+          },
+          "missing_values_after": {
+            "product_id": 0,
+            "category": 0,
+            "sub_category": 0,
+            "description_pt": 0,
+            "description_de": 0,
+            "description_fr": 0,
+            "description_es": 0,
+            "description_en": 0,
+            "description_zh": 0,
+            "color": 0,
+            "sizes": 0,
+            "production_cost": 0
+          },
+          "output": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\_tmp_processed_candidate\\products.parquet"
+        },
+        "stores.csv": {
+          "file": "stores.csv",
+          "status": "success",
+          "mode": "normal",
+          "before_rows": 35,
+          "after_rows": 35,
+          "removed_rows": 0,
+          "before_columns": [
+            "Store ID",
+            "Country",
+            "City",
+            "Store Name",
+            "Number of Employees",
+            "ZIP Code",
+            "Latitude",
+            "Longitude"
+          ],
+          "after_columns": [
+            "store_id",
+            "country",
+            "city",
+            "store_name",
+            "number_of_employees",
+            "zip_code",
+            "latitude",
+            "longitude"
+          ],
+          "missing_values_before": {
+            "Store ID": 0,
+            "Country": 0,
+            "City": 0,
+            "Store Name": 0,
+            "Number of Employees": 0,
+            "ZIP Code": 0,
+            "Latitude": 0,
+            "Longitude": 0
+          },
+          "missing_values_after": {
+            "store_id": 0,
+            "country": 0,
+            "city": 0,
+            "store_name": 0,
+            "number_of_employees": 0,
+            "zip_code": 0,
+            "latitude": 0,
+            "longitude": 0
+          },
+          "output": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\_tmp_processed_candidate\\stores.parquet"
+        },
+        "transactions.csv": {
+          "file": "transactions.csv",
+          "status": "success",
+          "mode": "chunked_large_file",
+          "before_rows": 6416827,
+          "after_rows": 6077200,
+          "removed_rows": 339627,
+          "before_columns": [
+            "Invoice ID",
+            "Line",
+            "Customer ID",
+            "Product ID",
+            "Size",
+            "Color",
+            "Unit Price",
+            "Quantity",
+            "Date",
+            "Discount",
+            "Line Total",
+            "Store ID",
+            "Employee ID",
+            "Currency",
+            "Currency Symbol",
+            "SKU",
+            "Transaction Type",
+            "Payment Method",
+            "Invoice Total"
+          ],
+          "after_columns": [
+            "invoice_id",
+            "line",
+            "customer_id",
+            "product_id",
+            "size",
+            "color",
+            "unit_price",
+            "quantity",
+            "date",
+            "discount",
+            "line_total",
+            "store_id",
+            "employee_id",
+            "currency",
+            "currency_symbol",
+            "sku",
+            "transaction_type",
+            "payment_method",
+            "invoice_total",
+            "year",
+            "month",
+            "day",
+            "weekday",
+            "hour"
+          ],
+          "missing_values_before": {
+            "Invoice ID": 0,
+            "Line": 0,
+            "Customer ID": 0,
+            "Product ID": 0,
+            "Size": 413102,
+            "Color": 4350783,
+            "Unit Price": 0,
+            "Quantity": 0,
+            "Date": 0,
+            "Discount": 0,
+            "Line Total": 0,
+            "Store ID": 0,
+            "Employee ID": 0,
+            "Currency": 0,
+            "Currency Symbol": 0,
+            "SKU": 0,
+            "Transaction Type": 0,
+            "Payment Method": 0,
+            "Invoice Total": 0
+          },
+          "missing_values_after": {
+            "invoice_id": 0,
+            "line": 0,
+            "customer_id": 0,
+            "product_id": 0,
+            "size": 0,
+            "color": 0,
+            "unit_price": 0,
+            "quantity": 0,
+            "date": 0,
+            "discount": 0,
+            "line_total": 0,
+            "store_id": 0,
+            "employee_id": 0,
+            "currency": 0,
+            "currency_symbol": 0,
+            "sku": 0,
+            "transaction_type": 0,
+            "payment_method": 0,
+            "invoice_total": 0,
+            "year": 0,
+            "month": 0,
+            "day": 0,
+            "weekday": 0,
+            "hour": 0
+          },
+          "output": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\_tmp_processed_candidate\\transactions.parquet"
+        }
+      },
+      "transactions_removed_rows_audit_summary": {
+        "raw_transaction_row_count": 6416827,
+        "current_processed_transaction_row_count": 6077200,
+        "expected_processed_transaction_row_count": 6077200,
+        "total_removed_rows": 339627,
+        "removed_rows_by_reason": {
+          "duplicate_within_file": 798,
+          "duplicate_across_chunks": 0,
+          "missing_invoice_id": 0,
+          "missing_customer_id": 0,
+          "missing_product_id": 0,
+          "missing_store_id": 0,
+          "invalid_date": 0,
+          "quantity_zero_or_negative": 0,
+          "unit_price_negative": 0,
+          "line_total_negative": 339627
+        },
+        "rows_with_multiple_reasons": 798,
+        "duplicate_counts": {
+          "duplicate_within_file": 798,
+          "duplicate_across_chunks": 0
+        },
+        "missing_key_counts": {
+          "missing_invoice_id": 0,
+          "missing_customer_id": 0,
+          "missing_product_id": 0,
+          "missing_store_id": 0
+        },
+        "invalid_counts": {
+          "invalid_date": 0,
+          "invalid_date_rows_in_removed_sample": 0,
+          "quantity_parse_failed": 0,
+          "unit_price_parse_failed": 0,
+          "line_total_parse_failed": 0,
+          "quantity_zero_or_negative": 0,
+          "unit_price_negative": 0,
+          "line_total_negative": 339627
+        },
+        "explains_current_processed_row_count": true,
+        "recommendation": "regenerate_to_processed_v2"
+      }
+    },
+    "final_decision": "replace_with_candidate"
+  },
+  "processed_final_selection_report": {
+    "generated_at": "2026-05-12T07:46:37.857388+00:00",
+    "selected_decision": "replace_with_candidate",
+    "selection_reason": "Candidate matches the audited row-removal expectation, preserves all business totals, and is produced by the safer refactored cleaner without destructive report deletion.",
+    "ready_for_m2_revalidation": true,
+    "final_processed_dir": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed",
+    "final_processed_exists": true,
+    "candidate_dir_exists_after_run": false,
+    "processed_v2_exists_after_run": false,
+    "negative_line_total_summary_csv": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\reports\\tables\\negative_line_total_summary.csv",
+    "negative_line_total_business_audit_md": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\reports\\tables\\negative_line_total_business_audit.md",
+    "negative_line_total_summary": {
+      "row_count": 339627,
+      "total_quantity": 373947.0,
+      "total_line_total": -43315647.63000004
+    },
+    "selection_actions": {
+      "decision": "replace_with_candidate",
+      "actions": [
+        "replaced_processed_with_candidate",
+        "removed_processed_v2_if_present"
+      ]
+    },
+    "remaining_risks": [
+      "M2 validation should be rerun on the final `data/processed` selection before downstream work resumes.",
+      "Negative `line_total` rows remain excluded from forecasting-ready transactions and are only retained via lightweight audit outputs."
+    ]
+  },
+  "tables": [
+    {
+      "table": "customers",
+      "status": "warn",
+      "row_count": 1643306,
+      "schema": {
+        "customer_id": "Int64",
+        "name": "string",
+        "email": "string",
+        "telephone": "string",
+        "city": "string",
+        "country": "string",
+        "gender": "string",
+        "date_of_birth": "datetime64[ns]",
+        "job_title": "string"
+      },
+      "duplicate_key_details": {
+        "duplicate_count": 0,
+        "sample": []
+      },
+      "invalid_dates": {
+        "date_of_birth": 0
+      },
+      "invalid_numeric_values": {},
+      "non_negative_failures": {},
+      "positive_failures": {},
+      "lat_long_failures": {},
+      "placeholder_counts": {
+        "unknown": {
+          "job_title": {
+            "count": 584185,
+            "level": "high"
+          }
+        }
+      },
+      "pii_columns_found": [
+        "name",
+        "email",
+        "telephone",
+        "date_of_birth"
+      ],
+      "pii_policy_targets": [
+        "marts",
+        "api_responses",
+        "dashboard",
+        "chatbot"
+      ],
+      "reconciliation": {
+        "raw_row_count": 1643306,
+        "processed_row_count": 1643306,
+        "row_count_difference": 0,
+        "cleaning_report_before_rows": 1643306,
+        "cleaning_report_after_rows": 1643306,
+        "cleaning_report_removed_rows": 0,
+        "cleaning_report_row_count_match": true
+      },
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "placeholder_values",
+          "message": "Placeholder value \"unknown\" found in processed data.",
+          "details": {
+            "placeholder": "unknown",
+            "columns": {
+              "job_title": {
+                "count": 584185,
+                "level": "high"
+              }
+            }
+          }
+        }
+      ],
+      "raw_column_check": {
+        "expected": [
+          "Customer ID",
+          "Name",
+          "Email",
+          "Telephone",
+          "City",
+          "Country",
+          "Gender",
+          "Date Of Birth",
+          "Job Title"
+        ],
+        "actual": [
+          "Customer ID",
+          "Name",
+          "Email",
+          "Telephone",
+          "City",
+          "Country",
+          "Gender",
+          "Date Of Birth",
+          "Job Title"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "raw_file": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\raw\\customers.csv",
+      "processed_file": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed\\customers.parquet",
+      "expected_raw_columns": [
+        "Customer ID",
+        "Name",
+        "Email",
+        "Telephone",
+        "City",
+        "Country",
+        "Gender",
+        "Date Of Birth",
+        "Job Title"
+      ],
+      "expected_processed_columns": [
+        "customer_id",
+        "name",
+        "email",
+        "telephone",
+        "city",
+        "country",
+        "gender",
+        "date_of_birth",
+        "job_title"
+      ]
+    },
+    {
+      "table": "discounts",
+      "status": "warn",
+      "row_count": 181,
+      "schema": {
+        "start": "datetime64[ns]",
+        "end": "datetime64[ns]",
+        "discount": "float64",
+        "description": "string",
+        "category": "string",
+        "sub_category": "string"
+      },
+      "duplicate_key_details": {
+        "duplicate_count": 0,
+        "sample": []
+      },
+      "invalid_dates": {
+        "start": 0,
+        "end": 0
+      },
+      "invalid_numeric_values": {
+        "discount": 0
+      },
+      "non_negative_failures": {
+        "discount": 0
+      },
+      "positive_failures": {},
+      "lat_long_failures": {},
+      "placeholder_counts": {
+        "all": {
+          "category": {
+            "count": 10,
+            "level": "medium"
+          },
+          "sub_category": {
+            "count": 10,
+            "level": "medium"
+          }
+        }
+      },
+      "pii_columns_found": [],
+      "pii_policy_targets": [
+        "marts",
+        "api_responses",
+        "dashboard",
+        "chatbot"
+      ],
+      "reconciliation": {
+        "raw_row_count": 181,
+        "processed_row_count": 181,
+        "row_count_difference": 0,
+        "cleaning_report_before_rows": 181,
+        "cleaning_report_after_rows": 181,
+        "cleaning_report_removed_rows": 0,
+        "cleaning_report_row_count_match": true
+      },
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "placeholder_values",
+          "message": "Placeholder value \"all\" found in processed data.",
+          "details": {
+            "placeholder": "all",
+            "columns": {
+              "category": {
+                "count": 10,
+                "level": "medium"
+              },
+              "sub_category": {
+                "count": 10,
+                "level": "medium"
+              }
+            }
+          }
+        }
+      ],
+      "raw_column_check": {
+        "expected": [
+          "Start",
+          "End",
+          "Discont",
+          "Description",
+          "Category",
+          "Sub Category"
+        ],
+        "actual": [
+          "Start",
+          "End",
+          "Discont",
+          "Description",
+          "Category",
+          "Sub Category"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "raw_file": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\raw\\discounts.csv",
+      "processed_file": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed\\discounts.parquet",
+      "expected_raw_columns": [
+        "Start",
+        "End",
+        "Discont",
+        "Description",
+        "Category",
+        "Sub Category"
+      ],
+      "expected_processed_columns": [
+        "start",
+        "end",
+        "discount",
+        "description",
+        "category",
+        "sub_category"
+      ]
+    },
+    {
+      "table": "employees",
+      "status": "pass",
+      "row_count": 404,
+      "schema": {
+        "employee_id": "Int64",
+        "store_id": "Int64",
+        "name": "string",
+        "position": "string"
+      },
+      "duplicate_key_details": {
+        "duplicate_count": 0,
+        "sample": []
+      },
+      "invalid_dates": {},
+      "invalid_numeric_values": {},
+      "non_negative_failures": {},
+      "positive_failures": {},
+      "lat_long_failures": {},
+      "placeholder_counts": {},
+      "pii_columns_found": [],
+      "pii_policy_targets": [
+        "marts",
+        "api_responses",
+        "dashboard",
+        "chatbot"
+      ],
+      "reconciliation": {
+        "raw_row_count": 404,
+        "processed_row_count": 404,
+        "row_count_difference": 0,
+        "cleaning_report_before_rows": 404,
+        "cleaning_report_after_rows": 404,
+        "cleaning_report_removed_rows": 0,
+        "cleaning_report_row_count_match": true
+      },
+      "issues": [],
+      "raw_column_check": {
+        "expected": [
+          "Employee ID",
+          "Store ID",
+          "Name",
+          "Position"
+        ],
+        "actual": [
+          "Employee ID",
+          "Store ID",
+          "Name",
+          "Position"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "raw_file": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\raw\\employees.csv",
+      "processed_file": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed\\employees.parquet",
+      "expected_raw_columns": [
+        "Employee ID",
+        "Store ID",
+        "Name",
+        "Position"
+      ],
+      "expected_processed_columns": [
+        "employee_id",
+        "store_id",
+        "name",
+        "position"
+      ]
+    },
+    {
+      "table": "products",
+      "status": "warn",
+      "row_count": 17940,
+      "schema": {
+        "product_id": "Int64",
+        "category": "string",
+        "sub_category": "string",
+        "description_pt": "string",
+        "description_de": "string",
+        "description_fr": "string",
+        "description_es": "string",
+        "description_en": "string",
+        "description_zh": "string",
+        "color": "string",
+        "sizes": "string",
+        "production_cost": "float64"
+      },
+      "duplicate_key_details": {
+        "duplicate_count": 0,
+        "sample": []
+      },
+      "invalid_dates": {},
+      "invalid_numeric_values": {
+        "production_cost": 0
+      },
+      "non_negative_failures": {
+        "production_cost": 0
+      },
+      "positive_failures": {},
+      "lat_long_failures": {},
+      "placeholder_counts": {
+        "unknown": {
+          "color": {
+            "count": 12445,
+            "level": "high"
+          },
+          "sizes": {
+            "count": 2070,
+            "level": "high"
+          }
+        }
+      },
+      "pii_columns_found": [],
+      "pii_policy_targets": [
+        "marts",
+        "api_responses",
+        "dashboard",
+        "chatbot"
+      ],
+      "reconciliation": {
+        "raw_row_count": 17940,
+        "processed_row_count": 17940,
+        "row_count_difference": 0,
+        "cleaning_report_before_rows": 17940,
+        "cleaning_report_after_rows": 17940,
+        "cleaning_report_removed_rows": 0,
+        "cleaning_report_row_count_match": true
+      },
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "placeholder_values",
+          "message": "Placeholder value \"unknown\" found in processed data.",
+          "details": {
+            "placeholder": "unknown",
+            "columns": {
+              "color": {
+                "count": 12445,
+                "level": "high"
+              },
+              "sizes": {
+                "count": 2070,
+                "level": "high"
+              }
+            }
+          }
+        }
+      ],
+      "raw_column_check": {
+        "expected": [
+          "Product ID",
+          "Category",
+          "Sub Category",
+          "Description PT",
+          "Description DE",
+          "Description FR",
+          "Description ES",
+          "Description EN",
+          "Description ZH",
+          "Color",
+          "Sizes",
+          "Production Cost"
+        ],
+        "actual": [
+          "Product ID",
+          "Category",
+          "Sub Category",
+          "Description PT",
+          "Description DE",
+          "Description FR",
+          "Description ES",
+          "Description EN",
+          "Description ZH",
+          "Color",
+          "Sizes",
+          "Production Cost"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "raw_file": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\raw\\products.csv",
+      "processed_file": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed\\products.parquet",
+      "expected_raw_columns": [
+        "Product ID",
+        "Category",
+        "Sub Category",
+        "Description PT",
+        "Description DE",
+        "Description FR",
+        "Description ES",
+        "Description EN",
+        "Description ZH",
+        "Color",
+        "Sizes",
+        "Production Cost"
+      ],
+      "expected_processed_columns": [
+        "product_id",
+        "category",
+        "sub_category",
+        "description_pt",
+        "description_de",
+        "description_fr",
+        "description_es",
+        "description_en",
+        "description_zh",
+        "color",
+        "sizes",
+        "production_cost"
+      ]
+    },
+    {
+      "table": "stores",
+      "status": "pass",
+      "row_count": 35,
+      "schema": {
+        "store_id": "Int64",
+        "country": "string",
+        "city": "string",
+        "store_name": "string",
+        "number_of_employees": "Int64",
+        "zip_code": "string",
+        "latitude": "float64",
+        "longitude": "float64"
+      },
+      "duplicate_key_details": {
+        "duplicate_count": 0,
+        "sample": []
+      },
+      "invalid_dates": {},
+      "invalid_numeric_values": {
+        "number_of_employees": 0,
+        "latitude": 0,
+        "longitude": 0
+      },
+      "non_negative_failures": {},
+      "positive_failures": {},
+      "lat_long_failures": {
+        "invalid_latitude": 0,
+        "invalid_longitude": 0
+      },
+      "placeholder_counts": {},
+      "pii_columns_found": [],
+      "pii_policy_targets": [
+        "marts",
+        "api_responses",
+        "dashboard",
+        "chatbot"
+      ],
+      "reconciliation": {
+        "raw_row_count": 35,
+        "processed_row_count": 35,
+        "row_count_difference": 0,
+        "cleaning_report_before_rows": 35,
+        "cleaning_report_after_rows": 35,
+        "cleaning_report_removed_rows": 0,
+        "cleaning_report_row_count_match": true
+      },
+      "issues": [],
+      "raw_column_check": {
+        "expected": [
+          "Store ID",
+          "Country",
+          "City",
+          "Store Name",
+          "Number of Employees",
+          "ZIP Code",
+          "Latitude",
+          "Longitude"
+        ],
+        "actual": [
+          "Store ID",
+          "Country",
+          "City",
+          "Store Name",
+          "Number of Employees",
+          "ZIP Code",
+          "Latitude",
+          "Longitude"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "raw_file": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\raw\\stores.csv",
+      "processed_file": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed\\stores.parquet",
+      "expected_raw_columns": [
+        "Store ID",
+        "Country",
+        "City",
+        "Store Name",
+        "Number of Employees",
+        "ZIP Code",
+        "Latitude",
+        "Longitude"
+      ],
+      "expected_processed_columns": [
+        "store_id",
+        "country",
+        "city",
+        "store_name",
+        "number_of_employees",
+        "zip_code",
+        "latitude",
+        "longitude"
+      ]
+    },
+    {
+      "table": "transactions",
+      "status": "warn",
+      "row_count": 6077200,
+      "schema": {
+        "invoice_id": "string",
+        "line": "Int64",
+        "customer_id": "Int64",
+        "product_id": "Int64",
+        "size": "string",
+        "color": "string",
+        "unit_price": "float64",
+        "quantity": "int64",
+        "date": "datetime64[ns]",
+        "discount": "float64",
+        "line_total": "float64",
+        "store_id": "Int64",
+        "employee_id": "Int64",
+        "currency": "string",
+        "currency_symbol": "string",
+        "sku": "string",
+        "transaction_type": "string",
+        "payment_method": "string",
+        "invoice_total": "float64",
+        "year": "Int64",
+        "month": "Int64",
+        "day": "Int64",
+        "weekday": "Int64",
+        "hour": "Int64"
+      },
+      "duplicate_key_details": {
+        "duplicate_count": 0,
+        "sample": []
+      },
+      "invalid_dates": {
+        "date": 0
+      },
+      "invalid_numeric_values": {
+        "line": 0,
+        "customer_id": 0,
+        "product_id": 0,
+        "unit_price": 0,
+        "quantity": 0,
+        "discount": 0,
+        "line_total": 0,
+        "store_id": 0,
+        "employee_id": 0,
+        "invoice_total": 0,
+        "year": 0,
+        "month": 0,
+        "day": 0,
+        "weekday": 0,
+        "hour": 0
+      },
+      "non_negative_failures": {
+        "unit_price": 0,
+        "line_total": 0,
+        "discount": 0
+      },
+      "positive_failures": {
+        "quantity": 0
+      },
+      "lat_long_failures": {},
+      "placeholder_counts": {
+        "unknown": {
+          "color": {
+            "count": 4120186,
+            "level": "high"
+          },
+          "size": {
+            "count": 391102,
+            "level": "medium"
+          },
+          "invoice_id": {
+            "count": 0,
+            "level": "none"
+          }
+        }
+      },
+      "pii_columns_found": [],
+      "pii_policy_targets": [
+        "marts",
+        "api_responses",
+        "dashboard",
+        "chatbot"
+      ],
+      "reconciliation": {
+        "raw_row_count": 6416827,
+        "processed_row_count": 6077200,
+        "row_count_difference": 339627,
+        "cleaning_report_before_rows": 6416827,
+        "cleaning_report_after_rows": 6077200,
+        "cleaning_report_removed_rows": 339627,
+        "cleaning_report_row_count_match": true
+      },
+      "issues": [
+        {
+          "severity": "warning",
+          "code": "placeholder_values",
+          "message": "Placeholder value \"unknown\" found in processed data.",
+          "details": {
+            "placeholder": "unknown",
+            "columns": {
+              "color": {
+                "count": 4120186,
+                "level": "high"
+              },
+              "size": {
+                "count": 391102,
+                "level": "medium"
+              }
+            }
+          }
+        }
+      ],
+      "raw_column_check": {
+        "expected": [
+          "Invoice ID",
+          "Line",
+          "Customer ID",
+          "Product ID",
+          "Size",
+          "Color",
+          "Unit Price",
+          "Quantity",
+          "Date",
+          "Discount",
+          "Line Total",
+          "Store ID",
+          "Employee ID",
+          "Currency",
+          "Currency Symbol",
+          "SKU",
+          "Transaction Type",
+          "Payment Method",
+          "Invoice Total"
+        ],
+        "actual": [
+          "Invoice ID",
+          "Line",
+          "Customer ID",
+          "Product ID",
+          "Size",
+          "Color",
+          "Unit Price",
+          "Quantity",
+          "Date",
+          "Discount",
+          "Line Total",
+          "Store ID",
+          "Employee ID",
+          "Currency",
+          "Currency Symbol",
+          "SKU",
+          "Transaction Type",
+          "Payment Method",
+          "Invoice Total"
+        ],
+        "missing": [],
+        "unexpected": []
+      },
+      "raw_file": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\raw\\transactions.csv",
+      "processed_file": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\data\\processed\\transactions.parquet",
+      "expected_raw_columns": [
+        "Invoice ID",
+        "Line",
+        "Customer ID",
+        "Product ID",
+        "Size",
+        "Color",
+        "Unit Price",
+        "Quantity",
+        "Date",
+        "Discount",
+        "Line Total",
+        "Store ID",
+        "Employee ID",
+        "Currency",
+        "Currency Symbol",
+        "SKU",
+        "Transaction Type",
+        "Payment Method",
+        "Invoice Total"
+      ],
+      "expected_processed_columns": [
+        "invoice_id",
+        "line",
+        "customer_id",
+        "product_id",
+        "size",
+        "color",
+        "unit_price",
+        "quantity",
+        "date",
+        "discount",
+        "line_total",
+        "store_id",
+        "employee_id",
+        "currency",
+        "currency_symbol",
+        "sku",
+        "transaction_type",
+        "payment_method",
+        "invoice_total"
+      ]
+    }
+  ],
+  "trust_gate": {
+    "status": "safe_for_m4_with_warnings",
+    "ready_for_m4": true,
+    "evidence_consistent": true,
+    "evidence_issues": [],
+    "warnings": [
+      "Processed data still contains non-critical validation warnings such as placeholders or PII exposure constraints.",
+      "data/raw remains the source of truth.",
+      "Negative line_total rows are excluded from the demand table because they are negative revenue transactions, likely returns, refunds, or corrections.",
+      "Customer PII columns exist in processed source tables and must not be exposed to marts, API responses, dashboards, or chatbot outputs."
+    ]
+  }
+}

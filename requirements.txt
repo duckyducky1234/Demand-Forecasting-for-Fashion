@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+pandas
+numpy
+pyarrow
+duckdb
+scikit-learn
+joblib
+plotly
+pydantic
+python-dotenv
+google-genai
+pytest
+httpx
+ruff

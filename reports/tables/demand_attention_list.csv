@@ -1,0 +1,27 @@
+category,sub_category,forecast_week_start,forecast_quantity,recent_avg_quantity,recent_growth_signal,reliability_label,trend_label,attention_score,attention_label,suggested_action
+feminine,coats and blazers,2025-03-24,2979.0,1823.25,flat,high,growing,75,high_priority,Watch this segment closely next week and prioritize planning attention here.
+children,"girl and boy (1-5 years, 6-14 years)",2025-03-24,13650.0,2346.75,up,medium,volatile,73,high_priority,Watch this segment closely next week and prioritize planning attention here.
+masculine,t-shirts and polos,2025-03-24,9286.0,2731.75,up,medium,volatile,73,high_priority,Watch this segment closely next week and prioritize planning attention here.
+feminine,shirts and blouses,2025-03-24,9017.0,2732.25,up,medium,volatile,73,high_priority,Watch this segment closely next week and prioritize planning attention here.
+feminine,dresses and jumpsuits,2025-03-24,8986.0,2715.5,up,medium,volatile,73,high_priority,Watch this segment closely next week and prioritize planning attention here.
+masculine,shirts,2025-03-24,8952.0,2727.5,up,medium,volatile,73,high_priority,Watch this segment closely next week and prioritize planning attention here.
+feminine,sweaters and knitwear,2025-03-24,2904.0,1836.75,flat,medium,growing,68,high_priority,Watch this segment closely next week and prioritize planning attention here.
+feminine,skirts and shorts,2025-03-24,2881.0,1805.75,flat,medium,growing,68,high_priority,Watch this segment closely next week and prioritize planning attention here.
+feminine,t-shirts and tops,2025-03-24,2855.0,1783.75,flat,medium,growing,68,high_priority,Watch this segment closely next week and prioritize planning attention here.
+masculine,sweaters and sweatshirts,2025-03-24,2829.0,1879.25,flat,medium,growing,68,high_priority,Watch this segment closely next week and prioritize planning attention here.
+children,baby (0-12 months),2025-03-24,999.0,597.25,flat,medium,growing,68,high_priority,Watch this segment closely next week and prioritize planning attention here.
+children,pajamas,2025-03-24,906.0,598.5,flat,medium,growing,68,high_priority,Watch this segment closely next week and prioritize planning attention here.
+feminine,suits and sets,2025-03-24,2971.0,1825.0,flat,medium,stable,58,monitor,Monitor this segment because demand signals are shifting meaningfully.
+feminine,sportswear,2025-03-24,2896.0,1790.75,flat,medium,stable,58,monitor,Monitor this segment because demand signals are shifting meaningfully.
+masculine,sportswear,2025-03-24,2769.0,1838.75,flat,medium,stable,58,monitor,Monitor this segment because demand signals are shifting meaningfully.
+masculine,suits and blazers,2025-03-24,2756.0,1862.5,flat,medium,growing,58,monitor,Monitor this segment because demand signals are shifting meaningfully.
+feminine,accessories,2025-03-24,1450.0,929.25,flat,medium,stable,58,monitor,Monitor this segment because demand signals are shifting meaningfully.
+children,accessories,2025-03-24,976.0,622.75,flat,medium,stable,58,monitor,Monitor this segment because demand signals are shifting meaningfully.
+children,coats,2025-03-24,875.0,613.5,flat,medium,growing,58,monitor,Monitor this segment because demand signals are shifting meaningfully.
+feminine,pants and jeans,2025-03-24,2936.0,1817.5,flat,medium,declining,56,monitor,Monitor this segment because demand signals are shifting meaningfully.
+masculine,accessories,2025-03-24,1415.0,927.5,flat,medium,declining,56,monitor,Monitor this segment because demand signals are shifting meaningfully.
+feminine,lingerie and pajamas,2025-03-24,1385.0,906.25,flat,medium,declining,56,monitor,Monitor this segment because demand signals are shifting meaningfully.
+masculine,pants and jeans,2025-03-24,2775.0,1868.5,flat,medium,stable,48,monitor,Monitor this segment because demand signals are shifting meaningfully.
+masculine,underwear and pajamas,2025-03-24,1383.0,930.5,flat,medium,stable,48,monitor,Monitor this segment because demand signals are shifting meaningfully.
+masculine,coats and blazers,2025-03-24,2689.0,1837.5,flat,medium,declining,46,monitor,Monitor this segment because demand signals are shifting meaningfully.
+children,sweaters,2025-03-24,901.0,626.5,flat,medium,declining,46,monitor,Monitor this segment because demand signals are shifting meaningfully.

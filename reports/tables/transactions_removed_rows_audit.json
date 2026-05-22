@@ -1,0 +1,60 @@
+{
+  "generated_at": "2026-05-12T06:59:33.251267+00:00",
+  "summary": {
+    "raw_transaction_row_count": 6416827,
+    "current_processed_transaction_row_count": 6077200,
+    "expected_processed_transaction_row_count": 6077200,
+    "total_removed_rows": 339627,
+    "removed_rows_by_reason": {
+      "duplicate_within_file": 798,
+      "duplicate_across_chunks": 0,
+      "missing_invoice_id": 0,
+      "missing_customer_id": 0,
+      "missing_product_id": 0,
+      "missing_store_id": 0,
+      "invalid_date": 0,
+      "quantity_zero_or_negative": 0,
+      "unit_price_negative": 0,
+      "line_total_negative": 339627
+    },
+    "rows_with_multiple_reasons": 798,
+    "duplicate_counts": {
+      "duplicate_within_file": 798,
+      "duplicate_across_chunks": 0
+    },
+    "missing_key_counts": {
+      "missing_invoice_id": 0,
+      "missing_customer_id": 0,
+      "missing_product_id": 0,
+      "missing_store_id": 0
+    },
+    "invalid_counts": {
+      "invalid_date": 0,
+      "invalid_date_rows_in_removed_sample": 0,
+      "quantity_parse_failed": 0,
+      "unit_price_parse_failed": 0,
+      "line_total_parse_failed": 0,
+      "quantity_zero_or_negative": 0,
+      "unit_price_negative": 0,
+      "line_total_negative": 339627
+    },
+    "explains_current_processed_row_count": true,
+    "recommendation": "regenerate_to_processed_v2"
+  },
+  "sample_output_path": "C:\\Users\\Admin\\Documents\\Study\\Intro to Data Science and AI\\Demand-Forecasting-for-Fashion\\reports\\tables\\transactions_removed_rows_sample.csv",
+  "sample_row_count": 1000,
+  "removed_rows_example_counts": {
+    "first_sample_reason_labels": [
+      "line_total_negative",
+      "line_total_negative",
+      "line_total_negative",
+      "line_total_negative",
+      "line_total_negative",
+      "line_total_negative",
+      "line_total_negative",
+      "line_total_negative",
+      "line_total_negative",
+      "line_total_negative"
+    ]
+  }
+}

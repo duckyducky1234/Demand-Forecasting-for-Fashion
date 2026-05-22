@@ -1,0 +1,27 @@
+forecast_week_start,category,sub_category,forecast_quantity,model_name,recent_avg_quantity,recent_growth_signal,reliability_label,generated_at
+2025-03-24,children,accessories,976.0,seasonal_naive_52,622.75,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,children,baby (0-12 months),999.0,seasonal_naive_52,597.25,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,children,coats,875.0,seasonal_naive_52,613.5,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,children,"girl and boy (1-5 years, 6-14 years)",13650.0,seasonal_naive_52,2346.75,up,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,children,pajamas,906.0,seasonal_naive_52,598.5,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,children,sweaters,901.0,seasonal_naive_52,626.5,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,feminine,accessories,1450.0,seasonal_naive_52,929.25,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,feminine,coats and blazers,2979.0,seasonal_naive_52,1823.25,flat,high,2026-05-14T03:26:30.654350+00:00
+2025-03-24,feminine,dresses and jumpsuits,8986.0,seasonal_naive_52,2715.5,up,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,feminine,lingerie and pajamas,1385.0,seasonal_naive_52,906.25,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,feminine,pants and jeans,2936.0,seasonal_naive_52,1817.5,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,feminine,shirts and blouses,9017.0,seasonal_naive_52,2732.25,up,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,feminine,skirts and shorts,2881.0,seasonal_naive_52,1805.75,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,feminine,sportswear,2896.0,seasonal_naive_52,1790.75,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,feminine,suits and sets,2971.0,seasonal_naive_52,1825.0,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,feminine,sweaters and knitwear,2904.0,seasonal_naive_52,1836.75,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,feminine,t-shirts and tops,2855.0,seasonal_naive_52,1783.75,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,masculine,accessories,1415.0,seasonal_naive_52,927.5,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,masculine,coats and blazers,2689.0,seasonal_naive_52,1837.5,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,masculine,pants and jeans,2775.0,seasonal_naive_52,1868.5,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,masculine,shirts,8952.0,seasonal_naive_52,2727.5,up,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,masculine,sportswear,2769.0,seasonal_naive_52,1838.75,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,masculine,suits and blazers,2756.0,seasonal_naive_52,1862.5,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,masculine,sweaters and sweatshirts,2829.0,seasonal_naive_52,1879.25,flat,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,masculine,t-shirts and polos,9286.0,seasonal_naive_52,2731.75,up,medium,2026-05-14T03:26:30.654350+00:00
+2025-03-24,masculine,underwear and pajamas,1383.0,seasonal_naive_52,930.5,flat,medium,2026-05-14T03:26:30.654350+00:00

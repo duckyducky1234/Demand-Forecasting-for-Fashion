@@ -1,0 +1,18 @@
+project_root: .
+data:
+  raw: data/raw
+  processed: data/processed
+  marts: data/marts
+  poc_data: data/poc_data
+reports:
+  root: reports
+  tables: reports/tables
+  figures: reports/figures
+  metrics: reports/metrics
+  html: reports/html
+models:
+  artifacts: models/artifacts
+services:
+  legacy_python_service: python_service
+  backend_src: src/api
+  frontend_root: frontend

@@ -1,0 +1,241 @@
+tables:
+  customers:
+    raw_file: customers.csv
+    processed_file: customers.parquet
+    required_columns:
+      - customer_id
+      - name
+      - email
+      - telephone
+      - city
+      - country
+      - gender
+      - date_of_birth
+      - job_title
+    unique_key:
+      - customer_id
+    date_columns:
+      - date_of_birth
+    placeholder_checks:
+      unknown:
+        - job_title
+    pii_columns:
+      - name
+      - email
+      - telephone
+      - date_of_birth
+    raw_to_processed_columns:
+      Customer ID: customer_id
+      Name: name
+      Email: email
+      Telephone: telephone
+      City: city
+      Country: country
+      Gender: gender
+      Date Of Birth: date_of_birth
+      Job Title: job_title
+
+  discounts:
+    raw_file: discounts.csv
+    processed_file: discounts.parquet
+    required_columns:
+      - start
+      - end
+      - discount
+      - description
+      - category
+      - sub_category
+    date_columns:
+      - start
+      - end
+    numeric_columns:
+      - discount
+    non_negative_columns:
+      - discount
+    placeholder_checks:
+      all:
+        - category
+        - sub_category
+    date_order:
+      start: end
+    raw_to_processed_columns:
+      Start: start
+      End: end
+      Discont: discount
+      Description: description
+      Category: category
+      Sub Category: sub_category
+
+  employees:
+    raw_file: employees.csv
+    processed_file: employees.parquet
+    required_columns:
+      - employee_id
+      - store_id
+      - name
+      - position
+    unique_key:
+      - employee_id
+    raw_to_processed_columns:
+      Employee ID: employee_id
+      Store ID: store_id
+      Name: name
+      Position: position
+
+  products:
+    raw_file: products.csv
+    processed_file: products.parquet
+    required_columns:
+      - product_id
+      - category
+      - sub_category
+      - description_pt
+      - description_de
+      - description_fr
+      - description_es
+      - description_en
+      - description_zh
+      - color
+      - sizes
+      - production_cost
+    unique_key:
+      - product_id
+    numeric_columns:
+      - production_cost
+    non_negative_columns:
+      - production_cost
+    placeholder_checks:
+      unknown:
+        - color
+        - sizes
+    raw_to_processed_columns:
+      Product ID: product_id
+      Category: category
+      Sub Category: sub_category
+      Description PT: description_pt
+      Description DE: description_de
+      Description FR: description_fr
+      Description ES: description_es
+      Description EN: description_en
+      Description ZH: description_zh
+      Color: color
+      Sizes: sizes
+      Production Cost: production_cost
+
+  stores:
+    raw_file: stores.csv
+    processed_file: stores.parquet
+    required_columns:
+      - store_id
+      - country
+      - city
+      - store_name
+      - number_of_employees
+      - zip_code
+      - latitude
+      - longitude
+    unique_key:
+      - store_id
+    numeric_columns:
+      - number_of_employees
+      - latitude
+      - longitude
+    latitude_column: latitude
+    longitude_column: longitude
+    raw_to_processed_columns:
+      Store ID: store_id
+      Country: country
+      City: city
+      Store Name: store_name
+      Number of Employees: number_of_employees
+      ZIP Code: zip_code
+      Latitude: latitude
+      Longitude: longitude
+
+  transactions:
+    raw_file: transactions.csv
+    processed_file: transactions.parquet
+    required_columns:
+      - invoice_id
+      - line
+      - customer_id
+      - product_id
+      - size
+      - color
+      - unit_price
+      - quantity
+      - date
+      - discount
+      - line_total
+      - store_id
+      - employee_id
+      - currency
+      - currency_symbol
+      - sku
+      - transaction_type
+      - payment_method
+      - invoice_total
+      - year
+      - month
+      - day
+      - weekday
+      - hour
+    duplicate_report_key:
+      - invoice_id
+      - line
+    date_columns:
+      - date
+    numeric_columns:
+      - line
+      - customer_id
+      - product_id
+      - unit_price
+      - quantity
+      - discount
+      - line_total
+      - store_id
+      - employee_id
+      - invoice_total
+      - year
+      - month
+      - day
+      - weekday
+      - hour
+    positive_columns:
+      - quantity
+    non_negative_columns:
+      - unit_price
+      - line_total
+      - discount
+    placeholder_checks:
+      unknown:
+        - color
+        - size
+        - invoice_id
+    raw_to_processed_columns:
+      Invoice ID: invoice_id
+      Line: line
+      Customer ID: customer_id
+      Product ID: product_id
+      Size: size
+      Color: color
+      Unit Price: unit_price
+      Quantity: quantity
+      Date: date
+      Discount: discount
+      Line Total: line_total
+      Store ID: store_id
+      Employee ID: employee_id
+      Currency: currency
+      Currency Symbol: currency_symbol
+      SKU: sku
+      Transaction Type: transaction_type
+      Payment Method: payment_method
+      Invoice Total: invoice_total
+
+pii_policy:
+  forbidden_targets:
+    - marts
+    - api_responses
+    - dashboard
+    - chatbot

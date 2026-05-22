@@ -1,0 +1,625 @@
+week_start,category,sub_category,actual_quantity,revenue,forecast_quantity,absolute_error,percentage_error,model_name,split_flag
+2024-10-07,children,accessories,3598,169574.2,2251.0,1347.0,-0.3743746525847693,seasonal_naive_52,test
+2024-10-14,children,accessories,994,59939.5,829.0,165.0,-0.1659959758551308,seasonal_naive_52,test
+2024-10-21,children,accessories,994,56968.0,824.0,170.0,-0.1710261569416499,seasonal_naive_52,test
+2024-10-28,children,accessories,911,57343.5,754.0,157.0,-0.17233809001097694,seasonal_naive_52,test
+2024-11-04,children,accessories,796,48814.0,830.0,34.0,0.04271356783919598,seasonal_naive_52,test
+2024-11-11,children,accessories,887,51517.0,722.0,165.0,-0.18602029312288612,seasonal_naive_52,test
+2024-11-18,children,accessories,773,45228.5,756.0,17.0,-0.02199223803363519,seasonal_naive_52,test
+2024-11-25,children,accessories,1314,59739.4,1281.0,33.0,-0.02511415525114155,seasonal_naive_52,test
+2024-12-02,children,accessories,1607,94229.0,1346.0,261.0,-0.1624144368388301,seasonal_naive_52,test
+2024-12-09,children,accessories,1511,89963.0,1253.0,258.0,-0.17074784910655194,seasonal_naive_52,test
+2024-12-16,children,accessories,3124,107356.5,3547.0,423.0,0.1354033290653009,seasonal_naive_52,test
+2024-12-23,children,accessories,5045,134898.75,4647.0,398.0,-0.07888999008919723,seasonal_naive_52,test
+2024-12-30,children,accessories,1616,49268.95,629.0,987.0,-0.6107673267326733,seasonal_naive_52,test
+2025-01-06,children,accessories,562,15463.2,567.0,5.0,0.008896797153024912,seasonal_naive_52,test
+2025-01-13,children,accessories,500,18264.6,628.0,128.0,0.256,seasonal_naive_52,test
+2025-01-20,children,accessories,575,18036.65,521.0,54.0,-0.09391304347826086,seasonal_naive_52,test
+2025-01-27,children,accessories,565,21287.35,608.0,43.0,0.07610619469026549,seasonal_naive_52,test
+2025-02-03,children,accessories,623,23354.2,669.0,46.0,0.0738362760834671,seasonal_naive_52,test
+2025-02-10,children,accessories,580,20359.2,574.0,6.0,-0.010344827586206896,seasonal_naive_52,test
+2025-02-17,children,accessories,650,23337.4,566.0,84.0,-0.12923076923076923,seasonal_naive_52,test
+2025-02-24,children,accessories,658,27142.55,774.0,116.0,0.1762917933130699,seasonal_naive_52,test
+2025-03-03,children,accessories,842,36500.0,851.0,9.0,0.010688836104513063,seasonal_naive_52,test
+2025-03-10,children,accessories,819,35302.0,800.0,19.0,-0.0231990231990232,seasonal_naive_52,test
+2025-03-17,children,accessories,172,7301.0,894.0,722.0,4.1976744186046515,seasonal_naive_52,test
+2024-10-07,children,baby (0-12 months),998,99619.0,877.0,121.0,-0.12124248496993988,seasonal_naive_52,test
+2024-10-14,children,baby (0-12 months),933,88953.0,782.0,151.0,-0.16184351554126475,seasonal_naive_52,test
+2024-10-21,children,baby (0-12 months),997,89285.5,825.0,172.0,-0.17251755265797392,seasonal_naive_52,test
+2024-10-28,children,baby (0-12 months),921,81552.5,740.0,181.0,-0.1965255157437568,seasonal_naive_52,test
+2024-11-04,children,baby (0-12 months),840,77582.0,845.0,5.0,0.005952380952380952,seasonal_naive_52,test
+2024-11-11,children,baby (0-12 months),819,81862.0,685.0,134.0,-0.16361416361416362,seasonal_naive_52,test
+2024-11-18,children,baby (0-12 months),767,80001.0,718.0,49.0,-0.06388526727509779,seasonal_naive_52,test
+2024-11-25,children,baby (0-12 months),1367,115147.8,1255.0,112.0,-0.08193123628383321,seasonal_naive_52,test
+2024-12-02,children,baby (0-12 months),1509,147159.5,1341.0,168.0,-0.11133200795228629,seasonal_naive_52,test
+2024-12-09,children,baby (0-12 months),1471,149611.5,1259.0,212.0,-0.1441196464989803,seasonal_naive_52,test
+2024-12-16,children,baby (0-12 months),3159,179475.0,3414.0,255.0,0.08072174738841406,seasonal_naive_52,test
+2024-12-23,children,baby (0-12 months),5051,225453.0,4682.0,369.0,-0.07305484062561869,seasonal_naive_52,test
+2024-12-30,children,baby (0-12 months),1484,76680.4,614.0,870.0,-0.5862533692722371,seasonal_naive_52,test
+2025-01-06,children,baby (0-12 months),541,31852.0,594.0,53.0,0.09796672828096119,seasonal_naive_52,test
+2025-01-13,children,baby (0-12 months),548,30143.75,580.0,32.0,0.058394160583941604,seasonal_naive_52,test
+2025-01-20,children,baby (0-12 months),549,31253.0,563.0,14.0,0.025500910746812388,seasonal_naive_52,test
+2025-01-27,children,baby (0-12 months),573,39609.6,578.0,5.0,0.008726003490401396,seasonal_naive_52,test
+2025-02-03,children,baby (0-12 months),616,36961.85,638.0,22.0,0.03571428571428571,seasonal_naive_52,test
+2025-02-10,children,baby (0-12 months),527,32472.8,599.0,72.0,0.1366223908918406,seasonal_naive_52,test
+2025-02-17,children,baby (0-12 months),586,36327.85,597.0,11.0,0.01877133105802048,seasonal_naive_52,test
+2025-02-24,children,baby (0-12 months),642,42859.65,724.0,82.0,0.1277258566978193,seasonal_naive_52,test
+2025-03-03,children,baby (0-12 months),791,58828.5,881.0,90.0,0.11378002528445007,seasonal_naive_52,test
+2025-03-10,children,baby (0-12 months),803,69063.5,827.0,24.0,0.029887920298879204,seasonal_naive_52,test
+2025-03-17,children,baby (0-12 months),153,12390.5,816.0,663.0,4.333333333333333,seasonal_naive_52,test
+2024-10-07,children,coats,967,146419.5,874.0,93.0,-0.09617373319544985,seasonal_naive_52,test
+2024-10-14,children,coats,1022,171780.0,845.0,177.0,-0.17318982387475537,seasonal_naive_52,test
+2024-10-21,children,coats,943,143561.5,837.0,106.0,-0.11240721102863202,seasonal_naive_52,test
+2024-10-28,children,coats,900,149015.0,739.0,161.0,-0.17888888888888888,seasonal_naive_52,test
+2024-11-04,children,coats,823,140973.5,790.0,33.0,-0.040097205346294046,seasonal_naive_52,test
+2024-11-11,children,coats,845,128541.5,681.0,164.0,-0.1940828402366864,seasonal_naive_52,test
+2024-11-18,children,coats,799,132796.0,726.0,73.0,-0.09136420525657071,seasonal_naive_52,test
+2024-11-25,children,coats,1332,182136.7,1243.0,89.0,-0.06681681681681682,seasonal_naive_52,test
+2024-12-02,children,coats,1575,280054.5,1267.0,308.0,-0.19555555555555557,seasonal_naive_52,test
+2024-12-09,children,coats,1425,238380.5,1290.0,135.0,-0.09473684210526316,seasonal_naive_52,test
+2024-12-16,children,coats,3147,311215.0,3363.0,216.0,0.06863679694947569,seasonal_naive_52,test
+2024-12-23,children,coats,5026,382987.0,4655.0,371.0,-0.07381615598885793,seasonal_naive_52,test
+2024-12-30,children,coats,4999,312410.21,4827.0,172.0,-0.034406881376275254,seasonal_naive_52,test
+2025-01-06,children,coats,2579,149945.51,1767.0,812.0,-0.31485071733229936,seasonal_naive_52,test
+2025-01-13,children,coats,523,53582.75,596.0,73.0,0.13957934990439771,seasonal_naive_52,test
+2025-01-20,children,coats,572,59045.1,554.0,18.0,-0.03146853146853147,seasonal_naive_52,test
+2025-01-27,children,coats,582,63757.9,578.0,4.0,-0.006872852233676976,seasonal_naive_52,test
+2025-02-03,children,coats,596,59188.9,636.0,40.0,0.06711409395973154,seasonal_naive_52,test
+2025-02-10,children,coats,574,55436.55,576.0,2.0,0.003484320557491289,seasonal_naive_52,test
+2025-02-17,children,coats,620,63784.0,652.0,32.0,0.05161290322580645,seasonal_naive_52,test
+2025-02-24,children,coats,698,100380.15,743.0,45.0,0.06446991404011461,seasonal_naive_52,test
+2025-03-03,children,coats,760,116179.5,890.0,130.0,0.17105263157894737,seasonal_naive_52,test
+2025-03-10,children,coats,834,120235.0,877.0,43.0,0.05155875299760192,seasonal_naive_52,test
+2025-03-17,children,coats,162,24953.0,858.0,696.0,4.296296296296297,seasonal_naive_52,test
+2024-10-07,children,"girl and boy (1-5 years, 6-14 years)",863,119815.0,859.0,4.0,-0.004634994206257242,seasonal_naive_52,test
+2024-10-14,children,"girl and boy (1-5 years, 6-14 years)",987,139532.5,865.0,122.0,-0.12360688956433637,seasonal_naive_52,test
+2024-10-21,children,"girl and boy (1-5 years, 6-14 years)",956,131641.0,886.0,70.0,-0.07322175732217573,seasonal_naive_52,test
+2024-10-28,children,"girl and boy (1-5 years, 6-14 years)",900,123741.0,753.0,147.0,-0.16333333333333333,seasonal_naive_52,test
+2024-11-04,children,"girl and boy (1-5 years, 6-14 years)",822,113867.0,763.0,59.0,-0.07177615571776155,seasonal_naive_52,test
+2024-11-11,children,"girl and boy (1-5 years, 6-14 years)",844,122296.0,701.0,143.0,-0.16943127962085308,seasonal_naive_52,test
+2024-11-18,children,"girl and boy (1-5 years, 6-14 years)",787,124756.5,727.0,60.0,-0.07623888182973317,seasonal_naive_52,test
+2024-11-25,children,"girl and boy (1-5 years, 6-14 years)",1358,151176.7,1317.0,41.0,-0.030191458026509573,seasonal_naive_52,test
+2024-12-02,children,"girl and boy (1-5 years, 6-14 years)",1548,219148.0,1272.0,276.0,-0.17829457364341086,seasonal_naive_52,test
+2024-12-09,children,"girl and boy (1-5 years, 6-14 years)",1485,218532.5,1368.0,117.0,-0.07878787878787878,seasonal_naive_52,test
+2024-12-16,children,"girl and boy (1-5 years, 6-14 years)",3108,270710.25,3446.0,338.0,0.10875160875160875,seasonal_naive_52,test
+2024-12-23,children,"girl and boy (1-5 years, 6-14 years)",5076,330231.75,4534.0,542.0,-0.10677698975571316,seasonal_naive_52,test
+2024-12-30,children,"girl and boy (1-5 years, 6-14 years)",1596,124599.8,679.0,917.0,-0.5745614035087719,seasonal_naive_52,test
+2025-01-06,children,"girl and boy (1-5 years, 6-14 years)",555,45865.95,521.0,34.0,-0.06126126126126126,seasonal_naive_52,test
+2025-01-13,children,"girl and boy (1-5 years, 6-14 years)",540,45234.05,569.0,29.0,0.053703703703703705,seasonal_naive_52,test
+2025-01-20,children,"girl and boy (1-5 years, 6-14 years)",558,43296.25,599.0,41.0,0.07347670250896057,seasonal_naive_52,test
+2025-01-27,children,"girl and boy (1-5 years, 6-14 years)",637,61306.95,607.0,30.0,-0.04709576138147567,seasonal_naive_52,test
+2025-02-03,children,"girl and boy (1-5 years, 6-14 years)",568,56407.3,614.0,46.0,0.08098591549295775,seasonal_naive_52,test
+2025-02-10,children,"girl and boy (1-5 years, 6-14 years)",570,49878.3,607.0,37.0,0.06491228070175438,seasonal_naive_52,test
+2025-02-17,children,"girl and boy (1-5 years, 6-14 years)",599,53461.0,581.0,18.0,-0.03005008347245409,seasonal_naive_52,test
+2025-02-24,children,"girl and boy (1-5 years, 6-14 years)",662,73641.65,774.0,112.0,0.1691842900302115,seasonal_naive_52,test
+2025-03-03,children,"girl and boy (1-5 years, 6-14 years)",767,90558.5,873.0,106.0,0.13820078226857888,seasonal_naive_52,test
+2025-03-10,children,"girl and boy (1-5 years, 6-14 years)",5516,467017.06,7012.0,1496.0,0.271211022480058,seasonal_naive_52,test
+2025-03-17,children,"girl and boy (1-5 years, 6-14 years)",2442,200652.23,12100.0,9658.0,3.954954954954955,seasonal_naive_52,test
+2024-10-07,children,pajamas,862,82346.0,832.0,30.0,-0.03480278422273782,seasonal_naive_52,test
+2024-10-14,children,pajamas,1038,91304.5,883.0,155.0,-0.14932562620423892,seasonal_naive_52,test
+2024-10-21,children,pajamas,991,91756.0,854.0,137.0,-0.13824419778002017,seasonal_naive_52,test
+2024-10-28,children,pajamas,937,83760.5,770.0,167.0,-0.17822838847385272,seasonal_naive_52,test
+2024-11-04,children,pajamas,774,63916.5,810.0,36.0,0.046511627906976744,seasonal_naive_52,test
+2024-11-11,children,pajamas,823,80816.5,734.0,89.0,-0.10814094775212636,seasonal_naive_52,test
+2024-11-18,children,pajamas,796,75331.0,797.0,1.0,0.001256281407035176,seasonal_naive_52,test
+2024-11-25,children,pajamas,1323,93104.8,1314.0,9.0,-0.006802721088435374,seasonal_naive_52,test
+2024-12-02,children,pajamas,1590,143870.0,1340.0,250.0,-0.15723270440251572,seasonal_naive_52,test
+2024-12-09,children,pajamas,1436,137368.0,1369.0,67.0,-0.04665738161559889,seasonal_naive_52,test
+2024-12-16,children,pajamas,3131,174789.5,3487.0,356.0,0.11370169274992015,seasonal_naive_52,test
+2024-12-23,children,pajamas,5123,218256.0,4619.0,504.0,-0.09837985555338669,seasonal_naive_52,test
+2024-12-30,children,pajamas,1572,78259.7,663.0,909.0,-0.5782442748091603,seasonal_naive_52,test
+2025-01-06,children,pajamas,542,28585.95,567.0,25.0,0.046125461254612546,seasonal_naive_52,test
+2025-01-13,children,pajamas,536,27124.3,611.0,75.0,0.13992537313432835,seasonal_naive_52,test
+2025-01-20,children,pajamas,537,29830.5,566.0,29.0,0.054003724394785846,seasonal_naive_52,test
+2025-01-27,children,pajamas,568,33423.25,563.0,5.0,-0.008802816901408451,seasonal_naive_52,test
+2025-02-03,children,pajamas,622,37010.2,626.0,4.0,0.006430868167202572,seasonal_naive_52,test
+2025-02-10,children,pajamas,559,30462.85,625.0,66.0,0.11806797853309481,seasonal_naive_52,test
+2025-02-17,children,pajamas,643,38505.75,605.0,38.0,-0.05909797822706065,seasonal_naive_52,test
+2025-02-24,children,pajamas,681,50159.85,753.0,72.0,0.10572687224669604,seasonal_naive_52,test
+2025-03-03,children,pajamas,807,68592.5,942.0,135.0,0.16728624535315986,seasonal_naive_52,test
+2025-03-10,children,pajamas,748,59033.0,853.0,105.0,0.14037433155080214,seasonal_naive_52,test
+2025-03-17,children,pajamas,158,13178.5,838.0,680.0,4.30379746835443,seasonal_naive_52,test
+2024-10-07,children,sweaters,3579,336741.0,2222.0,1357.0,-0.3791561888795753,seasonal_naive_52,test
+2024-10-14,children,sweaters,977,112549.0,820.0,157.0,-0.16069600818833163,seasonal_naive_52,test
+2024-10-21,children,sweaters,955,105029.5,830.0,125.0,-0.13089005235602094,seasonal_naive_52,test
+2024-10-28,children,sweaters,908,104593.0,710.0,198.0,-0.21806167400881057,seasonal_naive_52,test
+2024-11-04,children,sweaters,823,101412.5,809.0,14.0,-0.01701093560145808,seasonal_naive_52,test
+2024-11-11,children,sweaters,939,104418.5,746.0,193.0,-0.2055378061767838,seasonal_naive_52,test
+2024-11-18,children,sweaters,827,98397.0,750.0,77.0,-0.09310761789600967,seasonal_naive_52,test
+2024-11-25,children,sweaters,1261,117318.7,1277.0,16.0,0.012688342585249802,seasonal_naive_52,test
+2024-12-02,children,sweaters,1595,192693.5,1327.0,268.0,-0.16802507836990596,seasonal_naive_52,test
+2024-12-09,children,sweaters,1404,170336.0,1344.0,60.0,-0.042735042735042736,seasonal_naive_52,test
+2024-12-16,children,sweaters,3203,235499.0,3473.0,270.0,0.0842959725257571,seasonal_naive_52,test
+2024-12-23,children,sweaters,5034,276198.25,4599.0,435.0,-0.0864123957091776,seasonal_naive_52,test
+2024-12-30,children,sweaters,4989,232534.16,4821.0,168.0,-0.03367408298256164,seasonal_naive_52,test
+2025-01-06,children,sweaters,2569,119797.48,1791.0,778.0,-0.302841572596341,seasonal_naive_52,test
+2025-01-13,children,sweaters,562,36686.65,600.0,38.0,0.06761565836298933,seasonal_naive_52,test
+2025-01-20,children,sweaters,587,43779.2,532.0,55.0,-0.09369676320272573,seasonal_naive_52,test
+2025-01-27,children,sweaters,601,47326.35,549.0,52.0,-0.08652246256239601,seasonal_naive_52,test
+2025-02-03,children,sweaters,596,42404.6,654.0,58.0,0.09731543624161074,seasonal_naive_52,test
+2025-02-10,children,sweaters,555,42116.7,605.0,50.0,0.09009009009009009,seasonal_naive_52,test
+2025-02-17,children,sweaters,634,43154.3,610.0,24.0,-0.03785488958990536,seasonal_naive_52,test
+2025-02-24,children,sweaters,714,71684.3,699.0,15.0,-0.02100840336134454,seasonal_naive_52,test
+2025-03-03,children,sweaters,821,93079.5,852.0,31.0,0.037758830694275276,seasonal_naive_52,test
+2025-03-10,children,sweaters,807,87471.0,845.0,38.0,0.04708798017348203,seasonal_naive_52,test
+2025-03-17,children,sweaters,164,18543.0,828.0,664.0,4.048780487804878,seasonal_naive_52,test
+2024-10-07,feminine,accessories,1489,77011.5,1253.0,236.0,-0.1584956346541303,seasonal_naive_52,test
+2024-10-14,feminine,accessories,1525,80812.5,1295.0,230.0,-0.15081967213114755,seasonal_naive_52,test
+2024-10-21,feminine,accessories,1488,68778.5,1288.0,200.0,-0.13440860215053763,seasonal_naive_52,test
+2024-10-28,feminine,accessories,1424,80281.0,1108.0,316.0,-0.22191011235955055,seasonal_naive_52,test
+2024-11-04,feminine,accessories,1217,63519.0,1240.0,23.0,0.018898931799506986,seasonal_naive_52,test
+2024-11-11,feminine,accessories,1264,71563.0,1183.0,81.0,-0.06408227848101265,seasonal_naive_52,test
+2024-11-18,feminine,accessories,1135,60910.0,1136.0,1.0,0.000881057268722467,seasonal_naive_52,test
+2024-11-25,feminine,accessories,1891,76622.2,1914.0,23.0,0.012162876784769964,seasonal_naive_52,test
+2024-12-02,feminine,accessories,2255,124870.0,1952.0,303.0,-0.1343680709534368,seasonal_naive_52,test
+2024-12-09,feminine,accessories,2205,120470.5,2020.0,185.0,-0.08390022675736962,seasonal_naive_52,test
+2024-12-16,feminine,accessories,4761,154908.75,5251.0,490.0,0.10291955471539592,seasonal_naive_52,test
+2024-12-23,feminine,accessories,7600,194059.5,7053.0,547.0,-0.07197368421052631,seasonal_naive_52,test
+2024-12-30,feminine,accessories,2195,62529.95,929.0,1266.0,-0.5767653758542142,seasonal_naive_52,test
+2025-01-06,feminine,accessories,864,26017.15,814.0,50.0,-0.05787037037037037,seasonal_naive_52,test
+2025-01-13,feminine,accessories,797,25487.4,914.0,117.0,0.1468005018820577,seasonal_naive_52,test
+2025-01-20,feminine,accessories,860,27868.25,868.0,8.0,0.009302325581395349,seasonal_naive_52,test
+2025-01-27,feminine,accessories,912,32319.7,890.0,22.0,-0.02412280701754386,seasonal_naive_52,test
+2025-02-03,feminine,accessories,863,30490.75,929.0,66.0,0.07647740440324449,seasonal_naive_52,test
+2025-02-10,feminine,accessories,915,31361.55,856.0,59.0,-0.06448087431693988,seasonal_naive_52,test
+2025-02-17,feminine,accessories,935,31040.7,989.0,54.0,0.057754010695187166,seasonal_naive_52,test
+2025-02-24,feminine,accessories,1005,46666.9,1098.0,93.0,0.09253731343283582,seasonal_naive_52,test
+2025-03-03,feminine,accessories,1245,62458.0,1358.0,113.0,0.09076305220883533,seasonal_naive_52,test
+2025-03-10,feminine,accessories,1203,54968.5,1238.0,35.0,0.029093931837073983,seasonal_naive_52,test
+2025-03-17,feminine,accessories,264,12143.5,1355.0,1091.0,4.132575757575758,seasonal_naive_52,test
+2024-10-07,feminine,coats and blazers,2703,528669.0,2565.0,138.0,-0.051054384017758046,seasonal_naive_52,test
+2024-10-14,feminine,coats and blazers,2881,569045.0,2626.0,255.0,-0.08851093370357514,seasonal_naive_52,test
+2024-10-21,feminine,coats and blazers,2811,527354.0,2664.0,147.0,-0.052294557097118465,seasonal_naive_52,test
+2024-10-28,feminine,coats and blazers,2735,523299.5,2363.0,372.0,-0.1360146252285192,seasonal_naive_52,test
+2024-11-04,feminine,coats and blazers,2431,490302.5,2500.0,69.0,0.028383381324557796,seasonal_naive_52,test
+2024-11-11,feminine,coats and blazers,2546,498462.5,2242.0,304.0,-0.11940298507462686,seasonal_naive_52,test
+2024-11-18,feminine,coats and blazers,2389,479993.5,2234.0,155.0,-0.0648807032231059,seasonal_naive_52,test
+2024-11-25,feminine,coats and blazers,3921,621168.3,3950.0,29.0,0.007396072430502423,seasonal_naive_52,test
+2024-12-02,feminine,coats and blazers,4589,922726.0,4067.0,522.0,-0.11375027239049902,seasonal_naive_52,test
+2024-12-09,feminine,coats and blazers,4375,871738.5,4047.0,328.0,-0.07497142857142858,seasonal_naive_52,test
+2024-12-16,feminine,coats and blazers,9437,1123030.5,10347.0,910.0,0.09642894987813924,seasonal_naive_52,test
+2024-12-23,feminine,coats and blazers,15517,1434680.5,14107.0,1410.0,-0.09086808017013598,seasonal_naive_52,test
+2024-12-30,feminine,coats and blazers,8209,684818.11,6146.0,2063.0,-0.2513095383116092,seasonal_naive_52,test
+2025-01-06,feminine,coats and blazers,3645,293318.94,2761.0,884.0,-0.24252400548696845,seasonal_naive_52,test
+2025-01-13,feminine,coats and blazers,1742,198544.6,1851.0,109.0,0.06257175660160735,seasonal_naive_52,test
+2025-01-20,feminine,coats and blazers,1699,192262.3,1641.0,58.0,-0.034137728075338436,seasonal_naive_52,test
+2025-01-27,feminine,coats and blazers,1746,235148.55,1699.0,47.0,-0.026918671248568157,seasonal_naive_52,test
+2025-02-03,feminine,coats and blazers,1804,246736.5,1866.0,62.0,0.03436807095343681,seasonal_naive_52,test
+2025-02-10,feminine,coats and blazers,1697,212088.85,1782.0,85.0,0.05008839127872716,seasonal_naive_52,test
+2025-02-17,feminine,coats and blazers,1750,209703.65,1770.0,20.0,0.011428571428571429,seasonal_naive_52,test
+2025-02-24,feminine,coats and blazers,2032,317823.35,2222.0,190.0,0.09350393700787402,seasonal_naive_52,test
+2025-03-03,feminine,coats and blazers,2319,405951.5,2570.0,251.0,0.10823630875377317,seasonal_naive_52,test
+2025-03-10,feminine,coats and blazers,2415,423751.0,2502.0,87.0,0.03602484472049689,seasonal_naive_52,test
+2025-03-17,feminine,coats and blazers,527,94624.5,2605.0,2078.0,3.9430740037950662,seasonal_naive_52,test
+2024-10-07,feminine,dresses and jumpsuits,2707,440674.0,2606.0,101.0,-0.03731067602512006,seasonal_naive_52,test
+2024-10-14,feminine,dresses and jumpsuits,2999,502673.0,2516.0,483.0,-0.1610536845615205,seasonal_naive_52,test
+2024-10-21,feminine,dresses and jumpsuits,2851,477035.0,2574.0,277.0,-0.0971588916169765,seasonal_naive_52,test
+2024-10-28,feminine,dresses and jumpsuits,2748,437524.0,2404.0,344.0,-0.12518195050946143,seasonal_naive_52,test
+2024-11-04,feminine,dresses and jumpsuits,2457,415405.0,2536.0,79.0,0.032153032153032154,seasonal_naive_52,test
+2024-11-11,feminine,dresses and jumpsuits,2599,418398.5,2270.0,329.0,-0.1265871489034244,seasonal_naive_52,test
+2024-11-18,feminine,dresses and jumpsuits,2375,418646.5,2249.0,126.0,-0.053052631578947365,seasonal_naive_52,test
+2024-11-25,feminine,dresses and jumpsuits,3920,535389.6,3983.0,63.0,0.01607142857142857,seasonal_naive_52,test
+2024-12-02,feminine,dresses and jumpsuits,4756,784983.0,4151.0,605.0,-0.12720773759461732,seasonal_naive_52,test
+2024-12-09,feminine,dresses and jumpsuits,4357,765962.0,3915.0,442.0,-0.10144594904750975,seasonal_naive_52,test
+2024-12-16,feminine,dresses and jumpsuits,9419,924345.25,10248.0,829.0,0.08801358955303111,seasonal_naive_52,test
+2024-12-23,feminine,dresses and jumpsuits,15090,1177846.5,13975.0,1115.0,-0.07388999337309476,seasonal_naive_52,test
+2024-12-30,feminine,dresses and jumpsuits,4687,423400.4,1906.0,2781.0,-0.5933432899509281,seasonal_naive_52,test
+2025-01-06,feminine,dresses and jumpsuits,1648,169957.55,1685.0,37.0,0.022451456310679612,seasonal_naive_52,test
+2025-01-13,feminine,dresses and jumpsuits,1683,174240.7,1714.0,31.0,0.0184194890077243,seasonal_naive_52,test
+2025-01-20,feminine,dresses and jumpsuits,1696,159967.2,1603.0,93.0,-0.05483490566037736,seasonal_naive_52,test
+2025-01-27,feminine,dresses and jumpsuits,1813,203560.95,1698.0,115.0,-0.063430777716492,seasonal_naive_52,test
+2025-02-03,feminine,dresses and jumpsuits,1730,179621.05,1910.0,180.0,0.10404624277456648,seasonal_naive_52,test
+2025-02-10,feminine,dresses and jumpsuits,1687,174345.8,1665.0,22.0,-0.013040901007705987,seasonal_naive_52,test
+2025-02-17,feminine,dresses and jumpsuits,1804,181796.7,1777.0,27.0,-0.014966740576496674,seasonal_naive_52,test
+2025-02-24,feminine,dresses and jumpsuits,2148,279097.15,2247.0,99.0,0.046089385474860335,seasonal_naive_52,test
+2025-03-03,feminine,dresses and jumpsuits,2413,375190.0,2498.0,85.0,0.035225859925404064,seasonal_naive_52,test
+2025-03-10,feminine,dresses and jumpsuits,4637,537473.31,5536.0,899.0,0.1938753504420962,seasonal_naive_52,test
+2025-03-17,feminine,dresses and jumpsuits,1664,170053.1,8250.0,6586.0,3.9579326923076925,seasonal_naive_52,test
+2024-10-07,feminine,lingerie and pajamas,1561,140685.5,1295.0,266.0,-0.17040358744394618,seasonal_naive_52,test
+2024-10-14,feminine,lingerie and pajamas,1542,137855.5,1260.0,282.0,-0.1828793774319066,seasonal_naive_52,test
+2024-10-21,feminine,lingerie and pajamas,1400,117862.0,1299.0,101.0,-0.07214285714285715,seasonal_naive_52,test
+2024-10-28,feminine,lingerie and pajamas,1413,120996.0,1104.0,309.0,-0.21868365180467092,seasonal_naive_52,test
+2024-11-04,feminine,lingerie and pajamas,1233,126523.5,1259.0,26.0,0.021086780210867802,seasonal_naive_52,test
+2024-11-11,feminine,lingerie and pajamas,1178,113747.5,1030.0,148.0,-0.12563667232597622,seasonal_naive_52,test
+2024-11-18,feminine,lingerie and pajamas,1182,115055.5,1104.0,78.0,-0.06598984771573604,seasonal_naive_52,test
+2024-11-25,feminine,lingerie and pajamas,2007,154070.1,1931.0,76.0,-0.037867463876432486,seasonal_naive_52,test
+2024-12-02,feminine,lingerie and pajamas,2276,215660.0,2052.0,224.0,-0.0984182776801406,seasonal_naive_52,test
+2024-12-09,feminine,lingerie and pajamas,2156,200902.5,2001.0,155.0,-0.07189239332096475,seasonal_naive_52,test
+2024-12-16,feminine,lingerie and pajamas,4628,261662.75,5191.0,563.0,0.12165082108902334,seasonal_naive_52,test
+2024-12-23,feminine,lingerie and pajamas,7574,338376.5,7171.0,403.0,-0.05320834433588593,seasonal_naive_52,test
+2024-12-30,feminine,lingerie and pajamas,2450,125343.1,913.0,1537.0,-0.6273469387755102,seasonal_naive_52,test
+2025-01-06,feminine,lingerie and pajamas,875,47243.15,819.0,56.0,-0.064,seasonal_naive_52,test
+2025-01-13,feminine,lingerie and pajamas,858,46743.15,896.0,38.0,0.04428904428904429,seasonal_naive_52,test
+2025-01-20,feminine,lingerie and pajamas,881,47723.4,894.0,13.0,0.014755959137343927,seasonal_naive_52,test
+2025-01-27,feminine,lingerie and pajamas,969,59161.75,889.0,80.0,-0.0825593395252838,seasonal_naive_52,test
+2025-02-03,feminine,lingerie and pajamas,887,56848.85,932.0,45.0,0.05073280721533258,seasonal_naive_52,test
+2025-02-10,feminine,lingerie and pajamas,849,46980.1,857.0,8.0,0.009422850412249705,seasonal_naive_52,test
+2025-02-17,feminine,lingerie and pajamas,912,51296.3,965.0,53.0,0.0581140350877193,seasonal_naive_52,test
+2025-02-24,feminine,lingerie and pajamas,991,65933.5,1166.0,175.0,0.17658930373360243,seasonal_naive_52,test
+2025-03-03,feminine,lingerie and pajamas,1235,97984.5,1303.0,68.0,0.05506072874493927,seasonal_naive_52,test
+2025-03-10,feminine,lingerie and pajamas,1148,97123.0,1305.0,157.0,0.1367595818815331,seasonal_naive_52,test
+2025-03-17,feminine,lingerie and pajamas,251,18479.5,1299.0,1048.0,4.175298804780876,seasonal_naive_52,test
+2024-10-07,feminine,pants and jeans,2717,466430.5,2540.0,177.0,-0.06514538093485461,seasonal_naive_52,test
+2024-10-14,feminine,pants and jeans,2988,545320.5,2576.0,412.0,-0.13788487282463185,seasonal_naive_52,test
+2024-10-21,feminine,pants and jeans,2849,517878.0,2473.0,376.0,-0.13197613197613198,seasonal_naive_52,test
+2024-10-28,feminine,pants and jeans,2688,488123.5,2334.0,354.0,-0.13169642857142858,seasonal_naive_52,test
+2024-11-04,feminine,pants and jeans,2436,454990.5,2407.0,29.0,-0.011904761904761904,seasonal_naive_52,test
+2024-11-11,feminine,pants and jeans,2529,465863.5,2163.0,366.0,-0.14472123368920523,seasonal_naive_52,test
+2024-11-18,feminine,pants and jeans,2278,419414.5,2237.0,41.0,-0.017998244073748903,seasonal_naive_52,test
+2024-11-25,feminine,pants and jeans,4006,560992.1,3813.0,193.0,-0.04817773339990015,seasonal_naive_52,test
+2024-12-02,feminine,pants and jeans,4608,838751.0,3995.0,613.0,-0.1330295138888889,seasonal_naive_52,test
+2024-12-09,feminine,pants and jeans,4275,829650.0,4017.0,258.0,-0.060350877192982454,seasonal_naive_52,test
+2024-12-16,feminine,pants and jeans,9401,1038069.75,10469.0,1068.0,0.11360493564514414,seasonal_naive_52,test
+2024-12-23,feminine,pants and jeans,15345,1278696.25,13954.0,1391.0,-0.09064841968067774,seasonal_naive_52,test
+2024-12-30,feminine,pants and jeans,4597,453777.6,1943.0,2654.0,-0.5773330432891016,seasonal_naive_52,test
+2025-01-06,feminine,pants and jeans,1570,174334.1,1679.0,109.0,0.06942675159235669,seasonal_naive_52,test
+2025-01-13,feminine,pants and jeans,1626,175328.25,1734.0,108.0,0.06642066420664207,seasonal_naive_52,test
+2025-01-20,feminine,pants and jeans,1699,168254.7,1706.0,7.0,0.004120070629782225,seasonal_naive_52,test
+2025-01-27,feminine,pants and jeans,1761,220893.0,1755.0,6.0,-0.0034071550255536627,seasonal_naive_52,test
+2025-02-03,feminine,pants and jeans,1658,198339.15,1938.0,280.0,0.16887816646562123,seasonal_naive_52,test
+2025-02-10,feminine,pants and jeans,1692,200945.05,1820.0,128.0,0.07565011820330969,seasonal_naive_52,test
+2025-02-17,feminine,pants and jeans,1841,214465.55,1843.0,2.0,0.0010863661053775121,seasonal_naive_52,test
+2025-02-24,feminine,pants and jeans,1930,277230.3,2218.0,288.0,0.14922279792746113,seasonal_naive_52,test
+2025-03-03,feminine,pants and jeans,2430,378617.5,2652.0,222.0,0.09135802469135802,seasonal_naive_52,test
+2025-03-10,feminine,pants and jeans,2393,388450.5,2554.0,161.0,0.06727956539908066,seasonal_naive_52,test
+2025-03-17,feminine,pants and jeans,517,78227.5,2597.0,2080.0,4.02321083172147,seasonal_naive_52,test
+2024-10-07,feminine,shirts and blouses,2809,317522.0,2648.0,161.0,-0.05731577073691705,seasonal_naive_52,test
+2024-10-14,feminine,shirts and blouses,3075,341682.5,2409.0,666.0,-0.21658536585365853,seasonal_naive_52,test
+2024-10-21,feminine,shirts and blouses,2738,304763.0,2566.0,172.0,-0.06281957633308985,seasonal_naive_52,test
+2024-10-28,feminine,shirts and blouses,2771,313304.0,2276.0,495.0,-0.17863587152652471,seasonal_naive_52,test
+2024-11-04,feminine,shirts and blouses,2388,281661.5,2445.0,57.0,0.02386934673366834,seasonal_naive_52,test
+2024-11-11,feminine,shirts and blouses,2533,286591.5,2201.0,332.0,-0.13106987761547573,seasonal_naive_52,test
+2024-11-18,feminine,shirts and blouses,2413,285693.5,2241.0,172.0,-0.07128056361375881,seasonal_naive_52,test
+2024-11-25,feminine,shirts and blouses,3942,356819.2,3972.0,30.0,0.0076103500761035,seasonal_naive_52,test
+2024-12-02,feminine,shirts and blouses,4718,533917.5,4171.0,547.0,-0.11593895718524799,seasonal_naive_52,test
+2024-12-09,feminine,shirts and blouses,4479,525011.5,3947.0,532.0,-0.11877651261442286,seasonal_naive_52,test
+2024-12-16,feminine,shirts and blouses,9475,641387.5,10478.0,1003.0,0.1058575197889182,seasonal_naive_52,test
+2024-12-23,feminine,shirts and blouses,15182,820345.25,13976.0,1206.0,-0.07943617441707285,seasonal_naive_52,test
+2024-12-30,feminine,shirts and blouses,4763,298238.5,1935.0,2828.0,-0.5937434390090279,seasonal_naive_52,test
+2025-01-06,feminine,shirts and blouses,1655,116248.7,1699.0,44.0,0.026586102719033233,seasonal_naive_52,test
+2025-01-13,feminine,shirts and blouses,1643,109483.25,1736.0,93.0,0.05660377358490566,seasonal_naive_52,test
+2025-01-20,feminine,shirts and blouses,1696,107822.45,1633.0,63.0,-0.03714622641509434,seasonal_naive_52,test
+2025-01-27,feminine,shirts and blouses,1789,137268.6,1744.0,45.0,-0.02515371716042482,seasonal_naive_52,test
+2025-02-03,feminine,shirts and blouses,1662,126645.95,1844.0,182.0,0.1095066185318893,seasonal_naive_52,test
+2025-02-10,feminine,shirts and blouses,1726,119138.75,1717.0,9.0,-0.005214368482039398,seasonal_naive_52,test
+2025-02-17,feminine,shirts and blouses,1900,136591.6,1837.0,63.0,-0.03315789473684211,seasonal_naive_52,test
+2025-02-24,feminine,shirts and blouses,1996,178811.4,2252.0,256.0,0.1282565130260521,seasonal_naive_52,test
+2025-03-03,feminine,shirts and blouses,2530,248249.5,2507.0,23.0,-0.00909090909090909,seasonal_naive_52,test
+2025-03-10,feminine,shirts and blouses,4806,375180.96,5720.0,914.0,0.19017894298793175,seasonal_naive_52,test
+2025-03-17,feminine,shirts and blouses,1597,114098.41,8185.0,6588.0,4.125234815278647,seasonal_naive_52,test
+2024-10-07,feminine,skirts and shorts,2842,252968.0,2617.0,225.0,-0.07916959887403237,seasonal_naive_52,test
+2024-10-14,feminine,skirts and shorts,3027,265225.5,2498.0,529.0,-0.1747604889329369,seasonal_naive_52,test
+2024-10-21,feminine,skirts and shorts,2879,240310.5,2568.0,311.0,-0.1080236193122612,seasonal_naive_52,test
+2024-10-28,feminine,skirts and shorts,2765,230805.0,2415.0,350.0,-0.12658227848101267,seasonal_naive_52,test
+2024-11-04,feminine,skirts and shorts,2483,221521.0,2415.0,68.0,-0.02738622633910592,seasonal_naive_52,test
+2024-11-11,feminine,skirts and shorts,2520,211962.0,2142.0,378.0,-0.15,seasonal_naive_52,test
+2024-11-18,feminine,skirts and shorts,2368,204528.0,2289.0,79.0,-0.033361486486486486,seasonal_naive_52,test
+2024-11-25,feminine,skirts and shorts,3781,267083.6,3857.0,76.0,0.020100502512562814,seasonal_naive_52,test
+2024-12-02,feminine,skirts and shorts,4829,426075.5,4099.0,730.0,-0.15117001449575482,seasonal_naive_52,test
+2024-12-09,feminine,skirts and shorts,4195,372516.5,4041.0,154.0,-0.0367103694874851,seasonal_naive_52,test
+2024-12-16,feminine,skirts and shorts,9609,497887.0,10393.0,784.0,0.08159017587678219,seasonal_naive_52,test
+2024-12-23,feminine,skirts and shorts,15075,618158.25,14132.0,943.0,-0.06255389718076285,seasonal_naive_52,test
+2024-12-30,feminine,skirts and shorts,4626,220149.0,1999.0,2627.0,-0.5678772157371379,seasonal_naive_52,test
+2025-01-06,feminine,skirts and shorts,1674,88185.6,1679.0,5.0,0.002986857825567503,seasonal_naive_52,test
+2025-01-13,feminine,skirts and shorts,1609,87290.3,1763.0,154.0,0.09571162212554382,seasonal_naive_52,test
+2025-01-20,feminine,skirts and shorts,1677,84291.4,1716.0,39.0,0.023255813953488372,seasonal_naive_52,test
+2025-01-27,feminine,skirts and shorts,1803,105323.05,1761.0,42.0,-0.02329450915141431,seasonal_naive_52,test
+2025-02-03,feminine,skirts and shorts,1763,96782.75,1850.0,87.0,0.049347702779353374,seasonal_naive_52,test
+2025-02-10,feminine,skirts and shorts,1687,92428.8,1787.0,100.0,0.05927682276229994,seasonal_naive_52,test
+2025-02-17,feminine,skirts and shorts,1894,100401.8,1812.0,82.0,-0.04329461457233368,seasonal_naive_52,test
+2025-02-24,feminine,skirts and shorts,2042,128467.95,2215.0,173.0,0.08472086190009795,seasonal_naive_52,test
+2025-03-03,feminine,skirts and shorts,2348,177653.0,2610.0,262.0,0.11158432708688246,seasonal_naive_52,test
+2025-03-10,feminine,skirts and shorts,2350,181435.5,2579.0,229.0,0.09744680851063829,seasonal_naive_52,test
+2025-03-17,feminine,skirts and shorts,483,40943.0,2576.0,2093.0,4.333333333333333,seasonal_naive_52,test
+2024-10-07,feminine,sportswear,5463,602954.4,3947.0,1516.0,-0.27750320336811274,seasonal_naive_52,test
+2024-10-14,feminine,sportswear,2914,344938.5,2420.0,494.0,-0.1695264241592313,seasonal_naive_52,test
+2024-10-21,feminine,sportswear,2799,328619.5,2656.0,143.0,-0.051089674883887104,seasonal_naive_52,test
+2024-10-28,feminine,sportswear,2661,324014.0,2262.0,399.0,-0.14994363021420518,seasonal_naive_52,test
+2024-11-04,feminine,sportswear,2377,307477.5,2375.0,2.0,-0.0008413967185527977,seasonal_naive_52,test
+2024-11-11,feminine,sportswear,2586,309159.0,2173.0,413.0,-0.1597061098221191,seasonal_naive_52,test
+2024-11-18,feminine,sportswear,2296,298430.5,2181.0,115.0,-0.05008710801393728,seasonal_naive_52,test
+2024-11-25,feminine,sportswear,3870,392582.8,3891.0,21.0,0.005426356589147287,seasonal_naive_52,test
+2024-12-02,feminine,sportswear,4626,559797.5,4047.0,579.0,-0.1251621271076524,seasonal_naive_52,test
+2024-12-09,feminine,sportswear,4352,565059.0,3855.0,497.0,-0.11420036764705882,seasonal_naive_52,test
+2024-12-16,feminine,sportswear,9494,697013.0,10524.0,1030.0,0.10848957236149147,seasonal_naive_52,test
+2024-12-23,feminine,sportswear,15471,890229.75,14079.0,1392.0,-0.08997479154547218,seasonal_naive_52,test
+2024-12-30,feminine,sportswear,4491,300936.8,1844.0,2647.0,-0.5894010242707638,seasonal_naive_52,test
+2025-01-06,feminine,sportswear,1587,118866.2,1569.0,18.0,-0.011342155009451797,seasonal_naive_52,test
+2025-01-13,feminine,sportswear,1677,118346.35,1693.0,16.0,0.009540846750149075,seasonal_naive_52,test
+2025-01-20,feminine,sportswear,1666,120105.15,1739.0,73.0,0.043817527010804325,seasonal_naive_52,test
+2025-01-27,feminine,sportswear,1756,147632.8,1733.0,23.0,-0.013097949886104784,seasonal_naive_52,test
+2025-02-03,feminine,sportswear,1670,139822.4,1863.0,193.0,0.1155688622754491,seasonal_naive_52,test
+2025-02-10,feminine,sportswear,1733,142016.05,1698.0,35.0,-0.020196191575302943,seasonal_naive_52,test
+2025-02-17,feminine,sportswear,1859,142477.25,1754.0,105.0,-0.056481979558902634,seasonal_naive_52,test
+2025-02-24,feminine,sportswear,1981,194742.55,2268.0,287.0,0.14487632508833923,seasonal_naive_52,test
+2025-03-03,feminine,sportswear,2391,277088.5,2556.0,165.0,0.06900878293601004,seasonal_naive_52,test
+2025-03-10,feminine,sportswear,2306,260809.0,2699.0,393.0,0.17042497831743278,seasonal_naive_52,test
+2025-03-17,feminine,sportswear,485,51926.0,2532.0,2047.0,4.220618556701031,seasonal_naive_52,test
+2024-10-07,feminine,suits and sets,2817,765664.0,2598.0,219.0,-0.0777422790202343,seasonal_naive_52,test
+2024-10-14,feminine,suits and sets,3062,822437.0,2631.0,431.0,-0.14075767472240366,seasonal_naive_52,test
+2024-10-21,feminine,suits and sets,2894,836596.5,2477.0,417.0,-0.14409122322045612,seasonal_naive_52,test
+2024-10-28,feminine,suits and sets,2652,716040.5,2316.0,336.0,-0.12669683257918551,seasonal_naive_52,test
+2024-11-04,feminine,suits and sets,2362,681486.5,2462.0,100.0,0.04233700254022015,seasonal_naive_52,test
+2024-11-11,feminine,suits and sets,2563,728516.5,2291.0,272.0,-0.10612563402262973,seasonal_naive_52,test
+2024-11-18,feminine,suits and sets,2403,706926.0,2229.0,174.0,-0.07240948813982521,seasonal_naive_52,test
+2024-11-25,feminine,suits and sets,3891,871378.0,3866.0,25.0,-0.006425083526085839,seasonal_naive_52,test
+2024-12-02,feminine,suits and sets,4647,1323337.5,4086.0,561.0,-0.12072304712717882,seasonal_naive_52,test
+2024-12-09,feminine,suits and sets,4401,1294855.5,3927.0,474.0,-0.10770279481935924,seasonal_naive_52,test
+2024-12-16,feminine,suits and sets,9569,1680320.75,10457.0,888.0,0.09279966558679068,seasonal_naive_52,test
+2024-12-23,feminine,suits and sets,15412,2024636.0,13984.0,1428.0,-0.09265507396833636,seasonal_naive_52,test
+2024-12-30,feminine,suits and sets,4755,753391.35,1879.0,2876.0,-0.6048370136698212,seasonal_naive_52,test
+2025-01-06,feminine,suits and sets,1600,264650.55,1719.0,119.0,0.074375,seasonal_naive_52,test
+2025-01-13,feminine,suits and sets,1609,277940.55,1712.0,103.0,0.06401491609695463,seasonal_naive_52,test
+2025-01-20,feminine,suits and sets,1683,285609.5,1723.0,40.0,0.023767082590612002,seasonal_naive_52,test
+2025-01-27,feminine,suits and sets,1798,352554.15,1714.0,84.0,-0.04671857619577308,seasonal_naive_52,test
+2025-02-03,feminine,suits and sets,1765,332981.15,1856.0,91.0,0.05155807365439093,seasonal_naive_52,test
+2025-02-10,feminine,suits and sets,1792,323980.15,1737.0,55.0,-0.030691964285714284,seasonal_naive_52,test
+2025-02-17,feminine,suits and sets,1839,319784.6,1891.0,52.0,0.028276237085372486,seasonal_naive_52,test
+2025-02-24,feminine,suits and sets,2015,419586.75,2149.0,134.0,0.06650124069478908,seasonal_naive_52,test
+2025-03-03,feminine,suits and sets,2383,602038.5,2700.0,317.0,0.13302559798573227,seasonal_naive_52,test
+2025-03-10,feminine,suits and sets,2393,603054.5,2525.0,132.0,0.05516088591725867,seasonal_naive_52,test
+2025-03-17,feminine,suits and sets,509,126950.5,2488.0,1979.0,3.8880157170923377,seasonal_naive_52,test
+2024-10-07,feminine,sweaters and knitwear,5490,640712.2,3976.0,1514.0,-0.27577413479052826,seasonal_naive_52,test
+2024-10-14,feminine,sweaters and knitwear,2847,364867.0,2547.0,300.0,-0.1053740779768177,seasonal_naive_52,test
+2024-10-21,feminine,sweaters and knitwear,2843,366697.0,2562.0,281.0,-0.0988392543088287,seasonal_naive_52,test
+2024-10-28,feminine,sweaters and knitwear,2793,329301.0,2372.0,421.0,-0.15073397780164696,seasonal_naive_52,test
+2024-11-04,feminine,sweaters and knitwear,2483,334386.5,2489.0,6.0,0.0024164317358034634,seasonal_naive_52,test
+2024-11-11,feminine,sweaters and knitwear,2547,335581.0,2143.0,404.0,-0.15861798193953672,seasonal_naive_52,test
+2024-11-18,feminine,sweaters and knitwear,2371,316210.0,2288.0,83.0,-0.03500632644453817,seasonal_naive_52,test
+2024-11-25,feminine,sweaters and knitwear,4010,400740.7,3933.0,77.0,-0.019201995012468828,seasonal_naive_52,test
+2024-12-02,feminine,sweaters and knitwear,4707,608831.5,4029.0,678.0,-0.14404079031230083,seasonal_naive_52,test
+2024-12-09,feminine,sweaters and knitwear,4321,556088.0,3989.0,332.0,-0.07683406618838232,seasonal_naive_52,test
+2024-12-16,feminine,sweaters and knitwear,9247,722200.25,10234.0,987.0,0.10673732021196064,seasonal_naive_52,test
+2024-12-23,feminine,sweaters and knitwear,15239,938060.5,13807.0,1432.0,-0.09396942056565391,seasonal_naive_52,test
+2024-12-30,feminine,sweaters and knitwear,7944,444184.99,6130.0,1814.0,-0.2283484390735146,seasonal_naive_52,test
+2025-01-06,feminine,sweaters and knitwear,3574,201827.04,2840.0,734.0,-0.20537213206491325,seasonal_naive_52,test
+2025-01-13,feminine,sweaters and knitwear,1612,125950.3,1735.0,123.0,0.07630272952853598,seasonal_naive_52,test
+2025-01-20,feminine,sweaters and knitwear,1641,127530.25,1599.0,42.0,-0.025594149908592323,seasonal_naive_52,test
+2025-01-27,feminine,sweaters and knitwear,1780,154981.25,1645.0,135.0,-0.07584269662921349,seasonal_naive_52,test
+2025-02-03,feminine,sweaters and knitwear,1703,138022.5,1841.0,138.0,0.08103347034644745,seasonal_naive_52,test
+2025-02-10,feminine,sweaters and knitwear,1715,140018.15,1723.0,8.0,0.004664723032069971,seasonal_naive_52,test
+2025-02-17,feminine,sweaters and knitwear,1677,138512.4,1798.0,121.0,0.07215265354800239,seasonal_naive_52,test
+2025-02-24,feminine,sweaters and knitwear,2067,200895.3,2188.0,121.0,0.05853894533139816,seasonal_naive_52,test
+2025-03-03,feminine,sweaters and knitwear,2378,269037.0,2554.0,176.0,0.07401177460050462,seasonal_naive_52,test
+2025-03-10,feminine,sweaters and knitwear,2413,263481.0,2591.0,178.0,0.07376709490261085,seasonal_naive_52,test
+2025-03-17,feminine,sweaters and knitwear,489,60624.0,2524.0,2035.0,4.161554192229039,seasonal_naive_52,test
+2024-10-07,feminine,t-shirts and tops,2769,218322.0,2529.0,240.0,-0.0866738894907909,seasonal_naive_52,test
+2024-10-14,feminine,t-shirts and tops,2986,234083.0,2543.0,443.0,-0.14835900870730073,seasonal_naive_52,test
+2024-10-21,feminine,t-shirts and tops,2745,213739.5,2609.0,136.0,-0.04954462659380692,seasonal_naive_52,test
+2024-10-28,feminine,t-shirts and tops,2696,203891.5,2406.0,290.0,-0.10756676557863501,seasonal_naive_52,test
+2024-11-04,feminine,t-shirts and tops,2519,217125.0,2399.0,120.0,-0.04763795156808257,seasonal_naive_52,test
+2024-11-11,feminine,t-shirts and tops,2559,205272.5,2159.0,400.0,-0.15631105900742479,seasonal_naive_52,test
+2024-11-18,feminine,t-shirts and tops,2383,209778.5,2244.0,139.0,-0.058329836340746954,seasonal_naive_52,test
+2024-11-25,feminine,t-shirts and tops,3933,251458.8,3876.0,57.0,-0.014492753623188406,seasonal_naive_52,test
+2024-12-02,feminine,t-shirts and tops,4713,391089.5,4005.0,708.0,-0.15022278803309994,seasonal_naive_52,test
+2024-12-09,feminine,t-shirts and tops,4374,372663.5,3885.0,489.0,-0.11179698216735254,seasonal_naive_52,test
+2024-12-16,feminine,t-shirts and tops,9457,450629.5,10090.0,633.0,0.06693454583906101,seasonal_naive_52,test
+2024-12-23,feminine,t-shirts and tops,15231,571581.25,13958.0,1273.0,-0.08357954172411529,seasonal_naive_52,test
+2024-12-30,feminine,t-shirts and tops,4778,207282.15,1939.0,2839.0,-0.5941816659690247,seasonal_naive_52,test
+2025-01-06,feminine,t-shirts and tops,1583,69351.05,1634.0,51.0,0.032217308907138344,seasonal_naive_52,test
+2025-01-13,feminine,t-shirts and tops,1708,84851.35,1751.0,43.0,0.025175644028103045,seasonal_naive_52,test
+2025-01-20,feminine,t-shirts and tops,1728,78518.6,1714.0,14.0,-0.008101851851851851,seasonal_naive_52,test
+2025-01-27,feminine,t-shirts and tops,1725,98352.3,1748.0,23.0,0.013333333333333334,seasonal_naive_52,test
+2025-02-03,feminine,t-shirts and tops,1780,92990.4,1829.0,49.0,0.02752808988764045,seasonal_naive_52,test
+2025-02-10,feminine,t-shirts and tops,1664,80649.95,1715.0,51.0,0.03064903846153846,seasonal_naive_52,test
+2025-02-17,feminine,t-shirts and tops,1781,95625.4,1823.0,42.0,0.023582257158899493,seasonal_naive_52,test
+2025-02-24,feminine,t-shirts and tops,2045,126460.8,2220.0,175.0,0.08557457212713937,seasonal_naive_52,test
+2025-03-03,feminine,t-shirts and tops,2266,153077.5,2537.0,271.0,0.11959399823477493,seasonal_naive_52,test
+2025-03-10,feminine,t-shirts and tops,2328,160290.5,2559.0,231.0,0.09922680412371133,seasonal_naive_52,test
+2025-03-17,feminine,t-shirts and tops,496,34573.5,2557.0,2061.0,4.155241935483871,seasonal_naive_52,test
+2024-10-07,masculine,accessories,1437,75360.0,1258.0,179.0,-0.12456506610995129,seasonal_naive_52,test
+2024-10-14,masculine,accessories,1561,84309.0,1306.0,255.0,-0.16335682254964767,seasonal_naive_52,test
+2024-10-21,masculine,accessories,1373,64393.0,1240.0,133.0,-0.0968681718863802,seasonal_naive_52,test
+2024-10-28,masculine,accessories,1349,73288.5,1177.0,172.0,-0.12750185322461083,seasonal_naive_52,test
+2024-11-04,masculine,accessories,1192,61608.0,1199.0,7.0,0.00587248322147651,seasonal_naive_52,test
+2024-11-11,masculine,accessories,1296,61399.0,1089.0,207.0,-0.1597222222222222,seasonal_naive_52,test
+2024-11-18,masculine,accessories,1183,61469.5,1087.0,96.0,-0.08114961961115807,seasonal_naive_52,test
+2024-11-25,masculine,accessories,1905,75548.9,1943.0,38.0,0.01994750656167979,seasonal_naive_52,test
+2024-12-02,masculine,accessories,2463,127915.5,2015.0,448.0,-0.18189200162403574,seasonal_naive_52,test
+2024-12-09,masculine,accessories,2150,116822.0,2043.0,107.0,-0.04976744186046512,seasonal_naive_52,test
+2024-12-16,masculine,accessories,4758,145892.5,5098.0,340.0,0.07145859604875998,seasonal_naive_52,test
+2024-12-23,masculine,accessories,7448,176939.75,6903.0,545.0,-0.07317400644468314,seasonal_naive_52,test
+2024-12-30,masculine,accessories,2344,66130.15,985.0,1359.0,-0.5797781569965871,seasonal_naive_52,test
+2025-01-06,masculine,accessories,811,24530.35,873.0,62.0,0.07644882860665844,seasonal_naive_52,test
+2025-01-13,masculine,accessories,898,23884.7,896.0,2.0,-0.0022271714922048997,seasonal_naive_52,test
+2025-01-20,masculine,accessories,859,25660.1,899.0,40.0,0.046565774155995346,seasonal_naive_52,test
+2025-01-27,masculine,accessories,921,31577.85,856.0,65.0,-0.07057546145494029,seasonal_naive_52,test
+2025-02-03,masculine,accessories,858,29302.1,962.0,104.0,0.12121212121212122,seasonal_naive_52,test
+2025-02-10,masculine,accessories,845,29787.8,946.0,101.0,0.11952662721893491,seasonal_naive_52,test
+2025-02-17,masculine,accessories,925,25757.0,954.0,29.0,0.03135135135135135,seasonal_naive_52,test
+2025-02-24,masculine,accessories,1006,38304.9,1120.0,114.0,0.11332007952286283,seasonal_naive_52,test
+2025-03-03,masculine,accessories,1248,53210.5,1286.0,38.0,0.030448717948717948,seasonal_naive_52,test
+2025-03-10,masculine,accessories,1181,48611.0,1227.0,46.0,0.03895004233700254,seasonal_naive_52,test
+2025-03-17,masculine,accessories,275,13123.0,1275.0,1000.0,3.6363636363636362,seasonal_naive_52,test
+2024-10-07,masculine,coats and blazers,2823,643522.5,2610.0,213.0,-0.07545164718384698,seasonal_naive_52,test
+2024-10-14,masculine,coats and blazers,3019,699467.0,2555.0,464.0,-0.15369327591917853,seasonal_naive_52,test
+2024-10-21,masculine,coats and blazers,2886,681911.5,2537.0,349.0,-0.12092862092862093,seasonal_naive_52,test
+2024-10-28,masculine,coats and blazers,2755,643534.0,2331.0,424.0,-0.15390199637023594,seasonal_naive_52,test
+2024-11-04,masculine,coats and blazers,2479,633770.5,2449.0,30.0,-0.012101653892698669,seasonal_naive_52,test
+2024-11-11,masculine,coats and blazers,2521,611685.0,2232.0,289.0,-0.11463704879016264,seasonal_naive_52,test
+2024-11-18,masculine,coats and blazers,2539,633953.5,2233.0,306.0,-0.12051988972036234,seasonal_naive_52,test
+2024-11-25,masculine,coats and blazers,3851,717000.3,3954.0,103.0,0.026746299662425345,seasonal_naive_52,test
+2024-12-02,masculine,coats and blazers,4564,1107912.0,3957.0,607.0,-0.1329973707274321,seasonal_naive_52,test
+2024-12-09,masculine,coats and blazers,4322,1073557.5,3864.0,458.0,-0.10596945858398889,seasonal_naive_52,test
+2024-12-16,masculine,coats and blazers,9638,1353288.5,10540.0,902.0,0.09358788130317493,seasonal_naive_52,test
+2024-12-23,masculine,coats and blazers,15255,1701379.75,13795.0,1460.0,-0.09570632579482137,seasonal_naive_52,test
+2024-12-30,masculine,coats and blazers,8224,784922.17,6415.0,1809.0,-0.219965953307393,seasonal_naive_52,test
+2025-01-06,masculine,coats and blazers,3729,342746.03,2960.0,769.0,-0.20622150710646286,seasonal_naive_52,test
+2025-01-13,masculine,coats and blazers,1733,249653.0,1785.0,52.0,0.030005770340450086,seasonal_naive_52,test
+2025-01-20,masculine,coats and blazers,1681,231553.85,1716.0,35.0,0.02082093991671624,seasonal_naive_52,test
+2025-01-27,masculine,coats and blazers,1751,258470.8,1706.0,45.0,-0.02569960022844089,seasonal_naive_52,test
+2025-02-03,masculine,coats and blazers,1845,273506.5,2070.0,225.0,0.12195121951219512,seasonal_naive_52,test
+2025-02-10,masculine,coats and blazers,1748,272585.5,1768.0,20.0,0.011441647597254004,seasonal_naive_52,test
+2025-02-17,masculine,coats and blazers,1945,268630.1,1875.0,70.0,-0.03598971722365039,seasonal_naive_52,test
+2025-02-24,masculine,coats and blazers,1994,374473.6,2350.0,356.0,0.17853560682046138,seasonal_naive_52,test
+2025-03-03,masculine,coats and blazers,2466,492183.0,2619.0,153.0,0.06204379562043796,seasonal_naive_52,test
+2025-03-10,masculine,coats and blazers,2395,471925.0,2501.0,106.0,0.044258872651356994,seasonal_naive_52,test
+2025-03-17,masculine,coats and blazers,495,96459.0,2587.0,2092.0,4.226262626262626,seasonal_naive_52,test
+2024-10-07,masculine,pants and jeans,2800,527721.0,2636.0,164.0,-0.05857142857142857,seasonal_naive_52,test
+2024-10-14,masculine,pants and jeans,3133,602244.5,2576.0,557.0,-0.17778487073092883,seasonal_naive_52,test
+2024-10-21,masculine,pants and jeans,2928,570186.0,2497.0,431.0,-0.14719945355191258,seasonal_naive_52,test
+2024-10-28,masculine,pants and jeans,2653,551434.5,2335.0,318.0,-0.11986430456087448,seasonal_naive_52,test
+2024-11-04,masculine,pants and jeans,2496,532392.5,2605.0,109.0,0.04366987179487179,seasonal_naive_52,test
+2024-11-11,masculine,pants and jeans,2673,540459.0,2302.0,371.0,-0.13879536101758325,seasonal_naive_52,test
+2024-11-18,masculine,pants and jeans,2366,489145.0,2307.0,59.0,-0.024936601859678782,seasonal_naive_52,test
+2024-11-25,masculine,pants and jeans,3860,622649.3,3899.0,39.0,0.010103626943005182,seasonal_naive_52,test
+2024-12-02,masculine,pants and jeans,4757,992590.5,4047.0,710.0,-0.14925373134328357,seasonal_naive_52,test
+2024-12-09,masculine,pants and jeans,4427,965546.0,3969.0,458.0,-0.10345606505534222,seasonal_naive_52,test
+2024-12-16,masculine,pants and jeans,9550,1148853.75,10360.0,810.0,0.08481675392670157,seasonal_naive_52,test
+2024-12-23,masculine,pants and jeans,15400,1511270.25,14179.0,1221.0,-0.07928571428571428,seasonal_naive_52,test
+2024-12-30,masculine,pants and jeans,4911,536072.05,1969.0,2942.0,-0.5990633272245979,seasonal_naive_52,test
+2025-01-06,masculine,pants and jeans,1599,193692.4,1653.0,54.0,0.03377110694183865,seasonal_naive_52,test
+2025-01-13,masculine,pants and jeans,1734,212955.55,1846.0,112.0,0.06459054209919261,seasonal_naive_52,test
+2025-01-20,masculine,pants and jeans,1764,215249.0,1754.0,10.0,-0.005668934240362812,seasonal_naive_52,test
+2025-01-27,masculine,pants and jeans,1891,247959.95,1876.0,15.0,-0.007932310946589107,seasonal_naive_52,test
+2025-02-03,masculine,pants and jeans,1898,256408.55,2007.0,109.0,0.05742887249736565,seasonal_naive_52,test
+2025-02-10,masculine,pants and jeans,1772,219645.4,1867.0,95.0,0.0536117381489842,seasonal_naive_52,test
+2025-02-17,masculine,pants and jeans,1900,231176.45,1925.0,25.0,0.013157894736842105,seasonal_naive_52,test
+2025-02-24,masculine,pants and jeans,2041,331443.95,2174.0,133.0,0.06516413522782949,seasonal_naive_52,test
+2025-03-03,masculine,pants and jeans,2416,429606.0,2583.0,167.0,0.0691225165562914,seasonal_naive_52,test
+2025-03-10,masculine,pants and jeans,2475,475157.5,2539.0,64.0,0.02585858585858586,seasonal_naive_52,test
+2025-03-17,masculine,pants and jeans,542,99508.5,2592.0,2050.0,3.782287822878229,seasonal_naive_52,test
+2024-10-07,masculine,shirts,2837,264352.5,2679.0,158.0,-0.05569263306309482,seasonal_naive_52,test
+2024-10-14,masculine,shirts,3069,290586.5,2489.0,580.0,-0.18898664059954381,seasonal_naive_52,test
+2024-10-21,masculine,shirts,2985,286982.5,2678.0,307.0,-0.10284757118927973,seasonal_naive_52,test
+2024-10-28,masculine,shirts,2722,272310.0,2331.0,391.0,-0.14364437913299044,seasonal_naive_52,test
+2024-11-04,masculine,shirts,2486,246345.0,2540.0,54.0,0.02172164119066774,seasonal_naive_52,test
+2024-11-11,masculine,shirts,2660,263234.0,2123.0,537.0,-0.2018796992481203,seasonal_naive_52,test
+2024-11-18,masculine,shirts,2422,259821.0,2246.0,176.0,-0.0726672171758877,seasonal_naive_52,test
+2024-11-25,masculine,shirts,3865,296634.1,3836.0,29.0,-0.007503234152652005,seasonal_naive_52,test
+2024-12-02,masculine,shirts,4670,472420.5,4003.0,667.0,-0.14282655246252676,seasonal_naive_52,test
+2024-12-09,masculine,shirts,4267,438128.5,3892.0,375.0,-0.08788375908132177,seasonal_naive_52,test
+2024-12-16,masculine,shirts,9449,559973.5,10424.0,975.0,0.10318552227748969,seasonal_naive_52,test
+2024-12-23,masculine,shirts,15281,703187.5,13903.0,1378.0,-0.09017734441463256,seasonal_naive_52,test
+2024-12-30,masculine,shirts,4538,245853.1,1948.0,2590.0,-0.5707360070515646,seasonal_naive_52,test
+2025-01-06,masculine,shirts,1642,99639.9,1731.0,89.0,0.05420219244823386,seasonal_naive_52,test
+2025-01-13,masculine,shirts,1558,87594.3,1808.0,250.0,0.16046213093709885,seasonal_naive_52,test
+2025-01-20,masculine,shirts,1782,95295.65,1735.0,47.0,-0.026374859708193043,seasonal_naive_52,test
+2025-01-27,masculine,shirts,1941,121046.6,1767.0,174.0,-0.08964451313755796,seasonal_naive_52,test
+2025-02-03,masculine,shirts,1768,106969.25,1978.0,210.0,0.11877828054298642,seasonal_naive_52,test
+2025-02-10,masculine,shirts,1889,116490.05,1802.0,87.0,-0.04605611434621493,seasonal_naive_52,test
+2025-02-17,masculine,shirts,1877,114501.2,1891.0,14.0,0.007458710708577517,seasonal_naive_52,test
+2025-02-24,masculine,shirts,2075,153890.6,2202.0,127.0,0.061204819277108434,seasonal_naive_52,test
+2025-03-03,masculine,shirts,2444,211624.0,2523.0,79.0,0.032324058919803604,seasonal_naive_52,test
+2025-03-10,masculine,shirts,4752,298373.35,5714.0,962.0,0.20244107744107745,seasonal_naive_52,test
+2025-03-17,masculine,shirts,1639,90259.13,8226.0,6587.0,4.018913971934106,seasonal_naive_52,test
+2024-10-07,masculine,sportswear,5470,670547.6,3990.0,1480.0,-0.27056672760511885,seasonal_naive_52,test
+2024-10-14,masculine,sportswear,3135,452523.5,2659.0,476.0,-0.1518341307814992,seasonal_naive_52,test
+2024-10-21,masculine,sportswear,2985,444535.0,2576.0,409.0,-0.13701842546063653,seasonal_naive_52,test
+2024-10-28,masculine,sportswear,2683,394842.0,2263.0,420.0,-0.15654118524040253,seasonal_naive_52,test
+2024-11-04,masculine,sportswear,2339,366965.5,2539.0,200.0,0.08550662676357418,seasonal_naive_52,test
+2024-11-11,masculine,sportswear,2674,398065.5,2229.0,445.0,-0.16641735228122662,seasonal_naive_52,test
+2024-11-18,masculine,sportswear,2397,365709.5,2219.0,178.0,-0.07425949103045473,seasonal_naive_52,test
+2024-11-25,masculine,sportswear,3792,481664.7,3851.0,59.0,0.015559071729957807,seasonal_naive_52,test
+2024-12-02,masculine,sportswear,4689,724839.0,4129.0,560.0,-0.11942844956280657,seasonal_naive_52,test
+2024-12-09,masculine,sportswear,4462,708428.5,3917.0,545.0,-0.12214253697893321,seasonal_naive_52,test
+2024-12-16,masculine,sportswear,9509,880289.75,10479.0,970.0,0.10200862340940162,seasonal_naive_52,test
+2024-12-23,masculine,sportswear,15222,1086940.25,13969.0,1253.0,-0.08231507029299698,seasonal_naive_52,test
+2024-12-30,masculine,sportswear,4698,389359.95,2013.0,2685.0,-0.5715197956577267,seasonal_naive_52,test
+2025-01-06,masculine,sportswear,1712,160565.75,1726.0,14.0,0.008177570093457943,seasonal_naive_52,test
+2025-01-13,masculine,sportswear,1727,143970.15,1849.0,122.0,0.07064273306311523,seasonal_naive_52,test
+2025-01-20,masculine,sportswear,1816,154211.25,1747.0,69.0,-0.037995594713656385,seasonal_naive_52,test
+2025-01-27,masculine,sportswear,1757,176590.5,1882.0,125.0,0.07114399544678429,seasonal_naive_52,test
+2025-02-03,masculine,sportswear,1844,174227.35,1941.0,97.0,0.05260303687635575,seasonal_naive_52,test
+2025-02-10,masculine,sportswear,1774,169939.75,1852.0,78.0,0.043968432919954906,seasonal_naive_52,test
+2025-02-17,masculine,sportswear,1914,180316.9,1961.0,47.0,0.024555903866248695,seasonal_naive_52,test
+2025-02-24,masculine,sportswear,2063,238631.25,2316.0,253.0,0.12263693650024236,seasonal_naive_52,test
+2025-03-03,masculine,sportswear,2432,334037.5,2669.0,237.0,0.09745065789473684,seasonal_naive_52,test
+2025-03-10,masculine,sportswear,2365,322366.5,2647.0,282.0,0.11923890063424947,seasonal_naive_52,test
+2025-03-17,masculine,sportswear,495,69536.0,2555.0,2060.0,4.161616161616162,seasonal_naive_52,test
+2024-10-07,masculine,suits and blazers,2790,921597.0,2618.0,172.0,-0.06164874551971326,seasonal_naive_52,test
+2024-10-14,masculine,suits and blazers,3064,1000464.5,2544.0,520.0,-0.16971279373368145,seasonal_naive_52,test
+2024-10-21,masculine,suits and blazers,2858,961193.5,2539.0,319.0,-0.11161651504548635,seasonal_naive_52,test
+2024-10-28,masculine,suits and blazers,2637,875714.0,2354.0,283.0,-0.10731892301858172,seasonal_naive_52,test
+2024-11-04,masculine,suits and blazers,2346,785489.5,2517.0,171.0,0.07289002557544758,seasonal_naive_52,test
+2024-11-11,masculine,suits and blazers,2600,871699.0,2171.0,429.0,-0.165,seasonal_naive_52,test
+2024-11-18,masculine,suits and blazers,2451,846604.5,2218.0,233.0,-0.09506323949408405,seasonal_naive_52,test
+2024-11-25,masculine,suits and blazers,3832,1020241.8,3920.0,88.0,0.022964509394572025,seasonal_naive_52,test
+2024-12-02,masculine,suits and blazers,4565,1464453.0,3962.0,603.0,-0.132092004381161,seasonal_naive_52,test
+2024-12-09,masculine,suits and blazers,4424,1496874.0,3886.0,538.0,-0.12160940325497288,seasonal_naive_52,test
+2024-12-16,masculine,suits and blazers,9729,1939493.25,10346.0,617.0,0.06341864528728544,seasonal_naive_52,test
+2024-12-23,masculine,suits and blazers,15281,2405966.75,14081.0,1200.0,-0.07852889208821412,seasonal_naive_52,test
+2024-12-30,masculine,suits and blazers,4769,832807.5,1938.0,2831.0,-0.5936254980079682,seasonal_naive_52,test
+2025-01-06,masculine,suits and blazers,1666,316999.05,1723.0,57.0,0.034213685474189674,seasonal_naive_52,test
+2025-01-13,masculine,suits and blazers,1715,351311.85,1877.0,162.0,0.09446064139941691,seasonal_naive_52,test
+2025-01-20,masculine,suits and blazers,1779,350372.7,1769.0,10.0,-0.005621135469364812,seasonal_naive_52,test
+2025-01-27,masculine,suits and blazers,1825,403129.25,1776.0,49.0,-0.02684931506849315,seasonal_naive_52,test
+2025-02-03,masculine,suits and blazers,1774,379780.15,2088.0,314.0,0.17700112739571588,seasonal_naive_52,test
+2025-02-10,masculine,suits and blazers,1732,350279.05,1804.0,72.0,0.04157043879907621,seasonal_naive_52,test
+2025-02-17,masculine,suits and blazers,1930,391520.15,1821.0,109.0,-0.05647668393782383,seasonal_naive_52,test
+2025-02-24,masculine,suits and blazers,2033,513707.95,2230.0,197.0,0.09690113133300542,seasonal_naive_52,test
+2025-03-03,masculine,suits and blazers,2421,734835.0,2562.0,141.0,0.058240396530359353,seasonal_naive_52,test
+2025-03-10,masculine,suits and blazers,2450,716928.5,2615.0,165.0,0.0673469387755102,seasonal_naive_52,test
+2025-03-17,masculine,suits and blazers,546,156238.0,2662.0,2116.0,3.8754578754578755,seasonal_naive_52,test
+2024-10-07,masculine,sweaters and sweatshirts,5439,645404.9,3928.0,1511.0,-0.27780842066556355,seasonal_naive_52,test
+2024-10-14,masculine,sweaters and sweatshirts,3111,448416.5,2507.0,604.0,-0.19414979106396657,seasonal_naive_52,test
+2024-10-21,masculine,sweaters and sweatshirts,2904,426556.5,2543.0,361.0,-0.12431129476584023,seasonal_naive_52,test
+2024-10-28,masculine,sweaters and sweatshirts,2661,387182.5,2279.0,382.0,-0.14355505449079292,seasonal_naive_52,test
+2024-11-04,masculine,sweaters and sweatshirts,2520,380541.5,2495.0,25.0,-0.00992063492063492,seasonal_naive_52,test
+2024-11-11,masculine,sweaters and sweatshirts,2665,376718.0,2311.0,354.0,-0.13283302063789867,seasonal_naive_52,test
+2024-11-18,masculine,sweaters and sweatshirts,2440,368528.5,2277.0,163.0,-0.06680327868852459,seasonal_naive_52,test
+2024-11-25,masculine,sweaters and sweatshirts,3905,457618.7,3990.0,85.0,0.02176696542893726,seasonal_naive_52,test
+2024-12-02,masculine,sweaters and sweatshirts,4543,678748.0,4043.0,500.0,-0.1100594320933304,seasonal_naive_52,test
+2024-12-09,masculine,sweaters and sweatshirts,4334,652078.5,3850.0,484.0,-0.1116751269035533,seasonal_naive_52,test
+2024-12-16,masculine,sweaters and sweatshirts,9599,869096.75,10538.0,939.0,0.09782268986352745,seasonal_naive_52,test
+2024-12-23,masculine,sweaters and sweatshirts,15065,1044623.25,14096.0,969.0,-0.06432127447726518,seasonal_naive_52,test
+2024-12-30,masculine,sweaters and sweatshirts,8187,477854.29,6247.0,1940.0,-0.2369610357884451,seasonal_naive_52,test
+2025-01-06,masculine,sweaters and sweatshirts,3770,227844.01,2872.0,898.0,-0.23819628647214855,seasonal_naive_52,test
+2025-01-13,masculine,sweaters and sweatshirts,1675,147344.25,1896.0,221.0,0.1319402985074627,seasonal_naive_52,test
+2025-01-20,masculine,sweaters and sweatshirts,1719,143289.5,1794.0,75.0,0.04363001745200698,seasonal_naive_52,test
+2025-01-27,masculine,sweaters and sweatshirts,1894,184104.55,1743.0,151.0,-0.07972544878563886,seasonal_naive_52,test
+2025-02-03,masculine,sweaters and sweatshirts,1871,179891.2,1995.0,124.0,0.06627471940138963,seasonal_naive_52,test
+2025-02-10,masculine,sweaters and sweatshirts,1802,172618.05,1804.0,2.0,0.0011098779134295228,seasonal_naive_52,test
+2025-02-17,masculine,sweaters and sweatshirts,1921,174575.55,1898.0,23.0,-0.011972930765226444,seasonal_naive_52,test
+2025-02-24,masculine,sweaters and sweatshirts,2084,237045.9,2259.0,175.0,0.08397312859884837,seasonal_naive_52,test
+2025-03-03,masculine,sweaters and sweatshirts,2454,329983.5,2618.0,164.0,0.06682966585167074,seasonal_naive_52,test
+2025-03-10,masculine,sweaters and sweatshirts,2473,330802.0,2638.0,165.0,0.06672058228871816,seasonal_naive_52,test
+2025-03-17,masculine,sweaters and sweatshirts,506,67887.5,2520.0,2014.0,3.9802371541501977,seasonal_naive_52,test
+2024-10-07,masculine,t-shirts and polos,2921,351321.0,2557.0,364.0,-0.12461485792536803,seasonal_naive_52,test
+2024-10-14,masculine,t-shirts and polos,3145,376103.0,2416.0,729.0,-0.23179650238473767,seasonal_naive_52,test
+2024-10-21,masculine,t-shirts and polos,2983,367069.0,2610.0,373.0,-0.12504190412336574,seasonal_naive_52,test
+2024-10-28,masculine,t-shirts and polos,2753,333831.5,2312.0,441.0,-0.16018888485288776,seasonal_naive_52,test
+2024-11-04,masculine,t-shirts and polos,2456,307222.0,2472.0,16.0,0.006514657980456026,seasonal_naive_52,test
+2024-11-11,masculine,t-shirts and polos,2724,335625.5,2246.0,478.0,-0.17547723935389134,seasonal_naive_52,test
+2024-11-18,masculine,t-shirts and polos,2405,298601.5,2252.0,153.0,-0.06361746361746362,seasonal_naive_52,test
+2024-11-25,masculine,t-shirts and polos,3951,389510.0,3822.0,129.0,-0.032649962034927864,seasonal_naive_52,test
+2024-12-02,masculine,t-shirts and polos,4654,575572.0,3942.0,712.0,-0.15298667812634292,seasonal_naive_52,test
+2024-12-09,masculine,t-shirts and polos,4407,573673.5,3969.0,438.0,-0.09938733832539143,seasonal_naive_52,test
+2024-12-16,masculine,t-shirts and polos,9372,691985.0,10591.0,1219.0,0.13006828851899274,seasonal_naive_52,test
+2024-12-23,masculine,t-shirts and polos,15500,888351.0,14056.0,1444.0,-0.09316129032258065,seasonal_naive_52,test
+2024-12-30,masculine,t-shirts and polos,4941,311839.55,1946.0,2995.0,-0.6061526006881198,seasonal_naive_52,test
+2025-01-06,masculine,t-shirts and polos,1678,125778.55,1686.0,8.0,0.004767580452920143,seasonal_naive_52,test
+2025-01-13,masculine,t-shirts and polos,1727,130957.0,1746.0,19.0,0.011001737116386797,seasonal_naive_52,test
+2025-01-20,masculine,t-shirts and polos,1754,131205.25,1825.0,71.0,0.04047890535917902,seasonal_naive_52,test
+2025-01-27,masculine,t-shirts and polos,1823,145905.65,1835.0,12.0,0.006582556226001097,seasonal_naive_52,test
+2025-02-03,masculine,t-shirts and polos,1784,134204.6,1920.0,136.0,0.07623318385650224,seasonal_naive_52,test
+2025-02-10,masculine,t-shirts and polos,1767,137402.25,1753.0,14.0,-0.00792303338992643,seasonal_naive_52,test
+2025-02-17,masculine,t-shirts and polos,1875,139738.95,1940.0,65.0,0.034666666666666665,seasonal_naive_52,test
+2025-02-24,masculine,t-shirts and polos,2042,179477.55,2196.0,154.0,0.07541625857002938,seasonal_naive_52,test
+2025-03-03,masculine,t-shirts and polos,2440,255853.5,2680.0,240.0,0.09836065573770492,seasonal_naive_52,test
+2025-03-10,masculine,t-shirts and polos,4815,369081.21,5759.0,944.0,0.1960539979231568,seasonal_naive_52,test
+2025-03-17,masculine,t-shirts and polos,1630,106773.66,8036.0,6406.0,3.9300613496932515,seasonal_naive_52,test
+2024-10-07,masculine,underwear and pajamas,1369,124552.5,1268.0,101.0,-0.07377647918188458,seasonal_naive_52,test
+2024-10-14,masculine,underwear and pajamas,1554,135546.5,1279.0,275.0,-0.17696267696267695,seasonal_naive_52,test
+2024-10-21,masculine,underwear and pajamas,1423,122817.0,1267.0,156.0,-0.10962754743499649,seasonal_naive_52,test
+2024-10-28,masculine,underwear and pajamas,1380,116050.5,1225.0,155.0,-0.11231884057971014,seasonal_naive_52,test
+2024-11-04,masculine,underwear and pajamas,1284,117158.0,1272.0,12.0,-0.009345794392523364,seasonal_naive_52,test
+2024-11-11,masculine,underwear and pajamas,1283,112600.0,1115.0,168.0,-0.1309431021044427,seasonal_naive_52,test
+2024-11-18,masculine,underwear and pajamas,1213,113271.5,1177.0,36.0,-0.02967848309975268,seasonal_naive_52,test
+2024-11-25,masculine,underwear and pajamas,1949,147933.5,1863.0,86.0,-0.044125192406362236,seasonal_naive_52,test
+2024-12-02,masculine,underwear and pajamas,2374,218669.0,1937.0,437.0,-0.18407750631844988,seasonal_naive_52,test
+2024-12-09,masculine,underwear and pajamas,2106,200224.0,1868.0,238.0,-0.11301044634377967,seasonal_naive_52,test
+2024-12-16,masculine,underwear and pajamas,4746,269869.5,5163.0,417.0,0.08786346396965866,seasonal_naive_52,test
+2024-12-23,masculine,underwear and pajamas,7655,329644.0,6882.0,773.0,-0.10097975179621163,seasonal_naive_52,test
+2024-12-30,masculine,underwear and pajamas,2371,111342.05,978.0,1393.0,-0.5875158161113454,seasonal_naive_52,test
+2025-01-06,masculine,underwear and pajamas,792,41607.45,826.0,34.0,0.04292929292929293,seasonal_naive_52,test
+2025-01-13,masculine,underwear and pajamas,811,41755.35,879.0,68.0,0.08384710234278668,seasonal_naive_52,test
+2025-01-20,masculine,underwear and pajamas,843,43588.35,869.0,26.0,0.03084223013048636,seasonal_naive_52,test
+2025-01-27,masculine,underwear and pajamas,894,51526.45,799.0,95.0,-0.10626398210290827,seasonal_naive_52,test
+2025-02-03,masculine,underwear and pajamas,920,55101.15,916.0,4.0,-0.004347826086956522,seasonal_naive_52,test
+2025-02-10,masculine,underwear and pajamas,884,50916.65,849.0,35.0,-0.03959276018099547,seasonal_naive_52,test
+2025-02-17,masculine,underwear and pajamas,907,51136.4,969.0,62.0,0.06835722160970231,seasonal_naive_52,test
+2025-02-24,masculine,underwear and pajamas,999,72712.75,1155.0,156.0,0.15615615615615616,seasonal_naive_52,test
+2025-03-03,masculine,underwear and pajamas,1248,97608.0,1251.0,3.0,0.002403846153846154,seasonal_naive_52,test
+2025-03-10,masculine,underwear and pajamas,1242,101990.0,1320.0,78.0,0.06280193236714976,seasonal_naive_52,test
+2025-03-17,masculine,underwear and pajamas,233,18918.5,1265.0,1032.0,4.429184549356223,seasonal_naive_52,test

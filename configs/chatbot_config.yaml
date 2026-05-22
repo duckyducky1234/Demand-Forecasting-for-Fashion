@@ -1,0 +1,6 @@
+chatbot:
+  provider: gemini
+  default_language: en
+  safe_mode: true
+  expose_pii: false
+  data_access: aggregated_only

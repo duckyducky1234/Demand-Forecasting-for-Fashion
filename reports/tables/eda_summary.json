@@ -1,0 +1,1176 @@
+{
+  "dataset_overview": {
+    "fact_rows": 6077200,
+    "weekly_rows": 3042,
+    "monthly_rows": 702,
+    "date_range": {
+      "min_date": "2023-01-01",
+      "max_date": "2025-03-18",
+      "weeks": 117,
+      "months": 27
+    },
+    "total_revenue": 776060522.62,
+    "total_quantity_sold": 6686124.0,
+    "total_orders_transactions": 4337270,
+    "avg_order_value": 178.93,
+    "overall_discount_rate": 0.124,
+    "gross_margin_estimate": 660173086.19,
+    "number_of_categories": 3,
+    "number_of_subcategories": 21,
+    "number_of_stores": 35,
+    "top_category": "feminine",
+    "top_subcategory": "coats and blazers",
+    "available_optional_dimensions": {
+      "color": true,
+      "size": true,
+      "store_geo": true
+    }
+  },
+  "trend_table": [
+    {
+      "month_start": "2023-01-01",
+      "revenue": 14793539.65,
+      "quantity": 178679,
+      "gross_margin_estimate": 11624931.14,
+      "transaction_count": 157784,
+      "avg_unit_price": 82.79394696634748
+    },
+    {
+      "month_start": "2023-02-01",
+      "revenue": 12044607.0,
+      "quantity": 124192,
+      "gross_margin_estimate": 9883492.65,
+      "transaction_count": 110141,
+      "avg_unit_price": 96.98375901829425
+    },
+    {
+      "month_start": "2023-03-01",
+      "revenue": 32054421.580000002,
+      "quantity": 274825,
+      "gross_margin_estimate": 27360380.470000003,
+      "transaction_count": 241479,
+      "avg_unit_price": 116.63575577185482
+    },
+    {
+      "month_start": "2023-04-01",
+      "revenue": 24753445.5,
+      "quantity": 195157,
+      "gross_margin_estimate": 21285309.73,
+      "transaction_count": 172810,
+      "avg_unit_price": 126.83862479952039
+    },
+    {
+      "month_start": "2023-05-01",
+      "revenue": 25428006.75,
+      "quantity": 221939,
+      "gross_margin_estimate": 21658727.9,
+      "transaction_count": 196186,
+      "avg_unit_price": 114.57205245585499
+    },
+    {
+      "month_start": "2023-06-01",
+      "revenue": 19564096.0,
+      "quantity": 137652,
+      "gross_margin_estimate": 17110014.71,
+      "transaction_count": 122302,
+      "avg_unit_price": 142.12721936477493
+    },
+    {
+      "month_start": "2023-07-01",
+      "revenue": 18219521.05,
+      "quantity": 153896,
+      "gross_margin_estimate": 15484741.5,
+      "transaction_count": 136510,
+      "avg_unit_price": 118.38852894162292
+    },
+    {
+      "month_start": "2023-08-01",
+      "revenue": 17098778.0,
+      "quantity": 133714,
+      "gross_margin_estimate": 14718398.91,
+      "transaction_count": 118663,
+      "avg_unit_price": 127.87574973450798
+    },
+    {
+      "month_start": "2023-09-01",
+      "revenue": 36127805.0,
+      "quantity": 322537,
+      "gross_margin_estimate": 30497448.91,
+      "transaction_count": 284756,
+      "avg_unit_price": 112.01135063574101
+    },
+    {
+      "month_start": "2023-10-01",
+      "revenue": 37983906.9,
+      "quantity": 285982,
+      "gross_margin_estimate": 33136530.5,
+      "transaction_count": 252489,
+      "avg_unit_price": 132.81922253848143
+    },
+    {
+      "month_start": "2023-11-01",
+      "revenue": 24828090.2,
+      "quantity": 205061,
+      "gross_margin_estimate": 21206212.87,
+      "transaction_count": 181545,
+      "avg_unit_price": 121.07660744851532
+    },
+    {
+      "month_start": "2023-12-01",
+      "revenue": 60125878.0,
+      "quantity": 693508,
+      "gross_margin_estimate": 47911347.07,
+      "transaction_count": 614980,
+      "avg_unit_price": 86.6981750751253
+    },
+    {
+      "month_start": "2024-01-01",
+      "revenue": 18066331.39,
+      "quantity": 186161,
+      "gross_margin_estimate": 14724019.08,
+      "transaction_count": 164293,
+      "avg_unit_price": 97.04681103990632
+    },
+    {
+      "month_start": "2024-02-01",
+      "revenue": 16998431.15,
+      "quantity": 150692,
+      "gross_margin_estimate": 14342751.68,
+      "transaction_count": 133440,
+      "avg_unit_price": 112.80247889735354
+    },
+    {
+      "month_start": "2024-03-01",
+      "revenue": 38593252.22,
+      "quantity": 330004,
+      "gross_margin_estimate": 33168145.5,
+      "transaction_count": 289959,
+      "avg_unit_price": 116.94783160204118
+    },
+    {
+      "month_start": "2024-04-01",
+      "revenue": 32703154.0,
+      "quantity": 212043,
+      "gross_margin_estimate": 29089231.11,
+      "transaction_count": 188032,
+      "avg_unit_price": 154.2288781049127
+    },
+    {
+      "month_start": "2024-05-01",
+      "revenue": 28692025.13,
+      "quantity": 235351,
+      "gross_margin_estimate": 24868440.39,
+      "transaction_count": 208268,
+      "avg_unit_price": 121.91163466481977
+    },
+    {
+      "month_start": "2024-06-01",
+      "revenue": 25196055.0,
+      "quantity": 163215,
+      "gross_margin_estimate": 22423058.28,
+      "transaction_count": 144608,
+      "avg_unit_price": 154.3734031798548
+    },
+    {
+      "month_start": "2024-07-01",
+      "revenue": 22335710.4,
+      "quantity": 159173,
+      "gross_margin_estimate": 19628193.37,
+      "transaction_count": 141098,
+      "avg_unit_price": 140.32348702355299
+    },
+    {
+      "month_start": "2024-08-01",
+      "revenue": 22291374.25,
+      "quantity": 165470,
+      "gross_margin_estimate": 19479650.740000002,
+      "transaction_count": 146826,
+      "avg_unit_price": 134.71550281017707
+    },
+    {
+      "month_start": "2024-09-01",
+      "revenue": 46846406.34,
+      "quantity": 373600,
+      "gross_margin_estimate": 40444695.06,
+      "transaction_count": 329350,
+      "avg_unit_price": 125.39187992505354
+    },
+    {
+      "month_start": "2024-10-01",
+      "revenue": 45456940.5,
+      "quantity": 313592,
+      "gross_margin_estimate": 40135413.94,
+      "transaction_count": 277233,
+      "avg_unit_price": 144.95567648409397
+    },
+    {
+      "month_start": "2024-11-01",
+      "revenue": 33477247.3,
+      "quantity": 232592,
+      "gross_margin_estimate": 29398517.51,
+      "transaction_count": 206071,
+      "avg_unit_price": 143.93120700625988
+    },
+    {
+      "month_start": "2024-12-01",
+      "revenue": 74945392.5,
+      "quantity": 761628,
+      "gross_margin_estimate": 61547905.51,
+      "transaction_count": 675372,
+      "avg_unit_price": 98.4015720272889
+    },
+    {
+      "month_start": "2025-01-01",
+      "revenue": 15235373.09,
+      "quantity": 183937,
+      "gross_margin_estimate": 11951002.85,
+      "transaction_count": 162567,
+      "avg_unit_price": 82.82930073883993
+    },
+    {
+      "month_start": "2025-02-01",
+      "revenue": 13806621.799999999,
+      "quantity": 143334,
+      "gross_margin_estimate": 11286717.92,
+      "transaction_count": 127045,
+      "avg_unit_price": 96.32482034967279
+    },
+    {
+      "month_start": "2025-03-01",
+      "revenue": 18394111.919999998,
+      "quantity": 148190,
+      "gross_margin_estimate": 15807806.89,
+      "transaction_count": 130568,
+      "avg_unit_price": 124.1251900937985
+    }
+  ],
+  "top_categories": [
+    {
+      "rank_by_revenue": 1,
+      "category": "feminine",
+      "revenue": 360907756.46,
+      "quantity": 3215951,
+      "transactions": 2374721,
+      "avg_unit_price": 127.20297664127808,
+      "avg_discount": 0.11789655198364075,
+      "gross_margin_estimate": 303464122.58
+    },
+    {
+      "rank_by_revenue": 2,
+      "category": "masculine",
+      "revenue": 346253122.03,
+      "quantity": 2644708,
+      "transactions": 2007368,
+      "avg_unit_price": 148.34313976263684,
+      "avg_discount": 0.12144526378470284,
+      "gross_margin_estimate": 298829327.03
+    },
+    {
+      "rank_by_revenue": 3,
+      "category": "children",
+      "revenue": 68899644.13,
+      "quantity": 825465,
+      "transactions": 698920,
+      "avg_unit_price": 102.26144774439346,
+      "avg_discount": 0.16980178103998347,
+      "gross_margin_estimate": 57879636.58
+    }
+  ],
+  "top_subcategories": [
+    {
+      "rank_by_revenue": 1,
+      "category": "masculine",
+      "sub_category": "suits and blazers",
+      "revenue": 80481820.55,
+      "quantity": 302694,
+      "transactions": 268051,
+      "avg_unit_price": 291.64873805804785,
+      "avg_discount": 0.08595190526354027,
+      "gross_margin_estimate": 69687744.78
+    },
+    {
+      "rank_by_revenue": 2,
+      "category": "feminine",
+      "sub_category": "suits and sets",
+      "revenue": 68264836.4,
+      "quantity": 299872,
+      "transactions": 265212,
+      "avg_unit_price": 250.0688638191453,
+      "avg_discount": 0.08658499414264048,
+      "gross_margin_estimate": 57356873.35
+    },
+    {
+      "rank_by_revenue": 3,
+      "category": "masculine",
+      "sub_category": "coats and blazers",
+      "revenue": 57750454.47,
+      "quantity": 318392,
+      "transactions": 281203,
+      "avg_unit_price": 203.11456268060337,
+      "avg_discount": 0.1117898571764348,
+      "gross_margin_estimate": 49951614.45
+    },
+    {
+      "rank_by_revenue": 4,
+      "category": "masculine",
+      "sub_category": "pants and jeans",
+      "revenue": 54691150.14,
+      "quantity": 352060,
+      "transactions": 308990,
+      "avg_unit_price": 183.05474761554245,
+      "avg_discount": 0.14869994205259118,
+      "gross_margin_estimate": 46909781.99
+    },
+    {
+      "rank_by_revenue": 5,
+      "category": "feminine",
+      "sub_category": "coats and blazers",
+      "revenue": 48468964.17,
+      "quantity": 315782,
+      "transactions": 279271,
+      "avg_unit_price": 172.32602071186147,
+      "avg_discount": 0.11248281263597598,
+      "gross_margin_estimate": 40588158.45
+    },
+    {
+      "rank_by_revenue": 6,
+      "category": "feminine",
+      "sub_category": "dresses and jumpsuits",
+      "revenue": 45446714.24,
+      "quantity": 361432,
+      "transactions": 318151,
+      "avg_unit_price": 152.1952270499638,
+      "avg_discount": 0.1696806567676657,
+      "gross_margin_estimate": 37739342.49
+    },
+    {
+      "rank_by_revenue": 7,
+      "category": "feminine",
+      "sub_category": "pants and jeans",
+      "revenue": 44350127.0,
+      "quantity": 298280,
+      "transactions": 264191,
+      "avg_unit_price": 162.68410599445394,
+      "avg_discount": 0.08667473007257065,
+      "gross_margin_estimate": 37554755.7
+    },
+    {
+      "rank_by_revenue": 8,
+      "category": "masculine",
+      "sub_category": "sportswear",
+      "revenue": 38817234.95,
+      "quantity": 320084,
+      "transactions": 282612,
+      "avg_unit_price": 134.9337554178396,
+      "avg_discount": 0.09748399137957703,
+      "gross_margin_estimate": 33687791.43
+    },
+    {
+      "rank_by_revenue": 9,
+      "category": "masculine",
+      "sub_category": "sweaters and sweatshirts",
+      "revenue": 38783534.79,
+      "quantity": 337689,
+      "transactions": 297494,
+      "avg_unit_price": 130.15891064747825,
+      "avg_discount": 0.12167494427280903,
+      "gross_margin_estimate": 33460042.17
+    },
+    {
+      "rank_by_revenue": 10,
+      "category": "feminine",
+      "sub_category": "sweaters and knitwear",
+      "revenue": 33832247.2,
+      "quantity": 332860,
+      "transactions": 293397,
+      "avg_unit_price": 115.60245630101795,
+      "avg_discount": 0.12104758535641905,
+      "gross_margin_estimate": 28408013.57
+    },
+    {
+      "rank_by_revenue": 11,
+      "category": "masculine",
+      "sub_category": "t-shirts and polos",
+      "revenue": 32453087.3,
+      "quantity": 351575,
+      "transactions": 309158,
+      "avg_unit_price": 106.95571900593494,
+      "avg_discount": 0.13776163109350287,
+      "gross_margin_estimate": 28071028.85
+    },
+    {
+      "rank_by_revenue": 12,
+      "category": "feminine",
+      "sub_category": "sportswear",
+      "revenue": 32314498.4,
+      "quantity": 315590,
+      "transactions": 279022,
+      "avg_unit_price": 113.97553625722236,
+      "avg_discount": 0.09876745295668497,
+      "gross_margin_estimate": 27475546.09
+    },
+    {
+      "rank_by_revenue": 13,
+      "category": "feminine",
+      "sub_category": "shirts and blouses",
+      "revenue": 29666402.1,
+      "quantity": 349239,
+      "transactions": 307656,
+      "avg_unit_price": 101.97673521972362,
+      "avg_discount": 0.16079419278224194,
+      "gross_margin_estimate": 24888919.13
+    },
+    {
+      "rank_by_revenue": 14,
+      "category": "masculine",
+      "sub_category": "shirts",
+      "revenue": 25907196.78,
+      "quantity": 361833,
+      "transactions": 318315,
+      "avg_unit_price": 86.09912737791039,
+      "avg_discount": 0.16805890199104895,
+      "gross_margin_estimate": 22204788.19
+    },
+    {
+      "rank_by_revenue": 15,
+      "category": "feminine",
+      "sub_category": "skirts and shorts",
+      "revenue": 21650589.31,
+      "quantity": 331477,
+      "transactions": 292614,
+      "avg_unit_price": 76.30671763909265,
+      "avg_discount": 0.13870679182405385,
+      "gross_margin_estimate": 18067613.2
+    }
+  ],
+  "top_colors": [
+    {
+      "color": "unknown",
+      "revenue": 516763215.25,
+      "quantity": 4533194,
+      "transactions": 3165250,
+      "avg_unit_price": 128.85208371660892,
+      "avg_discount": 0.1175185295032797,
+      "gross_margin_estimate": 440376906.44
+    },
+    {
+      "color": "blue",
+      "revenue": 21622536.64,
+      "quantity": 177690,
+      "transactions": 159084,
+      "avg_unit_price": 141.23469365650163,
+      "avg_discount": 0.13781589062122834,
+      "gross_margin_estimate": 18253066.19
+    },
+    {
+      "color": "turquoise",
+      "revenue": 20983221.04,
+      "quantity": 170702,
+      "transactions": 152769,
+      "avg_unit_price": 142.87718879307013,
+      "avg_discount": 0.14135826340281268,
+      "gross_margin_estimate": 18028465.33
+    },
+    {
+      "color": "white",
+      "revenue": 20453907.36,
+      "quantity": 164816,
+      "transactions": 147698,
+      "avg_unit_price": 145.10025643251618,
+      "avg_discount": 0.14637455174394146,
+      "gross_margin_estimate": 17224005.35
+    },
+    {
+      "color": "black",
+      "revenue": 20221741.91,
+      "quantity": 164260,
+      "transactions": 147104,
+      "avg_unit_price": 143.20547302684918,
+      "avg_discount": 0.14391990136758664,
+      "gross_margin_estimate": 17071618.09
+    },
+    {
+      "color": "yellow",
+      "revenue": 19872748.66,
+      "quantity": 158998,
+      "transactions": 142601,
+      "avg_unit_price": 143.52891573764143,
+      "avg_discount": 0.13630909568729424,
+      "gross_margin_estimate": 16864988.26
+    },
+    {
+      "color": "red",
+      "revenue": 19682490.69,
+      "quantity": 156125,
+      "transactions": 139946,
+      "avg_unit_price": 145.52460395795293,
+      "avg_discount": 0.1392090439294703,
+      "gross_margin_estimate": 16605645.83
+    },
+    {
+      "color": "neutral",
+      "revenue": 19665242.74,
+      "quantity": 167019,
+      "transactions": 149654,
+      "avg_unit_price": 137.44535093554273,
+      "avg_discount": 0.14589131766302021,
+      "gross_margin_estimate": 16804786.06
+    },
+    {
+      "color": "lilac",
+      "revenue": 18202082.85,
+      "quantity": 152681,
+      "transactions": 136903,
+      "avg_unit_price": 140.5154870700839,
+      "avg_discount": 0.15371248594574335,
+      "gross_margin_estimate": 15485710.54
+    },
+    {
+      "color": "mustard",
+      "revenue": 17179416.48,
+      "quantity": 145553,
+      "transactions": 130760,
+      "avg_unit_price": 137.864897487771,
+      "avg_discount": 0.14798070535660365,
+      "gross_margin_estimate": 14521640.92
+    }
+  ],
+  "top_sizes": [
+    {
+      "size": "m",
+      "revenue": 328102007.02,
+      "quantity": 2731048,
+      "transactions": 2068911,
+      "avg_unit_price": 136.87586246627504,
+      "avg_discount": 0.1269512326299153,
+      "gross_margin_estimate": 279846360.83
+    },
+    {
+      "size": "s",
+      "revenue": 124912119.21,
+      "quantity": 1112714,
+      "transactions": 927562,
+      "avg_unit_price": 127.88103096910008,
+      "avg_discount": 0.12294159505443188,
+      "gross_margin_estimate": 104905864.11
+    },
+    {
+      "size": "l",
+      "revenue": 113249853.53,
+      "quantity": 916578,
+      "transactions": 774540,
+      "avg_unit_price": 139.7859321336008,
+      "avg_discount": 0.12128150738458547,
+      "gross_margin_estimate": 96738554.99
+    },
+    {
+      "size": "38",
+      "revenue": 48812594.21,
+      "quantity": 319180,
+      "transactions": 281818,
+      "avg_unit_price": 175.6843286287399,
+      "avg_discount": 0.12659677675507344,
+      "gross_margin_estimate": 41691010.78
+    },
+    {
+      "size": "xl",
+      "revenue": 35985145.68,
+      "quantity": 291295,
+      "transactions": 258509,
+      "avg_unit_price": 139.90955349458713,
+      "avg_discount": 0.12115738853407015,
+      "gross_margin_estimate": 30748642.4
+    },
+    {
+      "size": "p",
+      "revenue": 26245773.33,
+      "quantity": 289219,
+      "transactions": 255806,
+      "avg_unit_price": 111.5448655568321,
+      "avg_discount": 0.17674159825307575,
+      "gross_margin_estimate": 22006586.86
+    },
+    {
+      "size": "xxl",
+      "revenue": 19608905.08,
+      "quantity": 147329,
+      "transactions": 132373,
+      "avg_unit_price": 149.74654038087138,
+      "avg_discount": 0.11942324762608067,
+      "gross_margin_estimate": 16949828.97
+    },
+    {
+      "size": "unknown",
+      "revenue": 18234411.97,
+      "quantity": 430442,
+      "transactions": 376941,
+      "avg_unit_price": 47.1696984418387,
+      "avg_discount": 0.09816774140761234,
+      "gross_margin_estimate": 15566056.43
+    },
+    {
+      "size": "36",
+      "revenue": 16894120.1,
+      "quantity": 113982,
+      "transactions": 102723,
+      "avg_unit_price": 162.74597500096374,
+      "avg_discount": 0.08751975637022474,
+      "gross_margin_estimate": 14303199.66
+    },
+    {
+      "size": "40",
+      "revenue": 12109874.38,
+      "quantity": 79380,
+      "transactions": 71418,
+      "avg_unit_price": 175.24749979147552,
+      "avg_discount": 0.12606625517835796,
+      "gross_margin_estimate": 10335146.73
+    }
+  ],
+  "top_stores": [
+    {
+      "store_id": 6,
+      "store_name": "store 上海",
+      "city": "上海",
+      "country": "中国",
+      "revenue": 139886672.65,
+      "quantity": 399454,
+      "transactions": 259063,
+      "avg_unit_price": 398.85599788548,
+      "avg_discount": 0.12055861322731365,
+      "gross_margin_estimate": 132954206.32
+    },
+    {
+      "store_id": 8,
+      "store_name": "store 广州",
+      "city": "广州",
+      "country": "中国",
+      "revenue": 136809146.66,
+      "quantity": 386172,
+      "transactions": 250642,
+      "avg_unit_price": 401.15771089280423,
+      "avg_discount": 0.1158535716727828,
+      "gross_margin_estimate": 130115057.29
+    },
+    {
+      "store_id": 9,
+      "store_name": "store 深圳",
+      "city": "深圳",
+      "country": "中国",
+      "revenue": 114835133.32,
+      "quantity": 328097,
+      "transactions": 212828,
+      "avg_unit_price": 400.71933850001005,
+      "avg_discount": 0.12570678662653106,
+      "gross_margin_estimate": 109153959.2
+    },
+    {
+      "store_id": 7,
+      "store_name": "store 北京",
+      "city": "北京",
+      "country": "中国",
+      "revenue": 105529387.32,
+      "quantity": 297646,
+      "transactions": 193214,
+      "avg_unit_price": 404.69164610087336,
+      "avg_discount": 0.12215379272635918,
+      "gross_margin_estimate": 100383552.87
+    },
+    {
+      "store_id": 10,
+      "store_name": "store 重庆",
+      "city": "重庆",
+      "country": "中国",
+      "revenue": 73247086.2,
+      "quantity": 207591,
+      "transactions": 134076,
+      "avg_unit_price": 402.5109541180156,
+      "avg_discount": 0.12083778029108325,
+      "gross_margin_estimate": 69651130.8
+    },
+    {
+      "store_id": 1,
+      "store_name": "store new york",
+      "city": "new york",
+      "country": "united states",
+      "revenue": 22479565.75,
+      "quantity": 497826,
+      "transactions": 322909,
+      "avg_unit_price": 51.359816647180644,
+      "avg_discount": 0.11923149177498171,
+      "gross_margin_estimate": 13819273.15
+    },
+    {
+      "store_id": 2,
+      "store_name": "store los angeles",
+      "city": "los angeles",
+      "country": "united states",
+      "revenue": 21424373.36,
+      "quantity": 474915,
+      "transactions": 308159,
+      "avg_unit_price": 51.651487726688806,
+      "avg_discount": 0.123732336500515,
+      "gross_margin_estimate": 13146476.53
+    },
+    {
+      "store_id": 4,
+      "store_name": "store houston",
+      "city": "houston",
+      "country": "united states",
+      "revenue": 14730576.15,
+      "quantity": 324470,
+      "transactions": 210583,
+      "avg_unit_price": 51.859723164608496,
+      "avg_discount": 0.12287640792509161,
+      "gross_margin_estimate": 9093047.34
+    },
+    {
+      "store_id": 11,
+      "store_name": "store berlin",
+      "city": "berlin",
+      "country": "deutschland",
+      "revenue": 11535089.19,
+      "quantity": 284338,
+      "transactions": 183956,
+      "avg_unit_price": 47.02087336379711,
+      "avg_discount": 0.1358798060739256,
+      "gross_margin_estimate": 6624885.76
+    },
+    {
+      "store_id": 3,
+      "store_name": "store chicago",
+      "city": "chicago",
+      "country": "united states",
+      "revenue": 11238559.05,
+      "quantity": 248428,
+      "transactions": 161099,
+      "avg_unit_price": 51.94273976603012,
+      "avg_discount": 0.12681339928853336,
+      "gross_margin_estimate": 6931584.77
+    }
+  ],
+  "discount_behavior": {
+    "discounted_line_share": 0.2944,
+    "discounted_revenue_share": 0.1858,
+    "avg_discount": 0.1257,
+    "discount_rate_from_revenue": 0.124,
+    "bucket_table": [
+      {
+        "discount_bucket": "0%",
+        "line_count": 4288334,
+        "revenue": 631904692.2,
+        "quantity": 4717992,
+        "avg_unit_price": 133.90114434883105,
+        "avg_margin": 127.99405501996814
+      },
+      {
+        "discount_bucket": "1-10%",
+        "line_count": 0,
+        "revenue": 0.0,
+        "quantity": 0,
+        "avg_unit_price": null,
+        "avg_margin": null
+      },
+      {
+        "discount_bucket": "11-20%",
+        "line_count": 133528,
+        "revenue": 15661262.4,
+        "quantity": 146763,
+        "avg_unit_price": 133.37960577556768,
+        "avg_margin": 101.62241896830626
+      },
+      {
+        "discount_bucket": "21-40%",
+        "line_count": 491397,
+        "revenue": 40485288.68,
+        "quantity": 540757,
+        "avg_unit_price": 111.92614322024758,
+        "avg_margin": 64.88615878810819
+      },
+      {
+        "discount_bucket": "40%+",
+        "line_count": 1163941,
+        "revenue": 88009279.34,
+        "quantity": 1280612,
+        "avg_unit_price": 135.8271866872977,
+        "avg_margin": 56.56431564830176
+      }
+    ]
+  },
+  "price_overview": {
+    "avg_unit_price": 132.48,
+    "median_unit_price": 51.0,
+    "min_unit_price": 2.0,
+    "max_unit_price": 1153.5,
+    "p90_unit_price": 397.0,
+    "weighted_avg_unit_price": 132.49,
+    "avg_gross_margin_per_line": 108.63,
+    "gross_margin_total": 660173086.19
+  },
+  "store_geo_summary": {
+    "store_name": [
+      {
+        "store_name": "store 上海",
+        "revenue": 139886672.65,
+        "quantity": 399454,
+        "transactions": 259063,
+        "avg_unit_price": 398.85599788548,
+        "avg_discount": 0.12055861322731365,
+        "gross_margin_estimate": 132954206.32
+      },
+      {
+        "store_name": "store 广州",
+        "revenue": 136809146.66,
+        "quantity": 386172,
+        "transactions": 250642,
+        "avg_unit_price": 401.15771089280423,
+        "avg_discount": 0.1158535716727828,
+        "gross_margin_estimate": 130115057.29
+      },
+      {
+        "store_name": "store 深圳",
+        "revenue": 114835133.32,
+        "quantity": 328097,
+        "transactions": 212828,
+        "avg_unit_price": 400.71933850001005,
+        "avg_discount": 0.12570678662653106,
+        "gross_margin_estimate": 109153959.2
+      },
+      {
+        "store_name": "store 北京",
+        "revenue": 105529387.32,
+        "quantity": 297646,
+        "transactions": 193214,
+        "avg_unit_price": 404.69164610087336,
+        "avg_discount": 0.12215379272635918,
+        "gross_margin_estimate": 100383552.87
+      },
+      {
+        "store_name": "store 重庆",
+        "revenue": 73247086.2,
+        "quantity": 207591,
+        "transactions": 134076,
+        "avg_unit_price": 402.5109541180156,
+        "avg_discount": 0.12083778029108325,
+        "gross_margin_estimate": 69651130.8
+      },
+      {
+        "store_name": "store new york",
+        "revenue": 22479565.75,
+        "quantity": 497826,
+        "transactions": 322909,
+        "avg_unit_price": 51.359816647180644,
+        "avg_discount": 0.11923149177498171,
+        "gross_margin_estimate": 13819273.15
+      },
+      {
+        "store_name": "store los angeles",
+        "revenue": 21424373.36,
+        "quantity": 474915,
+        "transactions": 308159,
+        "avg_unit_price": 51.651487726688806,
+        "avg_discount": 0.123732336500515,
+        "gross_margin_estimate": 13146476.53
+      },
+      {
+        "store_name": "store houston",
+        "revenue": 14730576.15,
+        "quantity": 324470,
+        "transactions": 210583,
+        "avg_unit_price": 51.859723164608496,
+        "avg_discount": 0.12287640792509161,
+        "gross_margin_estimate": 9093047.34
+      },
+      {
+        "store_name": "store berlin",
+        "revenue": 11535089.19,
+        "quantity": 284338,
+        "transactions": 183956,
+        "avg_unit_price": 47.02087336379711,
+        "avg_discount": 0.1358798060739256,
+        "gross_margin_estimate": 6624885.76
+      },
+      {
+        "store_name": "store chicago",
+        "revenue": 11238559.05,
+        "quantity": 248428,
+        "transactions": 161099,
+        "avg_unit_price": 51.94273976603012,
+        "avg_discount": 0.12681339928853336,
+        "gross_margin_estimate": 6931584.77
+      }
+    ],
+    "city": [
+      {
+        "city": "上海",
+        "revenue": 139886672.65,
+        "quantity": 399454,
+        "transactions": 259063,
+        "avg_unit_price": 398.85599788548,
+        "avg_discount": 0.12055861322731365,
+        "gross_margin_estimate": 132954206.32
+      },
+      {
+        "city": "广州",
+        "revenue": 136809146.66,
+        "quantity": 386172,
+        "transactions": 250642,
+        "avg_unit_price": 401.15771089280423,
+        "avg_discount": 0.1158535716727828,
+        "gross_margin_estimate": 130115057.29
+      },
+      {
+        "city": "深圳",
+        "revenue": 114835133.32,
+        "quantity": 328097,
+        "transactions": 212828,
+        "avg_unit_price": 400.71933850001005,
+        "avg_discount": 0.12570678662653106,
+        "gross_margin_estimate": 109153959.2
+      },
+      {
+        "city": "北京",
+        "revenue": 105529387.32,
+        "quantity": 297646,
+        "transactions": 193214,
+        "avg_unit_price": 404.69164610087336,
+        "avg_discount": 0.12215379272635918,
+        "gross_margin_estimate": 100383552.87
+      },
+      {
+        "city": "重庆",
+        "revenue": 73247086.2,
+        "quantity": 207591,
+        "transactions": 134076,
+        "avg_unit_price": 402.5109541180156,
+        "avg_discount": 0.12083778029108325,
+        "gross_margin_estimate": 69651130.8
+      },
+      {
+        "city": "new york",
+        "revenue": 22479565.75,
+        "quantity": 497826,
+        "transactions": 322909,
+        "avg_unit_price": 51.359816647180644,
+        "avg_discount": 0.11923149177498171,
+        "gross_margin_estimate": 13819273.15
+      },
+      {
+        "city": "los angeles",
+        "revenue": 21424373.36,
+        "quantity": 474915,
+        "transactions": 308159,
+        "avg_unit_price": 51.651487726688806,
+        "avg_discount": 0.123732336500515,
+        "gross_margin_estimate": 13146476.53
+      },
+      {
+        "city": "houston",
+        "revenue": 14730576.15,
+        "quantity": 324470,
+        "transactions": 210583,
+        "avg_unit_price": 51.859723164608496,
+        "avg_discount": 0.12287640792509161,
+        "gross_margin_estimate": 9093047.34
+      },
+      {
+        "city": "berlin",
+        "revenue": 11535089.19,
+        "quantity": 284338,
+        "transactions": 183956,
+        "avg_unit_price": 47.02087336379711,
+        "avg_discount": 0.1358798060739256,
+        "gross_margin_estimate": 6624885.76
+      },
+      {
+        "city": "chicago",
+        "revenue": 11238559.05,
+        "quantity": 248428,
+        "transactions": 161099,
+        "avg_unit_price": 51.94273976603012,
+        "avg_discount": 0.12681339928853336,
+        "gross_margin_estimate": 6931584.77
+      }
+    ],
+    "country": [
+      {
+        "country": "中国",
+        "revenue": 570307426.15,
+        "quantity": 1618960,
+        "transactions": 1049823,
+        "avg_unit_price": 401.32396385768146,
+        "avg_discount": 0.12080921987936251,
+        "gross_margin_estimate": 542257906.48
+      },
+      {
+        "country": "united states",
+        "revenue": 79464205.73,
+        "quantity": 1758358,
+        "transactions": 1140790,
+        "avg_unit_price": 51.65961583095761,
+        "avg_discount": 0.12312621562088082,
+        "gross_margin_estimate": 48890160.49
+      },
+      {
+        "country": "deutschland",
+        "revenue": 31615480.26,
+        "quantity": 781572,
+        "transactions": 506477,
+        "avg_unit_price": 46.806460045808336,
+        "avg_discount": 0.13413305534869382,
+        "gross_margin_estimate": 18060144.15
+      },
+      {
+        "country": "france",
+        "revenue": 27378649.27,
+        "quantity": 675725,
+        "transactions": 438134,
+        "avg_unit_price": 46.5546766537757,
+        "avg_discount": 0.12793104009769998,
+        "gross_margin_estimate": 15701309.85
+      },
+      {
+        "country": "portugal",
+        "revenue": 24609479.69,
+        "quantity": 603521,
+        "transactions": 392354,
+        "avg_unit_price": 46.706331895225105,
+        "avg_discount": 0.12591800051356672,
+        "gross_margin_estimate": 14160413.34
+      },
+      {
+        "country": "españa",
+        "revenue": 24251259.52,
+        "quantity": 594966,
+        "transactions": 386278,
+        "avg_unit_price": 46.62304483277895,
+        "avg_discount": 0.1251104447017993,
+        "gross_margin_estimate": 13979708.89
+      },
+      {
+        "country": "united kingdom",
+        "revenue": 18434022.0,
+        "quantity": 653022,
+        "transactions": 423414,
+        "avg_unit_price": 32.539954341748974,
+        "avg_discount": 0.13281315861352685,
+        "gross_margin_estimate": 7123442.99
+      }
+    ]
+  },
+  "forecast_readiness_summary": {
+    "series_count": 26,
+    "ready_series_count": 26,
+    "sparse_series_count": 0,
+    "ready_share": 1.0,
+    "recommended_scope_for_m6": [
+      {
+        "category": "masculine",
+        "sub_category": "suits and blazers",
+        "weeks_observed": 117,
+        "completeness_ratio": 1.0,
+        "total_revenue": 80481820.55
+      },
+      {
+        "category": "feminine",
+        "sub_category": "suits and sets",
+        "weeks_observed": 117,
+        "completeness_ratio": 1.0,
+        "total_revenue": 68264836.4
+      },
+      {
+        "category": "masculine",
+        "sub_category": "coats and blazers",
+        "weeks_observed": 117,
+        "completeness_ratio": 1.0,
+        "total_revenue": 57750454.47
+      },
+      {
+        "category": "masculine",
+        "sub_category": "pants and jeans",
+        "weeks_observed": 117,
+        "completeness_ratio": 1.0,
+        "total_revenue": 54691150.14
+      },
+      {
+        "category": "feminine",
+        "sub_category": "coats and blazers",
+        "weeks_observed": 117,
+        "completeness_ratio": 1.0,
+        "total_revenue": 48468964.17
+      },
+      {
+        "category": "feminine",
+        "sub_category": "dresses and jumpsuits",
+        "weeks_observed": 117,
+        "completeness_ratio": 1.0,
+        "total_revenue": 45446714.24
+      },
+      {
+        "category": "feminine",
+        "sub_category": "pants and jeans",
+        "weeks_observed": 117,
+        "completeness_ratio": 1.0,
+        "total_revenue": 44350127.0
+      },
+      {
+        "category": "masculine",
+        "sub_category": "sportswear",
+        "weeks_observed": 117,
+        "completeness_ratio": 1.0,
+        "total_revenue": 38817234.95
+      },
+      {
+        "category": "masculine",
+        "sub_category": "sweaters and sweatshirts",
+        "weeks_observed": 117,
+        "completeness_ratio": 1.0,
+        "total_revenue": 38783534.79
+      },
+      {
+        "category": "feminine",
+        "sub_category": "sweaters and knitwear",
+        "weeks_observed": 117,
+        "completeness_ratio": 1.0,
+        "total_revenue": 33832247.2
+      },
+      {
+        "category": "masculine",
+        "sub_category": "t-shirts and polos",
+        "weeks_observed": 117,
+        "completeness_ratio": 1.0,
+        "total_revenue": 32453087.3
+      },
+      {
+        "category": "feminine",
+        "sub_category": "sportswear",
+        "weeks_observed": 117,
+        "completeness_ratio": 1.0,
+        "total_revenue": 32314498.4
+      },
+      {
+        "category": "feminine",
+        "sub_category": "shirts and blouses",
+        "weeks_observed": 117,
+        "completeness_ratio": 1.0,
+        "total_revenue": 29666402.1
+      },
+      {
+        "category": "masculine",
+        "sub_category": "shirts",
+        "weeks_observed": 117,
+        "completeness_ratio": 1.0,
+        "total_revenue": 25907196.78
+      },
+      {
+        "category": "feminine",
+        "sub_category": "skirts and shorts",
+        "weeks_observed": 117,
+        "completeness_ratio": 1.0,
+        "total_revenue": 21650589.31
+      }
+    ],
+    "too_sparse_for_m6": []
+  },
+  "business_summary": "# Business Summary\n\nThis EDA is generated from validated marts, not from raw source files. Total revenue is 776,060,522.62, total quantity sold is 6,686,124, and total orders/transactions are 4,337,270. The data spans 2023-01-01 to 2025-03-18, covering 3 categories, 21 subcategories, and 35 stores.\n\nTop categories by revenue:\n- feminine: revenue 360,907,756.46, quantity 3,215,951\n- masculine: revenue 346,253,122.03, quantity 2,644,708\n- children: revenue 68,899,644.13, quantity 825,465\n\nTop subcategories by revenue:\n- masculine - suits and blazers: revenue 80,481,820.55, quantity 302,694\n- feminine - suits and sets: revenue 68,264,836.40, quantity 299,872\n- masculine - coats and blazers: revenue 57,750,454.47, quantity 318,392\n\nDiscount behavior shows that 29.44% of lines were discounted, while discounted lines contributed 18.58% of revenue. This is useful for commercial monitoring, but it should not be treated as proof that discounts directly caused stronger sales.\n\nAverage unit price is 132.48, median unit price is 51.00, and estimated gross margin is 660,173,086.19. Small shop owners and distributors should focus on category groups that combine steady revenue with healthy margin.\n\nFor M6, 26 category/subcategory series have enough weekly history for initial forecasting, while 0 remain too sparse or too incomplete. The first forecasting scope should prioritize series with stronger weekly coverage and meaningful revenue.\n\nNote: negative `line_total` transactions were excluded from demand forecasting because they represent negative revenue transactions, likely returns, refunds, or accounting corrections. This report does not expose customer PII such as name, email, telephone, or exact date of birth."
+}

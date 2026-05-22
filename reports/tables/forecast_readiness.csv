@@ -1,0 +1,27 @@
+category,sub_category,weeks_observed,total_quantity,total_revenue,avg_weekly_quantity,avg_weekly_revenue,total_available_weeks,missing_weeks,completeness_ratio,enough_history,sparse_series,recommended_scope,readiness_reason
+masculine,suits and blazers,117,302694,80481820.55,2587.128205128205,687878.8081196581,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+feminine,suits and sets,117,299872,68264836.4,2563.008547008547,583460.1401709402,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+masculine,coats and blazers,117,318392,57750454.47,2721.2991452991455,493593.6279487179,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+masculine,pants and jeans,117,352060,54691150.14,3009.059829059829,467445.7276923077,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+feminine,coats and blazers,117,315782,48468964.17,2698.991452991453,414264.65102564107,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+feminine,dresses and jumpsuits,117,361432,45446714.24,3089.162393162393,388433.45504273503,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+feminine,pants and jeans,117,298280,44350127.0,2549.4017094017095,379060.9145299145,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+masculine,sportswear,117,320084,38817234.95,2735.7606837606836,331771.2388888889,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+masculine,sweaters and sweatshirts,117,337689,38783534.79,2886.230769230769,331483.2033333333,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+feminine,sweaters and knitwear,117,332860,33832247.2,2844.957264957265,289164.50598290603,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+masculine,t-shirts and polos,117,351575,32453087.3,3004.91452991453,277376.8145299145,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+feminine,sportswear,117,315590,32314498.4,2697.3504273504273,276192.294017094,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+feminine,shirts and blouses,117,349239,29666402.1,2984.948717948718,253558.99230769233,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+masculine,shirts,117,361833,25907196.78,3092.5897435897436,221429.0323076923,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+feminine,skirts and shorts,117,331477,21650589.31,2833.136752136752,185047.77188034187,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+feminine,t-shirts and tops,117,311006,19350160.99,2658.17094017094,165385.99136752135,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+children,"girl and boy (1-5 years, 6-14 years)",117,203350,18933421.16,1738.034188034188,161824.11247863248,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+children,coats,117,145513,16499632.92,1243.7008547008547,141022.5035897436,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+children,sweaters,117,134547,12189998.03,1149.974358974359,104188.01735042734,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+masculine,underwear and pajamas,117,150105,11184962.35,1282.948717948718,95597.9688034188,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+feminine,lingerie and pajamas,117,150444,11167016.0,1285.8461538461538,95444.5811965812,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+children,pajamas,117,112499,8146770.55,961.5299145299145,69630.51752136752,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+children,baby (0-12 months),117,99359,7475290.85,849.2222222222222,63891.374786324785,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+feminine,accessories,117,149969,6396200.65,1281.7863247863247,54668.38162393163,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+masculine,accessories,117,150276,6183680.7,1284.4102564102564,52851.971794871795,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage
+children,accessories,117,130197,5654530.62,1112.7948717948718,48329.32153846154,117,0,1.0,True,False,Ready for M6 weekly forecasting,sufficient weekly coverage

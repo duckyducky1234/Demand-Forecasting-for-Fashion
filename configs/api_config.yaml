@@ -1,0 +1,18 @@
+app:
+  name: fashion-demand-forecasting-api
+  host: 127.0.0.1
+  port: 8000
+  reload: true
+
+cors:
+  allowed_origins:
+    - http://127.0.0.1:3000
+    - http://localhost:3000
+
+runtime:
+  dashboard_stack: fastapi_nextjs
+  serve_precomputed_artifacts_only: true
+
+docs:
+  base_url: http://127.0.0.1:8000
+  run_command: python -m uvicorn src.api.main:app --reload
