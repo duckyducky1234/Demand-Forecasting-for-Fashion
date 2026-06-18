@@ -131,7 +131,6 @@ def test_missing_artifact_handling_works(monkeypatch, tmp_path: Path) -> None:
 
 def test_no_response_includes_pii_keys(monkeypatch) -> None:
     import pandas as pd
-    import json
     
     df_mock = pd.DataFrame({
         "category": ["A"], 

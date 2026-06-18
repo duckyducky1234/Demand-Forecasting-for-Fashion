@@ -17,11 +17,11 @@ function buildUrl(path: string, params?: Record<string, string | number | undefi
 import { z } from "zod";
 import * as schemas from "./schemas";
 
-async function request<T, S extends z.ZodType<T>>(
+async function request<T>(
   path: string,
   params?: Record<string, string | number | undefined>,
   init?: RequestInit,
-  schema?: S
+  schema?: z.ZodType<T>
 ): Promise<T> {
   const response = await fetch(buildUrl(path, params), {
     ...init,
@@ -60,10 +60,10 @@ export function createApiClient() {
     getCategoryTrend: (params: FilterParams) => request("/api/categories/trend", params, undefined, schemas.PaginatedResponseSchema),
     getDiscountLift: (params: FilterParams) => request("/api/discounts/lift", params, undefined, schemas.PaginatedResponseSchema),
     getPriceSummary: (params: FilterParams) => request("/api/prices/summary", params, undefined, schemas.PaginatedResponseSchema),
-    getForecastSummary: () => request("/api/forecast/summary"),
-    getNextWeekForecast: (params: FilterParams) => request("/api/forecast/next-week", params, undefined, schemas.PaginatedResponseSchema),
-    getForecastBacktest: (params: FilterParams) => request("/api/forecast/backtest", params, undefined, schemas.PaginatedResponseSchema),
-    getBusinessSummary: () => request("/api/insights/business-summary", undefined, undefined, schemas.BusinessSummarySchema),
+    getForecastSummary: () => request<any>("/api/forecast/summary"),
+    getNextWeekForecast: (params: FilterParams) => request<any>("/api/forecast/next-week", params, undefined, schemas.PaginatedResponseSchema),
+    getForecastBacktest: (params: FilterParams) => request<any>("/api/forecast/backtest", params, undefined, schemas.PaginatedResponseSchema),
+    getBusinessSummary: () => request<any>("/api/insights/business-summary", undefined, undefined, schemas.BusinessSummarySchema),
     getDemandAttention: (params: FilterParams) => request("/api/attention/demand", params, undefined, schemas.PaginatedResponseSchema),
     postChat: (message: string) => {
       const body: ChatRequest = { message };

@@ -56,7 +56,7 @@ function ForecastPageContent() {
   const chartData = useMemo(() => {
     const records = backtest?.records ?? [];
     const byWeek = new Map<string, { week_start: string; actual_quantity: number; forecast_quantity: number }>();
-    records.forEach((item) => {
+    records.forEach((item: any) => {
       const week = String(item.week_start);
       const current = byWeek.get(week) ?? { week_start: week, actual_quantity: 0, forecast_quantity: 0 };
       current.actual_quantity += Number(item.actual_quantity ?? 0);

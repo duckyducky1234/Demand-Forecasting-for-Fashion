@@ -1,8 +1,6 @@
 import numpy as np
 import pandas as pd
 from unittest.mock import MagicMock
-from src.models.predict import create_next_week_forecast
-import pytest
 
 def test_directional_expectation_price_increase() -> None:
     """Test that increasing price does not increase demand (Directional Expectation)."""
@@ -12,11 +10,7 @@ def test_directional_expectation_price_increase() -> None:
     # Return a baseline demand, minus the price to simulate elasticity
     mock_model.predict.side_effect = lambda df: np.maximum(100 - df["price"].astype(float).values, 0)
     
-    metadata = {
-        "feature_columns": ["price", "category", "sub_category"],
-        "selected_model_name": "test_model",
-        "series_metrics": []
-    }
+
     
     # Base feature frame (mocked directly via monkeypatching internal call, 
     # but we can just test the predictive logic by calling predict on mock model)
@@ -38,11 +32,7 @@ def test_invariance_small_noise() -> None:
     # Mock model uses a step function for price
     mock_model.predict.side_effect = lambda df: np.where(df["price"].astype(float).values > 15, 50, 100)
     
-    metadata = {
-        "feature_columns": ["price", "category", "sub_category"],
-        "selected_model_name": "test_model",
-        "series_metrics": []
-    }
+
     
     df_base = pd.DataFrame({"price": [10.0], "category": ["A"], "sub_category": ["A1"]})
     pred_base = mock_model.predict(df_base)

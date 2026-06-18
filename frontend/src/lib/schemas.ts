@@ -28,7 +28,12 @@ export const KpiDataSchema = z.object({
   gross_margin_estimate: z.number().nullable().optional(),
   top_category: z.string().nullable().optional(),
   top_subcategory: z.string().nullable().optional(),
-  date_range: z.string().nullable().optional(),
+  date_range: z.object({
+    min_date: z.string(),
+    max_date: z.string(),
+    weeks: z.number(),
+    months: z.number(),
+  }).nullable().optional(),
   number_of_categories: z.number().nullable().optional(),
   number_of_subcategories: z.number().nullable().optional(),
 });

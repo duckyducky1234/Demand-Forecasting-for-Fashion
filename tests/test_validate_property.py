@@ -1,4 +1,3 @@
-import math
 import pandas as pd
 from hypothesis import given, strategies as st
 from tests.test_validate import make_contract
