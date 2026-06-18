@@ -31,44 +31,44 @@ def _message_has_any(message: str, keywords: tuple[str, ...]) -> bool:
     return any(keyword in lowered for keyword in keywords)
 
 
-def select_tool_names(message: str) -> list[str]:
-    selected: list[str] = []
-    checks = (
-        (
-            "get_kpis",
-            (
-                "kpi",
-                "overview",
-                "total",
-                "revenue",
-                "sales",
-            ),
-        ),
-        (
-            "get_category_growth",
-            ("growth", "trend", "category", "subcategory", "increase", "decline"),
-        ),
-        ("get_discount_lift", ("discount", "promotion", "lift")),
-        ("get_price_summary", ("price", "margin", "gross")),
-        ("get_forecast_summary", ("model", "accuracy", "smape", "mase", "forecast error")),
-        ("get_next_week_forecast", ("next week", "forecast")),
-        ("get_demand_attention", ("attention", "restock", "planning")),
-        ("get_business_summary", ("summary", "insight", "recommend")),
-    )
-    for tool_name, keywords in checks:
-        if _message_has_any(message, keywords):
-            selected.append(tool_name)
-
+def select_tool_names(message: str, client: GeminiClient | None = None) -> list[str]:
+    if client is None:
+        client = GeminiClient()
+        
+    plan_prompt = f"""
+    You are a routing agent for a fashion demand dashboard.
+    Given the user query, select the relevant tools to use from the following list:
+    - get_kpis
+    - get_category_growth
+    - get_discount_lift
+    - get_price_summary
+    - get_forecast_summary
+    - get_next_week_forecast
+    - get_demand_attention
+    - get_business_summary
+    
+    Output ONLY a comma-separated list of tool names.
+    User Query: {message}
+    """
+    
+    try:
+        routing_response = client.generate(plan_prompt)
+        selected = [t.strip() for t in routing_response.split(",") if t.strip() in SAFE_TOOLS]
+    except Exception as e:
+        logger.warning(f"Routing failed, falling back to default tools: {e}")
+        selected = []
+        
     if not selected:
         selected.extend(DEFAULT_CHAT_TOOLS)
     if "get_business_summary" not in selected:
         selected.append("get_business_summary")
+        
     return list(dict.fromkeys(selected))
 
 
-def _run_tools(message: str, language: str) -> list[ToolResult]:
+def _run_tools(message: str, language: str, client: GeminiClient | None = None) -> list[ToolResult]:
     results: list[ToolResult] = []
-    for tool_name in select_tool_names(message):
+    for tool_name in select_tool_names(message, client=client):
         tool = SAFE_TOOLS[tool_name]
         results.append(tool(language=language))
     return results
@@ -100,8 +100,9 @@ def generate_chatbot_answer(
     gemini_client: GeminiClient | None = None,
 ) -> ChatbotResult:
     response_language = detect_language(message, language)
+    client = gemini_client or GeminiClient()
     try:
-        tool_results = _run_tools(message, response_language)
+        tool_results = _run_tools(message, response_language, client=client)
     except ArtifactMissingError as exc:
         return ChatbotResult(answer=exc.hint, sources=[exc.source], warnings=[])
 
@@ -115,9 +116,25 @@ def generate_chatbot_answer(
         )
 
     prompt = build_chat_prompt(message=message, language=response_language, tool_context=context)
-    client = gemini_client or GeminiClient()
     try:
         answer = client.generate(prompt)
+        
+        # Self-Reflection / Critique Loop
+        import json
+        critique_prompt = f"""
+        Evaluate the following draft answer against the context.
+        Context: {json.dumps(context, ensure_ascii=False)}
+        Draft Answer: {answer}
+        
+        Does the draft answer hallucinate any facts not present in the context?
+        If it hallucinates or is factually wrong, output FAIL. Otherwise output PASS.
+        """
+        critique = client.generate(critique_prompt)
+        if "FAIL" in critique.upper():
+            logger.warning("Self-Reflection failed: Hallucination detected. Regenerating answer.")
+            safe_prompt = prompt + "\n\nCRITICAL: Your previous draft hallucinated. Stick STRICTLY to the provided context and facts."
+            answer = client.generate(safe_prompt)
+            
     except GeminiConfigurationError:
         logger.warning("Gemini configuration is missing.")
         return build_missing_key_result(response_language)

@@ -14,10 +14,14 @@ function buildUrl(path: string, params?: Record<string, string | number | undefi
   return url.toString();
 }
 
+import { z } from "zod";
+import * as schemas from "./schemas";
+
 async function request<T>(
   path: string,
   params?: Record<string, string | number | undefined>,
-  init?: RequestInit
+  init?: RequestInit,
+  schema?: z.ZodType<T>
 ): Promise<T> {
   const response = await fetch(buildUrl(path, params), {
     ...init,
@@ -32,6 +36,17 @@ async function request<T>(
     const message = "message" in payload ? payload.message : "Request failed.";
     throw new Error(message);
   }
+  
+  // Extreme Standard: Validate schema if provided
+  if (schema) {
+    try {
+      return schema.parse(payload.data);
+    } catch (err) {
+      console.error(`Zod validation failed for ${path}:`, err);
+      // Fail gracefully or throw, extreme standards demand strictness
+      throw new Error("Invalid API response format from server.");
+    }
+  }
   return payload.data;
 }
 
@@ -39,23 +54,23 @@ export type ApiClient = ReturnType<typeof createApiClient>;
 
 export function createApiClient() {
   return {
-    getHealth: () => request<{ api_status: string; artifacts: Record<string, boolean> }>("/health"),
-    getKpis: () => request<KpiData>("/api/kpis"),
-    getCategoryPerformance: (params: FilterParams) => request<{ records: TableRecord[]; count: number }>("/api/categories/performance", params),
-    getCategoryTrend: (params: FilterParams) => request<{ records: TableRecord[]; count: number }>("/api/categories/trend", params),
-    getDiscountLift: (params: FilterParams) => request<{ warning: string; records: TableRecord[]; count: number }>("/api/discounts/lift", params),
-    getPriceSummary: (params: FilterParams) => request<{ records: TableRecord[]; count: number }>("/api/prices/summary", params),
-    getForecastSummary: () => request<Record<string, any>>("/api/forecast/summary"),
-    getNextWeekForecast: (params: FilterParams) => request<{ records: TableRecord[]; count: number }>("/api/forecast/next-week", params),
-    getForecastBacktest: (params: FilterParams) => request<{ records: TableRecord[]; count: number }>("/api/forecast/backtest", params),
-    getBusinessSummary: () => request<{ summary: Record<string, any>; metadata: Record<string, any> }>("/api/insights/business-summary"),
-    getDemandAttention: (params: FilterParams) => request<{ planning_note: string; records: TableRecord[]; count: number }>("/api/attention/demand", params),
+    getHealth: () => request("/health", undefined, undefined, schemas.HealthStatusSchema),
+    getKpis: () => request("/api/kpis", undefined, undefined, schemas.KpiDataSchema),
+    getCategoryPerformance: (params: FilterParams) => request("/api/categories/performance", params, undefined, schemas.PaginatedResponseSchema),
+    getCategoryTrend: (params: FilterParams) => request("/api/categories/trend", params, undefined, schemas.PaginatedResponseSchema),
+    getDiscountLift: (params: FilterParams) => request("/api/discounts/lift", params, undefined, schemas.PaginatedResponseSchema),
+    getPriceSummary: (params: FilterParams) => request("/api/prices/summary", params, undefined, schemas.PaginatedResponseSchema),
+    getForecastSummary: () => request<any>("/api/forecast/summary"),
+    getNextWeekForecast: (params: FilterParams) => request<any>("/api/forecast/next-week", params, undefined, schemas.PaginatedResponseSchema),
+    getForecastBacktest: (params: FilterParams) => request<any>("/api/forecast/backtest", params, undefined, schemas.PaginatedResponseSchema),
+    getBusinessSummary: () => request<any>("/api/insights/business-summary", undefined, undefined, schemas.BusinessSummarySchema),
+    getDemandAttention: (params: FilterParams) => request("/api/attention/demand", params, undefined, schemas.PaginatedResponseSchema),
     postChat: (message: string) => {
       const body: ChatRequest = { message };
-      return request<ChatResponse>("/api/chat", undefined, {
+      return request("/api/chat", undefined, {
         method: "POST",
         body: JSON.stringify(body)
-      });
+      }, schemas.ChatResponseSchema);
     }
   };
 }

@@ -130,7 +130,6 @@ def build_business_insights_payload(
     top_growth = category_growth.sort_values("wow_quantity_growth_pct", ascending=False).head(5)
     declines = category_growth.sort_values("wow_quantity_growth_pct", ascending=True).head(5)
     strongest_discount = discount_by_category.sort_values("lift_quantity_pct", ascending=False).head(5)
-    weakest_discount = discount_by_category.sort_values("lift_quantity_pct", ascending=True).head(5)
     strongest_margin = price_by_subcategory.sort_values("gross_margin_rate_estimate", ascending=False).head(5)
     top_attention = demand_attention.head(10)
 
