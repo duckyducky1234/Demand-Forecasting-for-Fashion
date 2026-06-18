@@ -60,6 +60,11 @@ def create_next_week_forecast(
     weekly = load_weekly_category_demand(weekly_path)
     next_week_features = build_next_week_feature_frame(weekly)
     feature_columns = metadata["feature_columns"]
+    
+    cat_cols = [c for c in feature_columns if c in ["category", "sub_category"]]
+    for c in cat_cols:
+        next_week_features[c] = next_week_features[c].astype('category')
+        
     predictions = model.predict(next_week_features[feature_columns])
 
     series_metric_map = {

@@ -6,10 +6,8 @@ from typing import Any
 
 import numpy as np
 import pandas as pd
-from sklearn.compose import ColumnTransformer
-from sklearn.ensemble import HistGradientBoostingRegressor
-from sklearn.pipeline import Pipeline
-from sklearn.preprocessing import OrdinalEncoder
+import lightgbm as lgb
+from src.models.optuna_tuner import tune_lgbm_hyperparameters
 
 from src.features.build_features import (
     DEFAULT_FEATURE_OUTPUT_PATH,
@@ -67,26 +65,16 @@ def load_feature_table(path: Path = DEFAULT_FEATURE_OUTPUT_PATH) -> pd.DataFrame
     return features.sort_values(GROUP_COLS + [DATE_COL]).reset_index(drop=True)
 
 
-def build_ml_pipeline(random_state: int = 42) -> Pipeline:
-    preprocessor = ColumnTransformer(
-        transformers=[
-            (
-                "cat",
-                OrdinalEncoder(handle_unknown="use_encoded_value", unknown_value=-1),
-                CATEGORICAL_FEATURES,
-            ),
-            ("num", "passthrough", NUMERIC_FEATURES),
-        ]
-    )
-    model = HistGradientBoostingRegressor(
-        learning_rate=0.05,
-        max_depth=6,
-        max_iter=300,
-        min_samples_leaf=5,
-        l2_regularization=0.1,
-        random_state=random_state,
-    )
-    return Pipeline([("preprocessor", preprocessor), ("model", model)])
+def build_lgbm_model(best_params: dict[str, Any] | None = None) -> lgb.LGBMRegressor:
+    if best_params is None:
+        best_params = {
+            "objective": "regression",
+            "metric": "mape",
+            "boosting_type": "gbdt",
+            "random_state": 42,
+            "verbosity": -1,
+        }
+    return lgb.LGBMRegressor(**best_params)
 
 
 def evaluate_baselines(train_df: pd.DataFrame, test_df: pd.DataFrame) -> tuple[dict[str, Any], dict[str, pd.DataFrame]]:
@@ -106,19 +94,37 @@ def evaluate_baselines(train_df: pd.DataFrame, test_df: pd.DataFrame) -> tuple[d
     return summary, prediction_frames
 
 
-def evaluate_ml_model(train_df: pd.DataFrame, test_df: pd.DataFrame) -> tuple[Pipeline, dict[str, Any], pd.DataFrame]:
-    pipeline = build_ml_pipeline()
-    pipeline.fit(train_df[FEATURE_COLUMNS], train_df[TARGET_COL])
-    preds = pipeline.predict(test_df[FEATURE_COLUMNS])
-    metrics = metric_bundle(test_df[TARGET_COL].to_numpy(), preds, y_train=train_df[TARGET_COL].to_numpy(), seasonality=1)
-    frame = _prediction_frame(test_df, preds, "hist_gradient_boosting", split_flag="test")
+def evaluate_ml_model(features: pd.DataFrame, train_df: pd.DataFrame, test_df: pd.DataFrame) -> tuple[lgb.LGBMRegressor, dict[str, Any], pd.DataFrame]:
+    print("Tuning LightGBM hyperparameters with Optuna...")
+    best_params = tune_lgbm_hyperparameters(
+        features=features, 
+        feature_cols=FEATURE_COLUMNS, 
+        target_col=TARGET_COL, 
+        date_col=DATE_COL,
+        n_trials=10,
+    )
+    print(f"Best params found: {best_params}")
+    model = build_lgbm_model(best_params)
+    
+    train_df_lgb = train_df.copy()
+    test_df_lgb = test_df.copy()
+    cat_cols = [c for c in FEATURE_COLUMNS if c in CATEGORICAL_FEATURES]
+    for c in cat_cols:
+        train_df_lgb[c] = train_df_lgb[c].astype('category')
+        test_df_lgb[c] = test_df_lgb[c].astype('category')
+        
+    model.fit(train_df_lgb[FEATURE_COLUMNS], train_df_lgb[TARGET_COL], categorical_feature=cat_cols)
+    preds = model.predict(test_df_lgb[FEATURE_COLUMNS])
+    
+    metrics = metric_bundle(test_df_lgb[TARGET_COL].to_numpy(), preds, y_train=train_df_lgb[TARGET_COL].to_numpy(), seasonality=1)
+    frame = _prediction_frame(test_df_lgb, preds, "lightgbm_optuna", split_flag="test")
     result = {
-        "hist_gradient_boosting": {
+        "lightgbm_optuna": {
             "overall_metrics": metrics,
-            "series_metrics": _series_metric_records(frame, train_df),
+            "series_metrics": _series_metric_records(frame, train_df_lgb),
         }
     }
-    return pipeline, result, frame
+    return model, result, frame
 
 
 def _prediction_frame(test_df: pd.DataFrame, preds: np.ndarray, model_name: str, *, split_flag: str) -> pd.DataFrame:
@@ -254,13 +260,17 @@ def run_training_pipeline(
     test_df = split.test_df
 
     baseline_summary, baseline_prediction_frames = evaluate_baselines(train_df, test_df)
-    ml_pipeline, ml_summary, ml_prediction_frame = evaluate_ml_model(train_df, test_df)
+    ml_pipeline, ml_summary, ml_prediction_frame = evaluate_ml_model(features, train_df, test_df)
     selection = select_best_model(baseline_summary, ml_summary)
 
     if selection["selected_model_type"] == "ml":
-        selected_model = build_ml_pipeline()
-        selected_model.fit(features[FEATURE_COLUMNS], features[TARGET_COL])
-        selected_metrics = ml_summary["hist_gradient_boosting"]
+        selected_model = build_lgbm_model(ml_pipeline.get_params())
+        features_lgb = features.copy()
+        cat_cols = [c for c in FEATURE_COLUMNS if c in CATEGORICAL_FEATURES]
+        for c in cat_cols:
+            features_lgb[c] = features_lgb[c].astype('category')
+        selected_model.fit(features_lgb[FEATURE_COLUMNS], features_lgb[TARGET_COL], categorical_feature=cat_cols)
+        selected_metrics = ml_summary["lightgbm_optuna"]
         selected_prediction_frame = ml_prediction_frame
     else:
         selected_model = BaselineForecaster(selection["selected_model_name"]).fit(features[FEATURE_COLUMNS], features[TARGET_COL])

@@ -23,16 +23,26 @@ class MockGeminiClient:
 
     def generate(self, prompt: str) -> str:
         self.prompts.append(prompt)
+        if "routing agent" in prompt:
+            if "next week" in prompt.lower() or "attention" in prompt.lower() or "chu y" in prompt.lower():
+                return "get_demand_attention, get_next_week_forecast"
+            return "get_business_summary"
+        if "Evaluate the following" in prompt:
+            return "PASS"
         return self.answer
 
 
 class MissingKeyGeminiClient:
     def generate(self, prompt: str) -> str:
+        if "routing agent" in prompt:
+            raise GeminiConfigurationError(MISSING_GEMINI_KEY_MESSAGE)
         raise GeminiConfigurationError(MISSING_GEMINI_KEY_MESSAGE)
 
 
 class FailingGeminiClient:
     def generate(self, prompt: str) -> str:
+        if "routing agent" in prompt:
+            return "get_demand_attention, get_next_week_forecast"
         raise GeminiClientError(GENERIC_GEMINI_ERROR_MESSAGE)
 
 
@@ -103,8 +113,9 @@ def test_chatbot_returns_missing_key_message_without_traceback() -> None:
 
 
 def test_chatbot_prompt_and_routing_are_english_only() -> None:
-    non_english_tools = select_tool_names("Du bao tuan toi nhom nao can chu y?")
-    en_tools = select_tool_names("Which categories need attention next week?")
+    mock = MockGeminiClient()
+    non_english_tools = select_tool_names("Du bao tuan toi nhom nao can chu y?", client=mock)
+    en_tools = select_tool_names("Which categories need attention next week?", client=mock)
     non_english_prompt = build_chat_prompt(message="Forecast next week?", language="fr", tool_context=[])
     en_prompt = build_chat_prompt(message="Forecast next week?", language="en", tool_context=[])
 
